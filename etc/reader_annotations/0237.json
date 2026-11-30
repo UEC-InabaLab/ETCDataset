@@ -1,0 +1,283 @@
+{
+    "dialogue_id": 237,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "自然災害の被害は本当に悲しいことです。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "最近特にそう感じるので、しみじみ話してしましました。",
+                    "emotions": [
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "日本で多発している自然災害を考えると恐怖感でいっぱいになりました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "異常気象も原因なので、悲しいと思いました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "自分も最近よくニュースで目にするので、つくづく実感しました。",
+                    "emotions": [
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "自然災害の多さについては共感できるとともに、異常気象にも不安が高まっていることを伝えたかったです。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "いろいろな災害の被害に遭う危険性があるので、とても不安です。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "近々、起こりうるだろう災害が、本当に気にかかっているので怖いと思いました。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "特に今予測されている災害が今後いつ起こるかわからない状況に置かれている不安感を共感したかったです。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "災害への対策をしなければいけないことは、少し悲しいことであると思いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "怖がってばかりいても仕方がないので、自分がやれることをやっていると相手に分かってもらいたくて話しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "恐怖心を募っても始まらないと思い、防災対策について関心があることを主張したかったです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "相手が話に共感してくれたので、うれしくなりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "そういう準備は必要だと感じましたし、他にどんなことが出来るか関心があったので、聞いてみました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "防災については考えているが、具体的にどのような対策をしているのか聞いてみたく質問しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "防災バッグのことを考えると、使うことがあるかもしれないので、不安な気持ちにもなります。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "自分がやっていることを相手に分かりやすく説明してあげようと思いました。災害について考えることは大切なので。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "防災対策についての関心の高さを知ってもらいたく、家具倒壊の対策について詳しく説明しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "必要なものをしっかりと固定していない自分の家の現状が不安になりました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "自分は、何もせず怖がってばかりだと痛感しました。早速、やれることをやりたいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "相手の防災対策が意外としかっりしていることで、自分も感化されてしまいました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "相手のまじめな態度に好感を持ちました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "相手が、自分の話に興味を示してくれてうれしい気持ちになりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "意外と防災対策していない相手に意外性を持ちながら、防災の大切さを伝えました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "相手が真面目に話を聞いてくれるので、うれしくなりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "事前の準備が、命を救うことになると教わって、よかったと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "相手の話を聞いて、改めて防災意識の大切さを身にしみて感じました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "相手とわかり合えたことが、とてもうれしかったです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "皆が、防災意識をもって行動すれば、助かる命があることをもっと広めたいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "相手が防災について高い意識を持ち始めていることに気づき、強く主張しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

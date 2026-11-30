@@ -1,0 +1,280 @@
+{
+    "dialogue_id": 144,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "女性が支えてくれ、本当に助かりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "転んで怪我するところを助けてくれた女性にはとても感謝しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "先日あった嬉しかった出来事を相手に伝えたいです。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "本当に女性のおかげ様様です。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "怪我をされなくてよかったです。助けてもらわなければ大怪我をしていた可能性があったと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "話を聞いて驚きました。もしもを想像すると大変です。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "そうです、本当に助かりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "そのときは感謝の気持ちで一杯でした。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の言う通りです。当時の行動も伝えます。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "感謝の方法が丁寧で良いです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "相手の女性も誇らしかったんだろうなと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手と女性の気持ちを思い浮かべました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "もう会わないかもしれませんから、残念です。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "連絡先を聞いておけばよかったと少し後悔しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "嬉しさと同時にお礼ができなかった残念さも感じています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "また会えるかもしれません。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "まだお礼できる機会があるかもしれないと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "まだお礼ができる可能性があることを伝えたいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "また会えたら嬉しく思います。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "もう一度ちゃんとした形でお礼がしたいです。感謝してもしきれない思いです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "再開できることを期待しつつ、女性の行動に改めて嬉しさを感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "感謝の気持ちが機運をあげるかもしれません。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "感謝の気持ちを持つことはとても大事なことだと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "感謝の気持ちはよいことの連鎖であることも伝えたいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "感謝を大切にしたいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "感謝することの大事さを改めて実感しています。ちゃんと話を聞いてもらえて少し嬉しい気持ちです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "貴重な意見に賛同します。相手に話を聞いてもらい嬉しくなりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "話をしていただきありがとうございます。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "いい話を聞けて心が温まる気分です。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手から学んだことに自分も感謝したいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

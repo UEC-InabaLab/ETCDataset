@@ -1,0 +1,279 @@
+{
+    "dialogue_id": 796,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "関心事を公にして共感を得たいと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "新しく発売されるゲーム機に対する期待感を共有しようとしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "このわくわくを誰かに話したくて仕方がない気持ちになっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手の発言に興味があることを示そうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分の知っている情報から感じている気持ちを共有しようとしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "あまり興味がない話だけれど、合わせておこうと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手の反応を確認して自分も本音を語ろうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "触れたことのない経験に対する好奇心を共有しようとしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "そういえば、自分もそれほどゲームに関心ないなと気づきつつ、やっぱり発売が楽しみな自分がいます。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "会話が広げるために相手から話題を引き出そうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "ゲーム機界隈の話題から話を広げようとしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "あまり関心はないけれど、当たり障りのない話をしています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "残念な記憶を振り返りつつ、相手の考えを問いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "ゲーム機の価格が上昇していることで手に入れづらいことを共有しようとしています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "あまり興味がなさそうだけど、ありきたりな話を続けようかと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "答えに窮したので相手に訊き返しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分が持っている曖昧な情報に対して、確かな情報を求めています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "こうして見ると、ゲーム機って結構高いなと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手からの質問に対して本音を交えて返答しました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "正確な価格情報を提供し、自分の感じている感覚を伝えたいと感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "なんか結構高いなと、気分が下がってきました。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手に基本情報を確認しようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "前世代のゲーム機はもっと安かったことを確かめたいと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "これくらいの価格の時代もあったのにと、時代の流れに驚いています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "過去の記憶を懐かしみながら、それを相手に伝えて共感を得ようとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "ゲーム機が安く変えた時代が良かったことを相手にも分かってもらいたいと感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "本当に、あの価格の時代に帰りたくなっています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手の発言を補足したうえで共感と同調を示そうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "他のゲーム機と比較しても、Switch初期の時代が良かったことを共感しています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "古き良き時代を、懐かしく思っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        }
+    ]
+}

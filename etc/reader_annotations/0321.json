@@ -1,0 +1,282 @@
+{
+    "dialogue_id": 321,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "顔を覚えられたかもしれず驚きを感じました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "行きつけのドラッグストアのレジでの店員さんの対応から、自分の顔が知られていることが分かり、感謝の言葉を伝えられても嬉しくなく、気まずい思いをしてしまいました。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "日常で感じた恥ずかしい出来事を相手に共有しようとしました。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "相手の話に同意をします。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "自分の顔を覚えられるのは、客としては極まりが悪いことなので、相手の気持ちには共感できます。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手の感じる恥ずかしさを理解して共感を示そうとしました。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "恥ずかしさを示し、買い控えしている対応をしていることを伝えます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "羞恥心のあまり、その店での買い物を控えようと考えてしまう自分は、もしかして自意識過剰なのかと不安になってしまいます。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分の考えがどうであるか相手の見解を求めようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "相手の話とその対応に同様の行動をとると同意をします。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "気になるなら他の店で買い物をすれば良い訳で、相手が過度に不安になる必要はなく、気持ちを落ち着かせて欲しいと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手と同じ状況だったら自分も嫌な気持ちになることを伝えて共感を示そうとしました。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "自分だけの特別な対応ではないことに安堵しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手の言葉から、こうした悩みを持つのは自分だけでないと分かり、安心しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分の考えが否定されずに安心していました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "顔や名前を覚えられない対策方法を紹介します。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "自分の経験から、同じ店に行くにしても別の店員さんに会計をしてもらう方法もあるし、相手には深く気にしせずに買い物をして欲しいと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "普段自分がしている対策を教えてあげようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "相手の対策方法について同意し、賛同します。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "自分も同じ店員さんの担当になるのを避けるため、意識的にレジを選んでいることから、相手が自分と同じ気持ちでいることに安心感を覚えています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手も同じ行動をしていたことに共感を覚えてうれしさを感じ、自分の考えも伝えようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "相手の反応を踏まえて、より合点の行く返答をします。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "店員と顔見知りになりたくない気持ちが理解できますし、自分と同じ行動をとる相手に共感と親近感を持っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分の考えを交えて相手の考えへ共感を示そうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "店員の余計な一言に嫌悪感を感じます。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "顔なじみであることを暗に伝える感謝の言葉は、帰って客の負担になるだけであり、顧客を逃しかねない行為であることを店員さんに知って欲しいし、会話の相手とはその気持ちを深く共有したいと思っています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手が理解してくれそうな不満をあげて共感を得ようとしました。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "相手の意見に同意します。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手が主張する、店舗での接客のありかたに同意し、気持ちよく利用できるドラッグストアになって欲しいと願っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "こうあってほしいという考えで相手に共感を示そうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,295 @@
+{
+    "dialogue_id": 161,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "怖かった思いが蘇ってドキドキする気持ちです。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "最近の出来事を相手に伝えたいです。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "犬に追い回されてしまい、驚きました。",
+                    "emotions": [
+                        "驚き",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "様子を想像し怖さが伝わり相手の話す犬が気になります。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "驚きと共に、もう少し詳しく聞きたいと思っています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "恐怖心に同情すると同時に、相手を追い回したのがどんな犬なのか知りたくなりました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "状況が鮮明に浮かび怖さを感じています。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "聞かれたことに答えています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "飼い犬ではない中型犬であったとの事実を伝え、質問してきた相手の関心に応えようとしています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "想像するだけで怖さが大きくなり心配する気持ちです。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "当該の犬がかなり危険なものだと知り、心配しています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手がとても危ない目に遭ったことを知り、怪我をしなかったのか心配しています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "拭い去れない怖さが思い出す度に襲うのが辛い思いです。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "犬に追われたことを思い出してあらためて怖くなっています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "身体的には無事ではあったものの、今も恐怖心を引きずっていて精神的なダメージを感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "状況を想像し、違う怖さを感じています。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "なぜそういう状況になったのかが気になっています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手が精神的なショックから立ち直れないことを理解すると同時に、多くの野良犬が出没する地域なのか不安になり、確かめたいと思っています。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "そうある事ではない不幸な出来事に嫌な思いがしています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "聞かれたことに答えています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "今では野良犬の数もごく少なくなっているけれど、その数少ない野良犬に遭遇してしまった自分は、運が悪いと感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "場所の違いから起きる状況の違いを伝えたい気持です。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "少し話を変えようと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "確かに野良犬は激減したものの、相手の話をきいているうちに、自分の地域でキツネの頭数が増えたことを思い起こし、気懸りに感じています。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "大きいと感じる違いを聞いて注意を呼び掛けたい思いです。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "キツネがいるということに驚いています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "キツネが出るという話を意外に思うと同時に、野生動物の危険性を考えると不安な気持ちになります。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "暮らす地域の特徴を表す警戒する対象を伝えたい思いです。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "他にも危険な動物がいたことを伝えたいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "近隣では数年前にもクマによる被害報告もあり、心配ですが、野生動物から身を護る心構えも必要だと感じています。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        }
+    ]
+}

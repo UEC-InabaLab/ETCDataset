@@ -1,0 +1,281 @@
+{
+    "dialogue_id": 676,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "定期預金の金利が上昇している状況に対して、その変化を相手と共有したい気持ちでした。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "近頃の定期預金の金利が高いことの状況説明をしています。相手に情報を共有したいと思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "思っていることを呟きました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "相手の発言に共感しつつ、自分も同じように意外性を受け止めていることを伝えたい気持ちでした。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分もその情報を認識していて、知った時には驚いたことを伝えたいと思いました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手に共感し率直な気持ちを伝えました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "定期預金を始めたことを相手に共有しようと思い、強い感情ではなく事実を落ち着いて伝えている気持ちでした。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "金利が高いので、うまく利用して資産運用をしたいと考え、実際に行動したことを相手に伝えたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "早々と行動に移したことをアピールしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "特別強い感情ではなく、あくまでも現実的な判断を冷静に説明してあげたい気持ちでした。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分も同じ考えをもっていて、可能なタイミングで行動を起こしたいと同調しています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手の話に合わせて自分の考えを伝えました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "資産が少しでも増えることに前向きな気持ちを抱いており、その嬉しさを相手にも共有したいと思っていました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分の資産が以前よりも増やしやすくなっていることに対して喜びを感じています。その気持ちを相手に伝えたいと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "会話の流れから自身の高揚感を語りたくなりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "思っていたよりも得をした感覚があったので、その嬉しさと驚きを相手にも共有したい気持ちでした。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "思いがけず資産が増えることに対して、喜びと驚きを感じることを共有しています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手に共感し同調しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "相手と情報を共有するため、淡々と話題を持ち出した気持ちでした。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "他の種類の金利も上がっていることを伝えて、全体的に上向きの方向に進んでいることへの喜びを共有しようとしています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手が共感してくれたので話題を広げようと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "将来に備えるためにも、今のうちに預金を増やしておきたい、前向きで慎重な気持ちでした。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "新しい情報を得て驚いています。現実的な行動に移そうと決心しています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "興味がない話題だったので無難に返答しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "特に強い感情というものではなく、現実的で落ち着いた気持ちで老後への備えの大切さを確認している状態でした。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "先のことを見据えて、やるべきことを再確認しています。そのことを相手にも分かってほしいと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手に共感して目的を示しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "将来の出費を抑えるためにも、可能な限り余裕を持ちたいという慎重で現実的な気持ちでした。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "将来に対する不安へ現実的に対策していきたいと気持ちを新たにしています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "これまでの話題とは関係なく、思っていることを率直に述べました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

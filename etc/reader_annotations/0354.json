@@ -1,0 +1,288 @@
+{
+    "dialogue_id": 354,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "スケジュール通りに行動できない自分の不甲斐なさを分かってもらおうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "時間を守りながら生きることを苦手にしていて恥ずかしがっています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "自分の性格を考えると悲しく嫌な気分になります。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "自分も頻繁に遅刻を繰り返していることに触れながら、相手の心情への共感性を示そうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "自分も同じだという気持ちです。遅刻は当たり前で人に迷惑をかけているようです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "同じような経験をしていることを伝えると同時に自分が嫌になります。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の意見に賛同しながら、時間通りに行動することの難しさをアピールしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "同じ遅刻魔であることを共感しています。時間厳守には困っています。",
+                    "emotions": [
+                        "喜び",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "自分と同じで安心しています。時間厳守の難しさを実感しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "怠けているわけではないのに、いつの間にか時間が進んでいる驚きをアピールしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "遅刻するつもりのない行動を心がけていたのにどうしても遅刻しそうになり困っています。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "自分の経験をさらに伝えつつ、悲しくなります。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の意見に強く賛同しながら、時間通りに行動する難しさと重要性をアピールしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手と同じように時間があっという間に進み遅刻しそうになることを悩んでいます。大人なので恥ずかしさもわいてきます。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "予定通りにいかないことに不安を感じ、自分が嫌になります。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "世の中にはどんなに気をつけていても防げないことがあるので、遅刻癖の解消は半ば諦めていることを示しました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "同じミスを繰り返すことを不思議に感じています。相手には恥じる必要はないとアドバイスしています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "思い通りにいかないことを嘆きつつ、相手の様子が心配になります。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の考え方に感銘を受けて、遅刻癖に悩んでいた気持ちが救われたことへの感謝を伝えました。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "反省と遅刻をループしてしまい困っています。相手からのアドバイスを受けて元気が湧いてきたようです。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "自分に嫌悪を感じながらも相手の言葉に救われるような気持ちで有難く感じます。",
+                    "emotions": [
+                        "喜び",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "時間に遅れ過ぎないように気をつけると共に、遅刻した相手を許す心の余裕を持つことの大切さを説きました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "遅刻はお互い様だという気持ちです。極端な迷惑にはならないよう心がけています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手から感謝され嬉しく思います。今後も無理のない範囲で気を付けたいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "柔軟な考え方を通して自分の知見を広げてくれた相手に感謝の気持ちを伝えました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "違う視点からの考えに気持ちが楽になっています。自分も相手と同じようにとんでもない遅刻は避けたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の言葉で新たな発見があり満足しています。相手の考えのように頑張りたいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "短所を批判するだけでなく認めることの大切さを説きながら、相手との共感性を示そうとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "恥ずかしい生き方をしているが欠点は誰にでもあるとポジティブに捉えています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "人間として未熟な自分を嫌に感じますが、他人とうまく折り合いをつけ生活していきたいと伝えます。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        }
+    ]
+}

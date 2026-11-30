@@ -1,0 +1,284 @@
+{
+    "dialogue_id": 482,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "雨の中で咲き続ける植物の姿に感動した気持ちを共感してもらおうとしました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "花の生命力の強さに感激し、明るい気持ちになっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "大雨で心配していたが、百合が落ちなかったことに喜んでいる。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の発言に賛同しながら、自然観察の楽しさに対して共感の意思を示しました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "天気が良くないことにガッカリしたが、花の話を聞いて明るい気持ちになった。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "大雨は残念だと思っているが、花から感動を得られていることに共感している。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "大雨の中でも咲き続けていた植物のたくましさに感動した気持ちを分かってもらおうとしました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "降雨にもかかわらず、花が咲き続けていることに改めて感動し、感謝しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "雨によって花は散ってしまうが、今回は耐えてくれたので嬉しいと思っている。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の発言に賛同しながら、植物の生命力の強さに敬意を示しました。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手や自分が、雨に耐えて咲き続ける花に対し、感動していることを再確認しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "耐える力に感動していると同時に、普段の散り方に共感している。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "共感してくれた相手に感謝を示しながら、天候の移り変わりの早さへの驚きの気持ちを表現しました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手が自分の気落ちに共感を示したことに有難く思うと同時に、天気の変化に驚いています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "昨日と今日の気温差が違うことを質問しつつ、気持ちを理解してくれることに感謝している。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "同じ日本国内でも、地域によって天候が大きく異なることへの驚きを表現しました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "地域による天気の違いがあることに少し驚きながらも、それを客観的に認めています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "地域によって気温差が大きくなっていることを説明している。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "地域によって天候が大きく異なることへの驚きを表現しました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手の居住地との天気の違いに驚きながら、その理由を考え、興味深いと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "地域によって天気が違うことに共感している。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "この雨が植物にとって恵みの雨となることへの期待感を示しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "花の開花にプラスになることを指摘し、雨降りの天気も前向きにとらえ、新たな開花を期待して、明るい気持ちになっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "雨によって花も良くなっていくと信じており、気象条件の変化には賛同している。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "晴天を祈りながら、自然界で共存している生き物たちへの敬意を示しました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手の言葉に共感し、さらに自分が花の開花に強い期待感を持っていることを認識しながら、この先の天気の変化に少しの不安も抱いています。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "天気が続いてくれることを期待しつつ、花は咲いてほしいと思っている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の発言に共感しながら、晴天への期待感を示しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手と気持ちに共感し、梅雨の長雨に少し不安を持ちながらも、自分も好天気を期待し、楽しみにしています。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "雨が続くことより、太陽の良い光を楽しみたいと思っている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

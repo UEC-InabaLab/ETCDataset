@@ -1,0 +1,281 @@
+{
+    "dialogue_id": 761,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "高校時代に親にうそをついて友達と遊んでばかりいたことを悔やんでいます。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "自分が抱いていたネガティブな感情を相手に知ってもらいたいと思いました。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "過去の後ろめたい経験を相手に共有しようとしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "後悔の感情は今でも残っているのか気になります。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手がどのように感じていたか、もっと詳しく聞こうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "当時の相手の気持ちを掘り下げようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "嘘はいけないですが、当時の親との関わり方も難しかったと感じています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "自分の気持ちを説明し、どうしてそのような行為に至ったかを分かってもらいたいと思いました。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "当時の後悔を思い出し、詳しく理由を説明しようとしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "どのような場面で親御さんに叱られたのか知りたいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手がどのようなことを経験したかを聞こうと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "当時の状況をさらに掘り下げようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "自分の行いによって余計に叱られてしまったのだと悔やんでいます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "その状況を振り返り、何が起こったかを相手に知ってもらおうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "当時の反省と後悔を示そうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "怒られた経験について、まだ後悔しているのではないかなと思います。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手が抱いていた感情を知ろうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "さらに当時の相手の気持ちを掘り下げようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "私の行いのせいで悪い方向にいったことは自覚しています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "自分がどうしてそのような感じるのかを説明して、相手の質問に答えようとしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分に非があったことを理解していると伝えようとしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "昔のことは忘れるなど、あまり責任を感じない方が良いかもしれません。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の気持ちを明るくしたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手の気持ちに寄り添って慰めようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "後悔なく大人として生きる上で、今後の心掛けが大事だと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "自分が正しいと思っていることを相手に知ってもらいたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "過去の反省から感じたことを伝えようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "誠実な態度に対して感銘を受けています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手のことを尊敬していることを知ってもらおうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手の誠実さを評価しようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

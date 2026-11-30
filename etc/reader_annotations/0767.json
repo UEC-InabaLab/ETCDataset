@@ -1,0 +1,280 @@
+{
+    "dialogue_id": 767,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "急なキャンセルで友人に迷惑をかけてしまったことに申し訳なさを感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "友達とのエピソードについて聞いて欲しいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "友達との約束を破ってしまったことに、強い悲しみを抱いています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の急なキャンセルの理由に関心を持っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "話を詳しく聞きたいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手が友達と約束をキャンセルしたと知り、一体どうしたんだろうと驚いています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "デリケートな事態に直面し、戸惑いやショックを抱え、言いづらさを感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "理由を伝えています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "人には言いづらい病気にかかり、それが原因でキャンセルすることになったことに悲しみを感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の病気を心配し、連絡する際の大変さや心苦しさに同情しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "話の続きを促したいと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "事情が事情だけにキャンセルは仕方ないとして、友人に伝えづらかったのでないかと心配しています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "連絡せざるを得なかった状況を相手に理解してもらおうと、苦渋の決断だったことを説明しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "自分の行動について説明しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "事情が事情とはいえ、約束をキャンセルしたことに対して悲しみと自己嫌悪を感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "理由を明かせない相手の心境に寄り添い、その辛さに共感しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "相手のつらさを考えて共感しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手がキャンセルを伝えづらいことに共感できたため、伝える時は辛かっただろうなと悲しみを感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "友達の優しさに触れてさらに申し訳なくなり、罪悪感と切なさを感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "共感してもらったように、つらかったです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "約束を破っただけでなく友達に心配させることになり、悲しさと自分の不甲斐なさを嫌悪しました。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "落ち込む相手を慰め、これ以上自分を責めないでほしいと労わっています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "つらそうなので慰めようと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手の友人が優しい人であることに驚きました。あと、そんな友人ならそこまで心配しなくても大丈夫そうだと安堵しています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "励ましによって心が軽くなり、友人との絆や感謝の気持ちを感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "気を使ってもらったことに感謝しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手の言う通り、自分の友人なら許してくれそうだと感じ、一安心しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "温かい関係性に感銘を受け、相手の体調を気遣い、温かく見守ろうとしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "相手をいたわっています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手の友人が素敵な方であることに驚いています。一方で、また病気で体調を崩さないよう、相手の心配をしています。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                }
+            ]
+        }
+    ]
+}

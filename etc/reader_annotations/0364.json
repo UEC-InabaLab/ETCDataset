@@ -1,0 +1,277 @@
+{
+    "dialogue_id": 364,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "明日の悪天候によろう外出への不安や憂鬱な気持ちを抱え、相手に打ち明けようとしています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "明日の天気が心配で出かけようかどうか悩んでいるところです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "懸念事項を相手に伝えようとしました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "天候の具体的な状況について興味を示しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "雨が降ったら面倒だなと思っています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "その状況について聞いてみようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "楽しみにしていた休日が雨で台無しになるのを惜しみ、濡れることへの不快感を感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "雨が降ったら休みの気分が台無しになるなと思います。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "想像している不快感を相手に伝えようとしました。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の気が進まない気持ちに共感し、その憂鬱さに理解を示そうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "雨が嫌だというお気持ちに共感します。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手の予定を理解して共感を示そうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "雨による足元の悪さに懸念を抱き、理想の天候にならなかったことにがっかりした気持ちを伝えています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "雨が降ると色々と考えなければらない事が増えるので厄介だと思います。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "理想通りにならなかったことに落胆していることを伝えようとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手に同意し、予報が良い方向に変わることを願っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "雨が降らずに天気が晴れることを願っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "共感しつつポジティブな考えを示しそうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "代替案を用意して状況に合わせようと前向きに割り切ろうとしています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "仮に雨が降ったとしても上手く対応ができればそれで良いかもしれないと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "状況に合わせて楽しむことを示そうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "雨に備えて代替案を用意している相手の対策を称賛し、安心感を与える言葉をかけようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "雨の日に合わせて場所を選ぶのも良いかもしれません。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "準備の良さに感心したことを伝えようとしました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "話を聞いてくれた相手に対して感謝しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "いずれにしても朝の天気のチェックは必須だと思います。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "話を聞いてくれた相手への感謝を示そうとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手と話せたことを嬉しく思い、明日が少しでも良いものになるように願っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "明日が晴れに変わることを願っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手にとってよい日になることを想っていました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

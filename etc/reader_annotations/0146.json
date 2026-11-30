@@ -1,0 +1,284 @@
+{
+    "dialogue_id": 146,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "家族に感謝の言葉を伝えるのって難しいものなんだなと実感し、悲しみを感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "自分の正直な悩みを聞いてもらいたいです。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "家族関係の難しさを感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手の言う通り、身近な人に感謝を伝えることって難しいものだと感じて悲しくなっています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の気持ちを受け止め、共感します。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "同意します。難しさを感じます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手も自分のように悩んでいるのだと知って驚いています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手がどのようにしているか気になり尋ねます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "感謝の伝え方について知りたいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "自分は自分なりの方法で感謝の気持ちを伝えるようにしています。その方法を伝えたとして、相手はどのような感じるだろうかと不安を感じています。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "自分の実践していることが相手の参考になれば嬉しいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "自分なりの感謝の伝え方を考えています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手がちゃんとご家族へ伝えようとしていることに驚いています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の行動を褒め、尊敬したい気持ちです。実際に行動することの難しさも伝えます。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "考え方には共感できますが、自分が実行しきれないことが悩みです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "きちんと家族に伝えることは難しいなと改めて感じて、失望しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手に共感し、背中を押してあげたい気持ちです。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "相手のやり方でも間違いではないということを伝えたいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "深く考えすぎると出来なくなってしまうこともあると不安を感じています。一方で、ちゃんと家族に気持ちを伝えている相手に驚いています。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の言葉に少し安心しました。具体的にできることをさらに聞きたいです。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "迷っているので相手のアドバイスがもっと欲しいです。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "一応家族に気持ちを伝えることができていると感じて、満足しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "自分の実際の行動を詳しく伝えてみました。参考になればよいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "自分なりの伝え方を踏まえて相手に合わせた提案をしています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "家族に感謝の気持ちを伝えるのは難しいですが、相手のような方法で伝えるのはありだと驚いています。また、有意義な話ができたことに満足しています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の話を聞いて嬉しくなりました。貴重な話を聞けたことに感謝を伝えたいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "相手の言っていることが理解できました。参考にもなり感謝しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手に参考にしてもらえたことで、喜びを感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "自分も感謝の気持ちの大切さを実感しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "あらためて自分のための参考にもなりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

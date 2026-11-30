@@ -1,0 +1,298 @@
+{
+    "dialogue_id": 784,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "うわべだけ親密な振りをして自分と距離を置こうとする慇懃無礼な後輩への不快感を共有しようとしました。",
+                    "emotions": [
+                        "怒り",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "職場の後輩が社交辞令ばかりで付き合いが悪くうんざりしています。それを相手に共有して共感してほしい気持ちです。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "気のない言葉に嫌気を感じている心境です。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "社交辞令好きな後輩の行動を批判しながら、相手への共感性を示しました。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "よくある話ですが、その人の対応に問題がある部分が多いと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "良くないそぶりは迷惑だと同感する思いです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "実際に行く気がないくせに食事に誘ってくる後輩の行動を思い返しながら、人の顔色ばかりうかがってくる後輩への苛立ちをアピールしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "建前ばかりでムカついています。本音の部分でも話をしたいと思っています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "自分の存在が軽んじられているようで嫌な思いです。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "最近の若者が自分たちの世代と異なる感覚を持っていることへの難色を示しました。",
+                    "emotions": [
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "相手の発言に共感しています。人付き合いの仕方が変わってきたように感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "時代の流れが及ぼしたものなのかと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "周りの空気を読みながら、言葉巧みに同調圧力を仕掛けてくる狡猾な後輩への警戒心を示しました。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "共感しています。人付き合いの仕方が変わってきていて、上手くいかないと悪者にされる怖さを感じています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "良くない時代による変化の表れだと思え不安感があります。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "その場の人間関係を重視するあまり言動が軽くなっている現代の若者を批判しました。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "共感しています。今の人付き合いの仕方に不満を感じています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "口に出す前に思考して欲しいと切望しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手と深く関わりたがらない現代の若者との距離感に悩んでいる心境をアピールしました。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "人付き合いの仕方が軽くなっていると感じています。それでもこちらも対応していかなければならないと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "合わせる事も大切だと思えています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の意見に賛同しながら、現代の若者のコミュニケーションの取り方に困惑している心情を示しました。",
+                    "emotions": [
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "相手の発言に共感しています。本当にそのような軽い付き合い方でいいのか疑問に思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "変化を齎した根本原因が気になります。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "自分の価値観を押し付けて煙たがれないよう、今後は後輩との距離感に気をつけようと思っている心境をアピールしました。",
+                    "emotions": [
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "ちゃんとした人付き合いができる人もいることは感じています。自分も変化に対応していこうと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "人により違いがある事は理解できているので良い気持ちの持ち様をしたい思いです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の意見に賛同しつつ、現代的な人間関係にまつわる知見を広げてくれた相手に感謝の想いを伝えました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "相手に共感しています。興味のある話題を提供してくれた相手に感謝しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "会話を楽しめ満足した思いです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

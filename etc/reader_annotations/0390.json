@@ -1,0 +1,279 @@
+{
+    "dialogue_id": 390,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "楽しいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分が抱いている期待感について相手と共有したいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "当時を思い出して楽しい気分です。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "CMを思い出し、楽しいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の会話内容に共感しています。自分の期待感を想像して気持ちが高揚していることを相手に伝えたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に共感し、当時を思い出して楽しい気分です。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "想像し、ワクワクしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "あたった時の状況を想像して喜びを膨らませています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "未来を想像してワクワクしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "共感し、ワクワクしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手に強く共感しています。自分の願望を相手に共有したいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に共感し、未来を想像してワクワクしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "当たる気があり、嬉しいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "現実的な期日を出して、いつまで期待感が膨らむかを共有したいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "当時の、気持ちの高まりを思い出しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "話を聞き、楽しいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "客観的な視点から冷静に分析して、さらに抽選日までの自分の心境を相手に共有したいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に共感し、当時の結果が待ち遠しい気持ちを、思い出しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "当たることがなく、悲しみを感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "現実的な結果を相手と共有して、期待通りにはいかないことを相手に共感してほしいと感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "実際の結果を思い出して、切なくなりました。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "大当たりが欲しいと悲しみを感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手に同調しています。さらに、自分や相手の願望を言語化して共感してほしいと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に同情します、夢は大きい方が良いです。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "同じことの繰り返しに悲しみを感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "がっかりした気持ちを繰り返し抱いても、また希望を持ってしまう事に共感してほしいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "当時の、あきらめられない気持ちを思い出しました。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "いつか当たって欲しいと、希望を持っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の言葉を肯定して、お互いの健闘を祈りたいと思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "いつか夢がかないますようにと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

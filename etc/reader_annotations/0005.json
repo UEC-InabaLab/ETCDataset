@@ -1,0 +1,279 @@
+{
+    "dialogue_id": 5,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "親戚の女性からの言葉に腹立たしさを感じています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "日常で感じた怒りを共有したいと感じています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "嫌な記憶を振り返り、気持ちの整理がつかないまま口に出してしまいました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手と同じことが自分に起きたことがあり心中を察しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手に自分の経験を重ねて同調し、共有したいと感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手の気持ちを汲んで同情を念を示そうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "高齢の女性に怒りたくないのにどうしても我慢できない発言があり困っています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分が精いっぱい努力しようとしていることを分かってもらいたいと感じています。さらに自分が結果的に怒ってしまう事への罪悪感も共感してほしいと感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手が同情的だったので、もっと詳しく当時のことを語りたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手の気持ちを理解しています。高齢者が相手だと難しさを感じることに共感してます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の状況を想像して、慰めたいと感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "続けて同情の念を示そうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "叔母の心ない悪口が治らず気分が落ち込んでいます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分でも分かってはいることを共感してほしいと感じています。悪口を聞くだけでも辛いことを吐露したいと感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手が聞き上手なので愚痴が止まりません。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "自分の周りでも同様なことが起こっているので高齢者の悪いところが目立っていると感じています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分も同じ状況であったことを伝えたいと感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "自分の体験談を交えながら相手の言い分に理解を示そうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "自分の将来が叔母と同じようにならないよう気を付けないといけないと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "共感してもらえたことに対する親近感を感じつつ、自分が同じような状態にはなりたくないことを伝えたいと感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "自分自身の将来が心配になり口に出してしまいました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手に同意し他人ごとにしてはいけないと感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分の将来も見据えて、相手に対して同調したいと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手の話に同感したのでそれを伝えようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "年齢問わず話し相手を不快に感じさせる言動は慎むべきだと感じています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分の理想的な人間像を相手にも分かってもらいたいと感じています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "会話の流れからあるべき人間の振る舞い方について語りたくなりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "自分もそんな人にならないように注意しています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の発言に強く共感して、自分の目標も伝えたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手に同感であることを示そうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

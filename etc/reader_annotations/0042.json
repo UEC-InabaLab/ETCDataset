@@ -1,0 +1,277 @@
+{
+    "dialogue_id": 42,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "せっかくのピクニックに雨が降り落ち込んでいます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "悲しい気持ちを吐き出したいです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "楽しみがつぶれて残念な気持ちを共感してもらおうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手に同情しています。実行しなかったのか尋ねています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に同情しました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "残念な気持ちに共感を示して話の詳細を聞こうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "この後の予定をどうすればいいのか考えこんでいます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手からの質問に答えました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "予定を決めかねていることを伝えようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "ピクニックみたな行事はその時の気分も影響するので決断することに苦労しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に共感を示しました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "理由を理解し悩みに共感を示そうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "全員分のスケジュールを調整しないといけないので判断するのを難しく感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手の共感を受け、苦労を打ち明けました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "大変さをあげて悩みをさらに共感してもらおうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "行く予定だったピクニックの具体的な場所を尋ねています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "話題を目的地に変えました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手の予定が気になったので知ろうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "ピクニックの準備をしていたのにがっかりしています。相手にピクニックを行うのか尋ねています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手の質問に答え、相手の事も気になり、質問しました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "質問に答えつつ相手のことを知ろうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "友人らと公園に行って今の時期のピクニックの良さが素晴らしいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "自分の様子を伝えました。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "その状況の良い気持ちを相手と共有しようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "好天続きだったのに急な雨になったことを嫌っています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に共感を示し、余計に残念だったことを伝えました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "急な出来事への落胆を示そうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "自分も出かける準備をしていたら急な雨に遭遇し落ち込んだようです。相手には次こそは好天であってほしいと願っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "自分も雨で悪影響を受けたことを伝えました。相手も、今度は、楽しめると良いと思いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分の出来事も交えて共感を示しつつ、励ましを送ろうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        }
+    ]
+}

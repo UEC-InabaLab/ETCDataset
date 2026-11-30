@@ -1,0 +1,277 @@
+{
+    "dialogue_id": 904,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "状況を振り返って、不安な気持ちになっています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "自分が感じている不安と心細さを相手にわかってもらおうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "共感してもらうために普段感じる不満を相手に共有しようとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "落ち込んでいる相手の感情に共感しました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の話に共感したことを伝えようとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手と同じ不満を共有しようとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "理解してもらえたことで、もっと状況を知ってほしいと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "自分の体験したことをさらに詳しく説明したいと思いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分の経験を交えてさらに不満を漏らそうとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "心配ごとを共有したいと思っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "備蓄米を購入できたことをすごいと思っていることを伝えようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "現状への不満を共有しようとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手の反応を受けて、どうにもならない状況に不満を募らせました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "政府に対する憤りを伝えようとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "現状の対策不足への不満を共有しようとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "自分も同じように失望していることを伝えたいです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "自分が不満に思っていることも伝えようとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分の感じる不満を交えつつ相手の意見に共感を示そうとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "理解を得られて、苛立っている感情をもっと打ち明けたくなりました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "状況の理不尽さに納得していないことを説明しようとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手が共感を示したのでさらなる不満を共有しようとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手の強い感情に共感し、自分も嫌な気持ちになっていることを示しました。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の意見に共感し、自分が不信感を抱いていることを知ってもらいたいと思いました。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "現状への憤りを示そうとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "自分が提示するように、相手のことも教えてもらいたいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "自分がどこでお米を買っているかを伝え、相手の状況についても知りたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分の対応策について示しつつ相手はどうしているか聞こうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手の話しを興味深いと感じました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "自分の状況を相手に伝えようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分の状況を思い出して気の進まなさを感じていました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,288 @@
+{
+    "dialogue_id": 425,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "隣人の部屋からうるさい音が聞こえてきて腹立たしく感じています。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "近隣の騒音による不快感と苛立ちに耐え兼ね、その苦しみを訴えようとしています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分の辛い状況を相手に分かってもらいたいと感じています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "音の大小に関係なく一度気になりだした音はストレスになると感じています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手に共感し、自分も同じような不快感を覚えています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の状況を察して、共感を示したいと感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "部屋を決める際に防音について調べておけば良かったと後悔しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "事前の確認不足を反省し、後悔と落胆を感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の共感力に喜びを感じています。自分の後悔も伝えて話を広げたいと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "住んでみないと分からないことがあると共感しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自分を責める相手をフォローし、事前確認の難しさを示して慰めようとしています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "現実的な対応の難しさを示して、慰めたいと感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "部屋選びでは角部屋が理想的だと感じています。バスルームからの音が意外にもストレスと感じています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "生活音に日常を脅かされる不快感と、物件選びへの悔しさを相手に伝えようとしています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "実際の検討すべき具体例をあげて、対策を共有したいと感じています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手の意見に賛成しています。相手がどんな対策をしているのか尋ねています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手に共感し、現状を解決する方法が気になっています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の言葉に深く納得しています。具体的な対策を聞いてみたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "大した対策ができていないようです。騒音をかき消すくらいテレビのボリュームを上げるのがやっとという感じです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "解決策がなく落ち込み、我慢するしかないと感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "正直な状況を伝えて、その中でも自分に出来ることを相手に伝えたいと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手の対策をポジティブに捉えています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の状況が少しでも良くなることを願っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の対策を褒めたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "賃貸物件では自由に対策をすることができず、やれることをやろうという気持ちのようです。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "賃貸という制限へのもどかしさと、やられたらやり返すしかない現実への苛立ちを感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分の状況を説明して、少しでも前向きにいきたいという気持ちを共有したいと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "騒音にストレスを感じることはこれからも続くと推測し、現状維持で成り行きを見守るしかないと感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の憤りを受け止め、事態が落ち着くことを願っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の状況を思いやって、柔らかい言葉をかけたいと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        }
+    ]
+}

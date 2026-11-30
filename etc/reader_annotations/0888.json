@@ -1,0 +1,275 @@
+{
+    "dialogue_id": 888,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HZ",
+                    "emotion_transcription": "毎日の積み重ねの成果が出てうれしいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "自分に課した取り組みと成果をアピールしたい思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "日々の継続的な努力が報われたことを嬉しく思い、相手に伝えることで、達成感を分かち合おうとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HZ",
+                    "emotion_transcription": "そんなに早く走れなくてもいいと思います。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手の話に感嘆し、自分自身の不甲斐なさを実感しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手が目標を達成する能力に対して感銘を受けつつ、自分とのギャップを自虐的に話すことで、相手を立てながら親しみやすい雰囲気を作ろうとしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HZ",
+                    "emotion_transcription": "自分に合ったフォームがみつかって嬉しいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手が褒めてくれたので、自分の成果をもっとアピールしたくなりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自分の継続的な努力が実を結んだことに誇りを感じ、自分の成長を相手に共有しようと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HZ",
+                    "emotion_transcription": "フォームでタイムが変わるのは気になりました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手から参考になるような話を引き出したいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手から知識を得ることによって、自分の能力を向上させたいと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HZ",
+                    "emotion_transcription": "実際に効果があったことを伝えたかったです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "自分の体験から得たことを相手に伝えようと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自分の経験に基づいたアドバイスをすることで、少しでも相手の役に立ちたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HZ",
+                    "emotion_transcription": "経験に基づく良いアドバイスが欲しいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手に感謝しつつ、さらなるアドバイスを求めようと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手のアドバイスに感謝し、自分の悩みを相手に共有することで、さらに知識を得たいと考えています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HZ",
+                    "emotion_transcription": "同じ悩みがある人のためになりたいと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "自分の体験を交えつつアドバイスしようと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自分の過去の苦労を振り返りつつ、自分なりの解決策を相手に教えることで、相手の不安を解消してあげたいと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HZ",
+                    "emotion_transcription": "やはり経験者のアドバイスはためになると思いました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手の話が参考になったので実践したくなりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の具体的なアドバイスが自分のこれまでの習慣を見直すきっかけになり、今後の改善に向けて前向きな気持ちを抱いています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HZ",
+                    "emotion_transcription": "同じ話題で話せて楽しかったです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "ポジティブな会話になったので満足しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自分の知識が相手の役に立ったという実感から、改めてトレーニングへの意欲を高め、相手への感謝の気持ちを抱いています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HZ",
+                    "emotion_transcription": "有益な情報が得られて満足です。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手との会話が励みになり、やる気が湧きました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手のアドバイスによって背中を押され、心から感謝の気持ちを抱いています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

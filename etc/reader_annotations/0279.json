@@ -1,0 +1,279 @@
+{
+    "dialogue_id": 279,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "自分が不安に感じ取り組んでいることを知ってもらおうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "来る地震に備えて若干の恐怖を感じている",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "自分の被災経験を相手に話したいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の取り組みを素晴らしいと思ったことを伝えようとしました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "防災ができておらず恐怖を抱えています",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の行動を褒めたいです。何もできていない自分が情けなく感じました。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "以前の自分の心構えについて知ってもらおうと思いました。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "反省をしています",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "自分も以前は何も備えていなかったことを話します。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手がしていることに対して興味を抱いて、知りたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "興味を持って防災について聞いています",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の防災意識や具体的な準備物も知りたくなりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "自分の準備していることを説明しようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "備えを述べて若干の恐怖を感じています",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "現在実践していることを相手に伝えました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の取り組みに触発されたことを知らせようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "自省して前向きに準備をしようと決意しました",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の話から自分も行動を起こしたい気持ちになりました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "自分がなぜこのような取り組みをしているかを分かってもらいたいと思いました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "将来の地震に恐怖を感じています",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "日本は地震の多い国であることを実感しています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の話に同意し、自分も取り組もうと思ったことを伝えようとしました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "同調しています",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "自分の防災意識の低さを認識し、改めたい気持ちです。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手にもうひとつ助言をして参考にしてもらいたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "そのほかの対策を相手にアドバイスしています",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手に共感し、防災のポイントも伝えます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の配慮を素晴らしいと思ったことを伝えようとしました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "感嘆しています",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の言葉で自宅の状態が心配になりました。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,276 @@
+{
+    "dialogue_id": 76,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "車に乗る時は、気持ちにゆとりをもって周囲に配慮しながら運転することが大切であり、こうしたドライバーとしての自分の信念を知って欲しいと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "周りに対する配慮の大切さを感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "日々の運転で気を配っていることを具体的に相手に伝えます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "事故防止のため安全運転を心がける相手の考えを評価し、精神的に余裕のないドライバーの運転は危険であり、怖いと感じています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "心にゆとりを持つ事の大切さに同感しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の話を聞き運転に対する姿勢が素晴らしいと感じます。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "運転中、特に歩行者の挙動に苛立ったり、冷や汗をかきそうになることがありますが、それでも冷静さを失わずに運転しており、自分にはドライバーとしての自負があります。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "思いやる気持ちを忘れそうな時の対処法を伝えたいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "運転していると時々不安や怒りも感じます。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "歩行者の飛び出しには驚かされますが、それでも冷静に安全運転ができる相手を素晴らしいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "とっさの判断力に敬服する思いです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手は様々な状況を常に想定していることが分かりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "普段は余裕をもって運転している自分でも、時間がない時は焦ることもあると認めたうえで、それでも安全運転の心がけは欠かせないと、気を引き締めています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "余裕のない時ほど慎重にならなければと思えています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "焦りを感じる状況を想像すると不安です。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手の話に強く同意し、余裕をもって運転することの大切さを強く再認識する思いです。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "重要な気持ちの持ち様に同感しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "焦らず安全運転することの重要性を認識しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "先に自分は毎日運転すると話したので、相手がどれくらいの頻度で運転するのか、興味を持っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "気になる運転頻度が知りたいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手はどれほど運転するか気になり尋ねます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "自分も一応、免許は持っているけれど、ほとんど運転しないので、毎日車に乗りながら、安全運転への心がけを欠かさない相手に対し、尊敬の気持ちを持っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "気恥ずかしい思いと羨ましい思いが交錯する心情です。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "自分の現状を正直に伝えました。相手は目標にしたいドライバーだと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "実は自分も、事故が怖くて長いことペーパードライバーだったけれど、大切な家族の送迎のために、必死で練習して、安全に運転できるように努力した経緯があると説明したうえで、かつては相手と変わらない状態だったので、称賛される程ではないと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "同じ立場からの脱出理由を伝えたい重いです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "自分ペーパードライバーであると伝えました。当時の練習の様子も話します。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "確かにずっとペーパードライバーでも、子供がいると運転が必要になることもあり得るし、相手を見習って、自分も運転の練習を再開しようという気持ちに傾いています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "感化されてヤル気にスイッチが入った思いです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の実情を知り驚くとともに自分も運転を練習したい気持ちになりました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        }
+    ]
+}

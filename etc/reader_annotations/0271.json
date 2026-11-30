@@ -1,0 +1,277 @@
+{
+    "dialogue_id": 271,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "悲しかった話を聞いて欲しいと思いました",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "買おうと思っていた服が売り切れていて、落胆した気持ちを相手に伝えました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "買い物で失敗した話を聞いてもらいたく話を持ち掛けてみました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "相手の話が気になりました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手に同情し、その服のことに関心を抱きました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "相手が欲しがっていた服がどのようなものか興味がわいてきました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "なんであの時買わなかったのか後悔しました",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "最後の1着だったワンピースを逃してしまい、深く悔やみました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "改めてもう一度その服を思い出してみると後悔でしかない自分を共感してもらいたかったです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "相手を励まそうと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "落ち込む相手を元気づけようと、服のセンスを褒めました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "相手がとても残念がっているので、少し相手を持ち上げて気をそらしてあげたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "相手にそう言われて更に悔しくなりました",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "人気の高さを実感しつつも、わずかな時間の差で逃した悔しさに苛立ちました。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "人気の服とは思えないけれど、自分が店を離れたことをとても後悔していることを分かってほしいと思いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "どんな状況だったのか気になりました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の悔しさに共感し、売り切れてしまった状況に興味を示しました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "相手の気を逸らそうと話題をずらしてみたいと思い質問しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "判断を見誤ったと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "空いていたため大丈夫だと思って油断した自分に深く後悔しました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "思い返すと自分のとった行動に後悔の念しかないことを共感してほしいと思いました。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "更に相手を励まそうと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の気持ちを和らげ、未来への期待を込めて励ましました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "後悔していても始まらないので、諦めて前を向いていって欲しいと願いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "相手の人は優しいなと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の励ましに感謝し、次は即決しようと前向きな気持ちを抱きました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "相手の言葉に気持ちが楽になって、今回の出来事を反省にしたいという気持ちになりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "相手の話を聞いて、今後は自分も気をつけようと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の決意を後押しし、その学びを自分の事としても受け止め、共感しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "相手が話してくれたことが自分にとっても教訓になったことを伝えたいと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

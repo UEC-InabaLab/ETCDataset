@@ -1,0 +1,278 @@
+{
+    "dialogue_id": 975,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "今後の生活に不安があることを知って欲しいと思いました",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "心配事を共有したいと思っています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "これからの生活を考えると心配です。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "相手の話に共感しました。自分の思っていることも話してみようと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手が不安に思っていることに同調しました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "自分も苦労している人を想像しすると心配な気持ちになりました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "他にも自分が知っている情報を共有しようと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手に共感してもらえて、もっと話しを広げたいと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "世の中の厳しい情勢を思い浮かべるとさらに不安な気持ちです。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "相手の話を聞いて、沢山困っている人が居て心苦しくなりました",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "大変な状況を想像して不安な気持ちです。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "大変な思いをしている人のことを思い浮かべ心配に感じます。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "相手にもっと自分の情報を話して共感してもらいたいと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "自分が心配していることを共有したいと思いました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手も同様に感じていて少し嬉しくなりましたが今後も大変さは続きそうで心配です。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "相手の言うことはもっともで、今後どうなるんだろうと考えてしまいました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "自分なりの見解を相手に示したいと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の考えに理解を示しましたが、有効な政策の実行は難しそうに感じました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "自分の意見を相手に伝えたいと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手の話を受けて、自分からも意見を伝えたいと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "自分が考える具体的な解決策を話してみました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "相手の意見に共感しつつ、自分の意見を言いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "話の中で、不満に思う気持ちを強めてきました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の考えには納得すると同時に政府に対して不満を感じました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "政策に呆れていることを知って欲しいと思いました",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手の感じている不満に同調しました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "政府の現状を考えると不満が募ります。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "自分も同じような考えだと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "不満に思うことを伝えています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "今後の政府に自分が期待することを伝えました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

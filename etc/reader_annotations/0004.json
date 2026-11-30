@@ -1,0 +1,285 @@
+{
+    "dialogue_id": 4,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "先日経験した理不尽な出来事を相手に分かってもらいたいです。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分が経験した出来事の怒りと迷いを相手に聞いてもらおうとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "当時のことを思い出して自分の怒りを相手と共有し共感を得たいと思いました。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の話を聞き、同様の嫌な経験を思い出しました。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分にもあった似ている体験を話して、相手の怒りを理解できることを示そうとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "自分の体験を思い出しながら相手に共感しました。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "迷惑な行為に本当に困っています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "別の体験を思い出して怒りを相手と共有し、共感してもらおうとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手の共感を得られたので話を広げてみました。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "若者の身勝手さに怒りを感じるとともに親のしつけにも疑問を持ちます。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "最近感じている不満の原因について考えようとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "会話の流れから自分の思いを伝えてみました。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "どの年代にも迷惑な人がいます。家庭内での教育が大切です。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手の考えからこうあってほしいという願望を伝えようとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手の話に同調しつつ、自分の思いを重ねてぶつけてみました。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "生活する上での最低限のマナーを身につけてほしいです。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手の意見に賛同し共感を示そうとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手の思いに共感しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "自分の親と最近の親を比較するとしつけができていないことに驚きます。",
+                    "emotions": [
+                        "怒り",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分を引き合いに出して感じている不満を相手と共有しようとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "過去の記憶とは様変わりした現実を嘆いています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "世代間の違いを感じますが、最近の親の教育は理解できません。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分と同じことに不満を感じている相手に共感を示そうとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手の話に共感し同調しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の意見に共感します。正しいしつけがされていないと大人になった時に困ります。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "持論を交えて相手の不満に共感を示そうとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "話の流れから不満に感じていることを吐露しました。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "家庭の指導の大切さを実感するとともに今後の世代のために正しい教育を期待します。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "不満に対する相手の考えと自分の願望が一致したことに共感を示そうとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手の話に同調しつつ、今後への期待を述べました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

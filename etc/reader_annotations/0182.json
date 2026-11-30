@@ -1,0 +1,276 @@
+{
+    "dialogue_id": 182,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "仕事について話したいと思いました",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "うまくいかず辛い状況を訴えています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "自分の無能さと大変さを打ち明けて少しでも楽になりたいと思っていました",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "もっと深く聞きたいと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の状況に関心を持ち、より詳しく知ろうと質問しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手の様子から、そういう仕事なのかなと思って聞いてみました",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "仕事内容について踏み込んで話そうと思いました",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "詳しい状況を説明し、辛い気持ちを強調しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手の質問に、現場のことを思い出してマイペースでできないことを伝えたかったです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "相手の状況や気持ちをわかろうとしようと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の状況から気持ちを想像し、共感を示しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "一蓮托生な共同作業は大変だと思いました",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "自分が感じていることを伝えたいと思いました",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の意見に同意して、辛い気持ちをより詳しく訴えています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手がわかってくれて嬉しかったです。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "経験を確認したいと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の状況をより深く知ろうとしています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手とのペースが合わない理由が気になり、聞いてみました",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "自分の状況を伝えようと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "自分の状況を知ってもらいたいと思い説明しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手の質問に正直に答えました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "相手の気持ちに寄り添いながら、アドバイスもしたいと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の状況に共感しつつ、慰めたい気持ちでいたわる言葉をかけています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手はきっとまじめなんだな、と共感しながら気遣いたくなりました",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "自分が陥っている状況を説明しようと思いました",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の意見に同意しつつ、焦りからそれを実行できないことを嘆いています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手の好意をありがたく思いつつも、そう言ってられない状況になすすべがない感じです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "相手に寄り添いたいと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "とにかく相手を慰めようと思い言葉をかけています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "自分にできることはないと思ったので、後押しするような言葉をかけました",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        }
+    ]
+}

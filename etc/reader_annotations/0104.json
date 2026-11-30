@@ -1,0 +1,280 @@
+{
+    "dialogue_id": 104,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "親として子供の過ちを正す気持ちを感じます。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "怒りを感じた状況を理解してほしいです。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "自分が怒りを感じた状況を説明しています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手に共感し筋を通したやり方を願っています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の感情に共感しました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の怒りに共感して、それに対する自分の意見を伝えています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "自分だけではなく妻がショックを受けたことを心配しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "不満が出ない状況にしていたのに、家族も残念に思っています。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の意見に対し、自分がしていた対応を説明しています。また、妻が受けた衝撃も分かってもらいたいと思い、伝えています。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手の子供の今後を憂いているかのように思えて実は嫌味を伝えている。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "現在の状況から、今後が心配なので対策を伝えます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "最悪の状況を想定し、相手がした対応について正しかったと評価しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "自分の子供のこの先を心配しています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "被害が家庭外に及ぶことが心配です。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の想像に同調し、それを避けたいという希望を伝えています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "遠回しに相手に子供の躾を厳しくした方がいいと促しています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "現在しておいたほうが良いことを伝えます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "自分の想像を更に発展させて強調し、同じ意見を繰り返しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "改めて自分たちの教育が足らなかったと痛感しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "子どもとの関わり方に悩んでいます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手に、自分の状況の難しさを分かってもらいたいと思っています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "現代における子供の教育の難しさを嘆いています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "現代の子育ての大変さが伝わるようです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "具体的な事例を挙げて、より強く相手の意見に共感しています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "自分の時は厳しかったという気持ちを思い出しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "以前の子育てとは状況が違います。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "自分の体験を話し、共感してもらいたいと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "自分の経験から親のありがたみを感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "親の愛はしっかりと感じていました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "自分の同じような体験を挙げて、相手に同意しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

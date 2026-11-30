@@ -1,0 +1,276 @@
+{
+    "dialogue_id": 312,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "負けて落ち込んでいます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "敗北の悲しみに打ちひしがれています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分の部活での体験を相手に共有したいと感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "謙虚さや前向きな気持ちを持っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "ショックを受けている相手の事を褒めています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の素直な姿勢を褒めたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分の弱さを認めています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "自分の弱さに情けない気持ちになっています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分に対する情けなさを相手に吐露したいと感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "負けても前向きに、次に期待しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "落ち込んでいる相手を慰めようとしています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の様子を慮って、思いやりの言葉をかけたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "練習に意欲的で勝つことを願っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "相手からの慰めに感謝し、少し前向きな気持ちになっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の優しい言葉に感謝の気持ちを伝えたいと感じています。これからの目標を相手共有したいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "向上心を持つことを良いと感じており、関心を持っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "相手の向上心を褒めています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の前向きな姿勢を褒めたいと感じています。さらに話を詳しく聞いてみたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分の役割に誇りや自信があります。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "どんな言葉をかけられるのかとドキドキしています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "話を親身に聞いてくれる相手の質問に対して誠実に答えたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "責任感を持ち役割を果たしていることに、自信や誇りを感じています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "責任あるポジションだった相手を尊重しようと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の状況を想像して、前向きな言葉をかけたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "プレッシャーに圧倒され、練習の成果を出せずにいる焦りや不安を感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "自分が試合を左右する存在である事への悩みを打ち明けています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分の抱えている悩みを相手に分かって欲しいと思っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "チームの一員として協力し合い、相手を励まそうとする気持ちです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "相手を励まそうとしています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の気持ちを察して、相手を励ましたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

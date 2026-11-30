@@ -1,0 +1,289 @@
+{
+    "dialogue_id": 16,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "最近発生した高速道路の逆走事件で、犠牲になってしまった方々への哀悼の意を示しました。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "逆走という危険な行為によって死者が出たことに対して悲しみを感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "いたたまれない感情を相手と共有しようとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "ここ最近痛ましい自動車事故が頻発していることへの悲しみの気持ちを伝えました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "朝の報道で事故のニュースをやっていたことを思い出し、他人事じゃないと感じ、強い恐怖と不安を感じています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手の出した話題に怖い気持ちがあることを伝えようとしました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "高速道路の逆走事故が頻発する背景に対して、強い関心を抱いていることを伝えました。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "高齢ではないのに逆走していたことに対し疑問を感じるとともに、不快感を覚えています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分が疑問に感じたことについて相手の意見を聞こうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "認知力が衰えている高齢者だけでなく、若い世代のドライバーの間でも逆走事故が増えていることに対して、不安の気持ちを抱いていることをアピールしました。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "高齢者以外でも逆走が起きることに対して戸惑い、危険を身近に感じ、恐怖を感じています。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手の疑問について考えて答えを出そうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "高速道路の逆走事故に関して、自分なりに考え得る原因と再発防止策を提唱しました。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "逆走を防ぐためには、道路構造を変えるなどの対策が必要だと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "状況から自分の考えを相手に伝えようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の意見に賛同しつつ、逆走事故が減ってほしいと願っている感情を示しました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "個人の努力だけでは防げない道路環境の不備に対して憤りを感じ、道路環境の改善が早急に必要であると思っています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分が感じている不満を相手と共有しようとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "逆走事故の防止策が実現しづらい現状を強調し、道路会社への怒りをアピールしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "費用を理由に安全対策をしない会社に対して不信感を抱くとともに、怒りを感じています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手が示した不満について、改善できないと思う理由を述べようとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の意見に賛成しつつ、事故を防ぐためにはドライバー一人一人の意識を高めていくしかない現状への悲哀の気持ちを示しました。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "社会全体に対して落胆し、自分たちが注意するしかないという諦めの気持ちを抱いています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手の考えに共感と落胆があり、自分ができることは何かを示そうとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "たとえドライバー一人一人が気をつけていても、逆走車と出くわしてしまった時の対処方法には限界があることへの危機感を示しました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自分が同じような目に遭ったらどうすることもできないという、強い不安と恐怖を感じています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分に降りかかる状況を想像して、恐怖を覚えたことを伝えようとしました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の発言に賛同しながら、逆走車に対する恐怖心への共感の気持ちをアピールしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "逆走車のことを想像すればするほど、恐怖心が増し、不安で仕方ありません。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "状況を想像して、相手の感情に共感を示そうとしました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        }
+    ]
+}

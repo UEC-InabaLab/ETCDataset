@@ -1,0 +1,282 @@
+{
+    "dialogue_id": 374,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "自分が驚いていることを聞いて欲しかったです",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "物価を思い出し驚いています。この思いを共有したいです。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "最近の物価には驚かされています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "自分も物価高に驚いていることを伝えたかったです",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に共感し、値段を見て驚いたことを思い出しています。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "同感です。色々な物価が高くなっているように思います。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "自分の考えている対策を共感してもらいたいと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "自分なりの改善案を伝えてみました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "自分の考えについて意見が欲しいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "相手に共感したのと、自分の知っている情報を共有したいと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に共感を示し、昔の事も思い出していました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "理解できます。輸送に火ついて他のことも思い出しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "残念なことに、その話は流れたことを伝えたいと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手の発言を受け、自分も昔を思い出しました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "なくなったことが残念に感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "残念な気持ちと、今後も不安だなと思いました",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "現状が続くのか、この先も心配です。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "物価に関する不安を共有したいです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "格差も酷いことを相手に知ってもらいたかったです",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "世の中、不幸だと感じていることを伝えました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "大企業への不満を共感してもらいたいです。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "確かにそうで、自分は節約していることを相手に知って欲しいと思いました",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に共感し、自分の物価高対策と苦労を伝えました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "手取りのほうに主に共感しています。自分の事情も知ってもらいたいです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "みんな苦労してるよなと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に同情し、肯定しました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "苦しい状況に共感しています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "もっと良い対策がないかなと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "自分ができる事をするしかないと思います。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "あきらめのような気持ちもあります。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                }
+            ]
+        }
+    ]
+}

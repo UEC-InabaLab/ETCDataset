@@ -1,0 +1,280 @@
+{
+    "dialogue_id": 805,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "今後のことを考えて楽しみな気持ちでいます。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "今から楽しみにしている映画のことを相手に伝えたいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "楽しみにしている事がいくつもある嬉しさを噛みしめている心境です。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手の話しに理解を示しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の気持ちに理解を示しつつ、どんな映画であるか気になりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "内容を詳しく知りたいと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手の質問に答えることで、自分のことをもっと知ってもらいたいと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "アニメ映画に魅力を感じていることを正直に伝えたいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "共感を得る事が出来るか反応が気になります。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手に共感し、その状況に関心を強めました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "アニメ映画の魅力はよく分かります。映画館で見る良さも話したいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "自身の体験以外で得る事が出来る思いを想像し期待が膨らんでいます。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "共感を示してくれる相手に、話しを広げたいと思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "おすすめの映画の良さを伝えました。もう一度観られることを願っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "感動できた作品を知っているか確認してみたい思いです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "状況を振り返って少し切ない気持ちになり、相手にも理解を求めています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "おすすめ映画の良さと完結して感じることを話しました。残念な点は良さかもしれません。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "同じ感動を味わえている事を伝えたい思いと、同じ感覚であるか知りたい思いです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "状況に共感し、前向きな考えを伝えたいと思いました。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "作品の現状と推しを失い残念な気持ちを相手に理解してもらいたいです。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "好きな作品を語れる喜びと、自分で変える事が出来ないストーリーに少しの寂しさも感じています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手の反応に共感を示しました。話しが楽しいので、もっといろいろなことが聞きたいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の話に理解を示しつつ、推しのことを尋ねます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "新しい情報を知りたい思いです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手からの質問に、自分の気持ちを正直に伝えています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "推しを伝えました。相手が好きなキャラクターについても質問します。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "答えるのも嬉しく感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手の考えに共感して、よく理解できることに興奮しました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の推しを褒め、自分の推しを話しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "同じ思いに嬉しさを感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

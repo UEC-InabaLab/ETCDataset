@@ -1,0 +1,307 @@
+{
+    "dialogue_id": 454,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "犬の散歩中に起きた不自然な遭遇に怖さを感じています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "日常生活の中で不意に感じる危険や不快な出来事に対し、恐怖心や不信感を抱いています。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "あの怖い体験を、誰かに聞いてほしいと、期待しています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手を心配しどんな人何か知りたがっています。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "驚くとともに相手の身の安全を心配し、状況を把握することで力になりたいと思いました。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "変だけじゃよく分からないから、もっと詳しく聞きたいと思っています。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "おじいさんの言動に恐怖を感じています。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "おじいさんの威圧的な態度に対して強い怒りと不快感を感じています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "この怖さが伝わるかな、同情してほしいなと期待しています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手にも問題があるのではないかと探りを入れています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手に事実確認をすることで、状況を正しく知ろうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "ああ、オシッコの問題か･･･この人はマナーを守っているのか、気になり始めています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "その時はに重きを置いて相手に説明しいます。さらに他の飼い主も被害に遭っていることを伝え話を逸らしています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "周囲で被害に遭っている状況を目の当たりにし、理不尽な行為に対して恐怖心が増えるとともに、強い警戒感を抱いています。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "私のマナーが疑われたのかな、他の人にもからんでいることを伝えて、自分の正当性を主張しようと思いました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "おじいさんの言動に疑問を感じています。過去に何か被害にあったことを根に持っていると推測しています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "おじいさんの行動に対して憤りを感じ、不安を抱える相手の心情を理解し、相手に寄り添おうとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "なんか変なおじいさんにからまれて、犬を散歩させないわけにもいかなくて、大変だなと同情しています。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "今の時代、どんなひどいことをされるのか分からないと不安がっています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手に同意しつつ、身体的な危険を感じて不安が高まっています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "やっと私が悪くないことが伝わったかな、でも、他の心配事もあることを、聞いてほしいと思っています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手におじいさんと遭遇しないような方法を考えるように促しています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の恐怖心に共感し、現実的な解決策を一緒に考えることで相手を安心させたいと思っています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "何か改善策を提案できないかと、知恵を絞っています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "怒り",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "散歩の道順を変更してもおじいさんと遭遇する可能性があり怖がっています。認知症を疑っています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "対策はしているものの、効果が出ないことへの無力感と、予期せぬ遭遇への不安を感じています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "この怖さが伝わったのはよかったけど、何か対策も提案してくれないかなと期待しています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手が言うようにおじいさんが認知症であるかもしれないことに共感しています。問題が起こる前に警察に行くべきと促しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の恐怖心に対し、具体的な対策を提案することで、少しでも状況が良くなることを願っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "現代らしい問題だなと思うと同時に、どうしようもないもどかしさも感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                }
+            ]
+        }
+    ]
+}

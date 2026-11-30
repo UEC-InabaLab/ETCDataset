@@ -1,0 +1,277 @@
+{
+    "dialogue_id": 315,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "焦りや不安を感じている状態です。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "自分の要領の悪さに悲しみを覚えています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分の思うようにいかない現実に対する悩みについて相手に分かって欲しいと思っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "困難な状況でも前向きに捉えて、先輩を尊敬しています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "相手は悪くないのだと伝えて慰めようとしています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の気持ちを察して、思いやりの言葉をかけたいと感じています。前向きな視点を伝えたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "先輩との差に対して、尊敬・憧れなど、少しの焦りを感じています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "書いていて自分がますます情けなくなってきます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "現実的な差を実感していることを相手に伝えたいと感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "先輩との経験の差を理解し、共感や慰めの気持ちを持っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "相手を慰めたい気持ちになっています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分の経験も踏まえて、相手を慰めたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "追いついていけないことへの焦りと不安を感じています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "将来への不安も胸によぎってしまっています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "親身に話を聞いてくれる相手に対して、自分の正直な気持ちを吐露したいと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "相手を励まして、安心させようとする気持ちや尊敬の念を抱いています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "相手を安心させたくて、先輩との会話を提案しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の心を少しでも和ませたいと感じています。さらに相手の先輩の立場を想像して、愛のある言葉をかけたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "先輩の言葉に対して、慰めや励ましを期待しているが、実際には辛さや苦しさを感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "先輩に対する申し訳なさが蘇ってきています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "先輩の優しさも感じつつ、出来ない自分を責めてしまう事を正直に打ち明けたいと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "相手の気持ちを理解しつつ、過度に気にしすぎないようアドバイスをしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "相手を安心させたくて、慰めの言葉を重ねています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の心境を察しながらも、時がたてば分かることがあると大らかな気持ちでいることを勧めたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "感謝の気持ちと努力して追いつこうとする意志を持っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "何度も励まされた事で少し前向きな気持ちと感謝を覚えています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の言葉に感謝の気持ちを伝えたいと感じています。相手のおかげで前向きな気持ちになっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "前向きな気持ちを伝えて応援しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "相手が少し前向きになってくれた事に安堵しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手を強く励ましたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

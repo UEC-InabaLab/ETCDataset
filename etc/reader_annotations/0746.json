@@ -1,0 +1,284 @@
+{
+    "dialogue_id": 746,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "自分が被害者になってしまうのではないかという不安を分かってほしいと思いました",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "最近気を付けていることを相手に知ってもらいたいと思いました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "状況に対する不安感を訴えています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手の気持ちに共感です。ケガだけでなく障害が残ることも怖いと思いました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "事故にあったときのリスクを考え、注意することが大切ということを相手に伝えようとしました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の実感に同意を示し、具体例を挙げてより強調しています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "こっちが用心しなきゃいけないやるせなさを感じます。でも車の挙動をみて警戒してしまいます",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "のんびり出かけたいが、やはり警戒していなければならないと感じることを伝えようとしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "状況に治する不満を訴え、不安感を高めています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "スピードオーバーな車を見る方が多いかなと思い、自分の意見を述べました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "運転する速度の速い車を見かけると不安に思うことを伝えようとしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の感情に同意しつつ、不安感を和らげようと状況に対する推測を述べています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "そういわれてなるほどと思いました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の話に同感したことを伝えようとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の提示した事例を聞いて、より不安感を高めています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "急ぐ理由にも大きな社会問題があることを思い出しました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "昨今の人手不足も車の運転が雑になっている原因なのではないかという推測を相手に伝えようとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の考えに共感を示しつつ、不安感を和らげるつもりで一般的な理由を推測し伝えています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "トラック運転手だけでなく、自分が見聞きした高齢ドライバーの事故もそうなのか、聞いてみたいと思いました",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の意見を受け、高齢者ドライバーの存在についても言及しようとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の考えを聞いて、その状況に嫌悪感を示すとともに、更に想像を広げ不安感を高めています。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "原因の多層化、複雑さを改めて思いました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の意見に同感しつつ、いろいろなことが重なり、この状況ができあがっていると思うことを伝えようとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の考えに共感しつつ、諦めの気持ちで現状を受け入れようとしています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "個人レベルでの対策は無理があると思いました",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "交通事故を防ぐ取り組みが十分ではないことを指摘しようと思いました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の意見に共感し、困難な状況を嘆いています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手の言うことに同感です。社会的、技術的に防止策を考えるべきだと思いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の意見に同調し、本格的な取り組みが必要だと伝えようとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の意見に同意を示し、前向きな気持ちに切り替えて提案しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

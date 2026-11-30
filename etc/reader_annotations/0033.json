@@ -1,0 +1,275 @@
+{
+    "dialogue_id": 33,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "同僚が自分の仕事を止めてまで助けてくれた親切さに感謝し、喜びを感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "同僚の協力にとても感謝しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "嬉しかった出来事を伝えて、共感を求めています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の状況を微笑ましく思い、共感して喜びを感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "相手が喜んでいるので、自分もうれしくなりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "自分の経験と照らし合わせ、相手の感情に共感しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "信頼できる同僚の存在を誇らしく思い、恵まれた環境に満足感を得ています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "自分の同僚を信じることができることはうれしいことです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の共感に強い同意を示しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手に同意し、頼れる存在の重要性を実感しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "相手の話に共感できました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "自分の環境に照らし合わせ、より共感を強めています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "仕事面だけでなく個人として支えてくれる友人の存在を望んでいます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "友人のことについても話したくなりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の意見に対し、より対象を広げて共感を強めています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手に共感し、一人でも友人が欲しいと思っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "相手の話に共感できたので、友人がいると安心できると思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の意見に同意して、質問を返すかたちでより強い共感を求めています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "職場での心の支えの重要性に納得し、相手の職場環境に関心を抱いています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "相手のことも聞いてみたくなりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の意見に同意して、具体的な例を挙げ、相手に同じ質問を返しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "恵まれた環境の相手を羨ましく思い、自分の職場の人間関係に寂しさを感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "自分には相手のような同僚がいないことが悲しいです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "自分の環境を嘆き、相手の環境にうらやましさを感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の状況に同調し、自分の経験から相手を安心させたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "相手に頼れる同僚がいないことを悲しく思い、自分の経験を話しました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "以前の自分も同じ環境にあったことを伝え、ほかの方法を取っていたことを伝えて相手を慰めようとしています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手のアドバイスに納得し、その大切さに深く共感しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "相手の言葉に勇気をもらえました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の意見に共感し、気持ちが楽になっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

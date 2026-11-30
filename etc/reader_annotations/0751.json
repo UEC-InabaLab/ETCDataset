@@ -1,0 +1,296 @@
+{
+    "dialogue_id": 751,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "外交政策に対して恐怖や不安を抱いています。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "自分が感じていることを相手に理解してもらいたいです。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "アメリカの状況について感情を共有したいです。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "詳細は不明ながら、関税の状況に驚きや関心を持っています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "詳しい政策は不明ですが、今感じることを伝えました。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "細かくは知らないものの共感はします。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "課税業況に対して驚きや困惑を感じています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "具体的に不満に感じることを伝えます。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "関税のすごさについてもっと共有したいです。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "比較的マシな状況に対して、安心感や多少の自信を持っています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "もっと苦しい地域もありそうです。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "くわしくないので相手の考えを聞きたいです。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "疑問や戸惑いを感じています。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "言葉ばかりの関係に疑問を抱きます。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "あまり相手に同調はできず、不安のほうが上回っています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "将来の不確実性に対して、不安や心配を感じています。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手に同情し、将来を考えた時に心配なことも話しました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "相手に同調しています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "新総理の就任や石敗さんなど、同情や共感を抱いています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "総理大臣の苦労を想像しました。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "日本の状況についても考えています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "過去の関係性を振り返り、現状の困難さに対して共感や不安を感じています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "総理大臣が変わるとそれなりの苦労がありそうです。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "相手に同調しつつ、以前の日本に話題を広げています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "平和や安定を望んでいます。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "今後暮らしやすい世の中になることを願います。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "不安もありつつ、祈るしかないとも思っています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "未来の希望や願いを強く持ち、幸せを願いたいと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "日本ばかりでなく世界中が安心できることを祈ります。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "相手よりはもう少し前向きに同調しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

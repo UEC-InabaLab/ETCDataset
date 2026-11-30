@@ -1,0 +1,297 @@
+{
+    "dialogue_id": 480,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "自分の健康管理の甘さを恥ずかしく思い、ガッカリしています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "最近起きた体の変化を相手に知ってもらおうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "連休、楽しかったけど、落とし穴があったなと落ち込んでいます。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "自分欲望をコントロールできなかったことを情けなく思い、後悔しています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分も相手と同じ状況であることを話して共感を示そうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "ここに同じ人がいたと思って、ほっとしています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "好ましくない行動を正当化した自分を情けなく思うと同時に、相手の気持ちに共感しています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手も自分と同じであることに安心感を覚え、自分も同じ考えであることを伝えようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "同じような、自分に甘い人がいたと思って、ちょっとほっとしています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "連休と言う特別な状況の中で、気のゆるみが生じたことを反省し、悔しく思っています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分の行動に後ろめたさを覚えて反省を示そうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "話しながら、自分の自制心のなさに、ちょっと落ち込んでいます。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "連休中の自分の行動を振り返って反省する一方、相手がどのような行動をとったのか気になります。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分のした行動をあげて、相手はどうだったかを知ろうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "自分の行動を振り返って落ち込みつつ、相手がなんで太ったか気になっています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "欲望をコントロールできなかった自分の弱さが腹立たしく、情けないと思います。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分の好みを交えて相手の質問に答えようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "怠惰な食生活も、人それぞれだなと、落ち込みつつ、新鮮な気持ちになっています。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "後悔している相手の気持ちはよく理解できるし、あらためて連休中の健康管理の難しさを感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手との好みの違いを理解しつつ共感を示そうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "ジャンルは違っても、何かに惹かれる気持ちは同じなんだよなと、しみじみ感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "体に悪いと分かっていることでも、都合の良い言い訳をしてしまう自分に嫌悪感と苛立ちを覚えます。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分の行いを振り返り妥当性があったことを示そうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "きっと言い訳も同じような感じになるんだろうなと、ちょっと乾いた笑いが起こっています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "過去の失敗は取り返しがつかなくても、同じ状況にある人と、お互いに励まし合って状況を改善しようという前向きな気持ちも生まれています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "お互いの行動を反省して次にとるべき行動を提案しようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "折角だから、一緒にダイエットも提案しようと、張り切っています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手の提案を受けて、気持ちを切り替えて努力しようと考えています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手の提案を受けて自分の行うべき行動を示そうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "本当にダイエットしようと、気持ちを新たにしています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        }
+    ]
+}

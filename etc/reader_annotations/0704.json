@@ -1,0 +1,276 @@
+{
+    "dialogue_id": 704,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "活躍する大谷選手への尊敬の念を伝えたい",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "誇らしく思います",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "メジャーリーグで活躍する大谷選手を見て、同じ日本人として嬉しく感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "共感できる内容であるという思い",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "同調してニュースに対して楽しみな気持ちです",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "自分も大谷選手から目を離せず、スポーツニュースをチェックしてワクワクしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "実際に試合を見れないという残念な気持ち",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "制約を残念に思います",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "日本との時差の関係もあり、リアルタイムで試合を見られないことから、スポーツニュースが大事な情報収集源になっていると感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "ニュースであっても活躍を聞くと心が晴れることを伝えたい",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "相手に同調しつつも、ホームランのニュースが喜ばしいことを想起しました",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "自分もニュースで大谷選手の最新情報を得ているのですが、リンク先の動画でホームランを打ったシーンを見ると爽快な気分になります。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "期待と楽しみな気持ちを伝えたい",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "大谷に期待している気持です",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "今シーズンも好調らしいので、このまま活躍を続けてくれると期待しているし、とにかく彼の活躍は誇らしく、嬉しいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "共感してい気持ち",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "大谷に期待しています",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "あとに続いた他の日本人選手もメジャーリーグに進出して成果を上げているのを見るのも本当に嬉しいし、大谷選手も後5年はメジャーでプレイして、楽しませて欲しいと期待する気持ちでいっぱいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "大谷選手だけでなく、日本人選手への期待が膨らんでいる気持ち",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "ほかの選手の活躍も楽しみです",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "メジャーに進出する選手も毎年のように出ているし、自分たち野球ファンの楽しみもさらに増えるだろうと期待しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "日本が世界に羽ばたいている状況を嬉しく思っている",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "期待の余韻を感じています",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "国内のプロ野球チームからメジャーに進出する選手が増えているのは、WBCの影響だと思うし、その存在意義を評価したいと思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "楽しみなことを伝え、共感してほしい",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "来年の大会が楽しみです",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "来年開催予定だというWBCも、今から待ちきれないほど楽しみにしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "共感を伝え、一緒に楽しい気持ちになりたいという思い",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "相手に同調して楽しみな気持ちを感じています",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "WBCを早く見てみたいという気持ちが自分にもあるので、相手と楽しみを共有したいと思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

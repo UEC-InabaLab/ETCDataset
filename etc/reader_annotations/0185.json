@@ -1,0 +1,285 @@
+{
+    "dialogue_id": 185,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "同年代の人が、自分よりずっと頑張っていて、ちょっと後ろめたいです。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分の友人の雄姿を相手に分かってもらいたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は友人の過酷な状況を思い出して、その努力に胸が締め付けられるような切なさと不快心配を抱いていました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "話には聞くけど、本当にそんな人がいるんだなと、続きを聞きたくなっています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の友人の状況を想像して、すごいことであると伝えたいと感じています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は相手の友人が置かれた状況を思い浮かべて、その苦労に寄り添いながら慎重に言葉を選んで理解を示しました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "改めて誰かに話すと、友人は本当にすごいなと、尊敬の念を抱いています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "友人の素晴らしい点を相手に伝えたいと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は友人の強い意志と努力を思い返して、その姿勢に胸を打たれつつ、過酷さを思うと切なさと心配が混在する気持ちでした。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "病気は大変だけれど、制限がある方が、目標に向かって頑張れるのかもしれないと思っています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の友人を褒め称えたいと感じています。自分を下げて、さらに褒めたいと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は友人の強さに深く感心し、その努力を思うと胸が締め付けられるような切なさを抱きつつ、率直な敬意を示していました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "思い出すと、同級生は、自分と年が近いのに、自分よりずっと努力しているなと、感動しています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分が刺激を受けた内容を相手に伝えて、感動を分かってもらいたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は友人の必至な姿勢に深く心を動かされて、その強さを思うと切なさと尊敬が混在する気持ちで振り返っていました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "目標に向かって一生懸命な人は、清々しいなと思っています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の友人の素晴らしさをに対して心から尊敬の気持ちを持っていることを伝えたいと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は相手の友人の強さに深い敬意を抱いて、その前向きな姿勢に心を動かされながら、温かく称賛したい気持ちでいました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "同級生を通して、目標を達成する尊さを、実感しています。同級生を、心から尊敬しています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "良い結果になったことを伝えて喜びを共有したいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は友人の努力が実を結んだ瞬間に、深い感動を覚え、晴れやかな姿を見てこみ上げる喜びと安堵で涙が溢れました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "本当にすごい人だし、よかったなと、ほっとしています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手に祝福の気持ちを伝えたいと感じています。自分の喜びも相手と共有したいと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は相手の友人の努力が実ったことを心から喜んで、その温かい話に触れて自然と嬉しさがこみあげてくる気持ちでいました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "自分も目標に向かって頑張る勇気をもらった気がしています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "友人から学んだ内容を相手に伝えて共有したいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は友人の姿から深い学びを得て、その強さに胸を打たれながら、人が困難を乗り越える力の尊さをしみじみ感じていました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "歴史上の偉人の話よりも、身近な人の頑張りの方が、影響を受けるなと、清々しく思っています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分も励まされたことを相手に伝えたいと感じています。話してくれたことに対して感謝の気持ちを伝えたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "相手が話をしてくれた内容に深く感銘を受け、自分も励まさされました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

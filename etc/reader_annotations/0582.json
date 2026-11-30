@@ -1,0 +1,276 @@
+{
+    "dialogue_id": 582,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "最近、地震などの災害が多いから心配だけど、他の人は対策してるのかな。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "災害に対する備えについて相手に聞きたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "災害時に備えて情報を収集したいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "他の人は何をしてるのか気になります。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "質問に答えてから、相手にも聞こうと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "対策をしないと不安を感じます。どんな対策があるか知りたいです。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "最低限のことしかしてないけど、これでいいのか心配だ。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "災害に恐怖を感じています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "後悔しないように、なるべく備えをして出来ることをしています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "雷の対策って、何をすればいいのだろう。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "自然災害は本当に怖いと思いました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "地震はある程度していますが、雷はどういう備えをしていいか分からず不安です。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "落ちたらどうしようと思ってしまいます。停電も嫌だし。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "雷の被害のことを考えると、恐ろしい気持ちになりました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "いつ雷が落ちるのかと不安が大きいです。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "他の人は、雷の対策しているのだろうか。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "雷が怖いので、雷に対する準備が知りたくなりました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "どんな対策をしていいか分からないですが、何もしていないと不安です。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "停電が心配ですからね。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "自分が知っていることをアドバイスしようと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "これ以上はどのように備えていいか分からず、準備不足で不安です。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "良いことを教えてもらえてよかった。参考にしたいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "相手の話に共感することができました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "備えがあると安心感が変わるから、備えをしっかりしたいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "備えておくだけで、少し安心できると思うんです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "その他にもいろいろな災害が起こる可能性があると思いました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "予測出来なくて不安はありますが、心構えをしたいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "参考にして、備える準備をしたいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "準備をしておくことの大切さを知りました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "真剣に備えに対して、取り組みたいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

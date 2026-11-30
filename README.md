@@ -3,6 +3,7 @@
 [![License: CC BY-NC 4.0][cc-by-nc-shield]][cc-by-nc]
 
 The Emotion Transcription in Conversation (ETC) Dataset is a Japanese dialogue dataset of approximately 1,000 conversations. Each utterance is paired with an emotion transcription, a natural language description of the speaker's internal emotional state at the time of the utterance. The dataset also includes emotion labels corresponding to the emotion transcriptions, as well as speakers' personality traits (TIPI-J).
+For each utterance, three readers who did not participate in the dialogue described how they thought the speaker felt and assigned emotion labels to their descriptions.
 
 This dataset was constructed as a benchmark for the task of Emotion Transcription in Conversation (ETC): describing the emotional states behind speakers' utterances in natural language.
 
@@ -11,36 +12,80 @@ This dataset was constructed as a benchmark for the task of Emotion Transcriptio
 
 > [!NOTE]
 > The published data has been quality-checked, and dialogues considered ethically problematic have been excluded.
-> Please note that the analysis reported in the [paper](#-citation) is based on the dataset prior to the exclusion of such dialogues and may differ from the statistics of the published version. Additionally, speaker names have been replaced with anonymous IDs assigned by the dataset creators.
+> Please note that the analysis reported in the [paper](#-citation) is based on the dataset prior to the exclusion of such dialogues and may differ from the statistics of the published version. Additionally, speaker and reader names have been replaced with anonymous IDs assigned by the dataset creators.
 
 > [!CAUTION]
-> The dialogue content in this dataset was collected via crowdsourcing and does not represent the beliefs or opinions of the dataset creators or their affiliated institutions.
-
+> The dialogue content and the emotion transcriptions in this dataset were collected via crowdsourcing and do not represent the beliefs or opinions of the dataset creators or their affiliated institutions.
 
 ## 🌟 Statistics
+
+**Dataset overview**
 
 |  | ETC Dataset |
 | --- | --- |
 | # Dialogues | 997 |
-| # Speakers | 198 |
-| # Utterances / emotion transcriptions | 9,970 |
 | Utterances per dialogue | 10 |
-| Avg. utterance length (characters) | 42.72 |
-| └ Speaker | 44.65 |
-| └ Listener | 40.79 |
-| Avg. emotion transcription length (characters) | 28.88 |
-| └ Speaker | 28.91 |
-| └ Listener | 28.85 |
+| # Dialogue participants | 198 |
+| # Readers | 46 (24 also participated in other dialogues) |
+| Readers per utterance | 3 |
 | # Emotion categories | 7 (Ekman's 6 basic emotions + Neutral) |
 | Language | Japanese |
+
+**Utterances and emotion transcriptions**
+
+<table>
+  <thead>
+    <tr>
+      <th rowspan="2">Type</th>
+      <th rowspan="2">Count</th>
+      <th colspan="3">Avg. length (characters)</th>
+    </tr>
+    <tr>
+      <th>Overall</th>
+      <th>Speaker</th>
+      <th>Listener</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Utterances</td>
+      <td align="right">9,970</td>
+      <td align="right">42.72</td>
+      <td align="right">44.65</td>
+      <td align="right">40.79</td>
+    </tr>
+    <tr>
+      <td>Emotion transcriptions by dialogue participants</td>
+      <td align="right">9,970</td>
+      <td align="right">28.88</td>
+      <td align="right">28.91</td>
+      <td align="right">28.85</td>
+    </tr>
+    <tr>
+      <td>Emotion transcriptions by readers</td>
+      <td align="right">29,910</td>
+      <td align="right">31.15</td>
+      <td align="right">31.61</td>
+      <td align="right">30.69</td>
+    </tr>
+  </tbody>
+</table>
+
+The Speaker and Listener columns refer to the role of the participant who wrote the original utterance.
 
 ## 📁 Data Structure
 
 The `etc/` directory contains the dialogue data (`dialogues/*.json`) and speaker personality trait data based on TIPI-J[^1] (`personality_traits.json`).
+Reader annotations are stored in `reader_annotations/*.json`.
 
 ```
 etc/
 ├── dialogues/              // Dialogue data (one file per dialogue)
+│   ├── 0001.json
+│   ├── 0002.json
+│   ├── ...
+│   └── 0997.json
+├── reader_annotations/     // Reader annotations (same filenames as the dialogues)
 │   ├── 0001.json
 │   ├── 0002.json
 │   ├── ...
@@ -158,6 +203,50 @@ The personality trait data includes TIPI-J (Japanese version of the Ten-Item Per
         }
         // ...
     }
+}
+```
+
+### 👥 Emotion Transcriptions and Labels by Readers
+
+Three readers who did not participate in the dialogue read the conversation up to and including the target utterance. The speaker's own emotion transcription was hidden from the readers. Each reader inferred how the speaker felt at the time of the utterance, wrote an emotion transcription, and selected one or more of the seven emotion labels for that transcription.
+
+Each file in `reader_annotations/` corresponds to the file with the same name in `dialogues/`. Within that dialogue, match utterances by `turn` and `role`. If a reader participated in another dialogue, their `annotator_id` matches their participant ID.
+
+| Key | Type | Description |
+| --- | --- | --- |
+| dialogue.reader_annotations | list (dict) | Annotations for the utterance, one per reader (3 in total) |
+| dialogue.reader_annotations.annotator_id | str | Reader ID |
+| dialogue.reader_annotations.emotion_transcription | str | The reader's emotion transcription for the utterance |
+| dialogue.reader_annotations.emotions | list (str) | Emotion labels the reader selected for their own emotion transcription |
+
+**Example: [`etc/reader_annotations/0945.json`](etc/reader_annotations/0945.json)** (first Speaker utterance only)
+
+```json
+{
+    "dialogue_id": 945,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "人間関係構築を難しいと感じ、悲しくなっています。",
+                    "emotions": ["悲しみ"]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "人間関係の難しさに悩んでいます。その難しさを相手にも共感してほしい気持ちです。",
+                    "emotions": ["該当なし"]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分の考えを示しつつ相手の状況への考え方を知ろうとしました。",
+                    "emotions": ["該当なし"]
+                }
+            ]
+        }
+    ]
 }
 ```
 

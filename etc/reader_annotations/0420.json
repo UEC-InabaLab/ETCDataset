@@ -1,0 +1,278 @@
+{
+    "dialogue_id": 420,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "最近起きた不幸を話して気持ちに寄り添ってもらおうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "深い喪失感と悲しみに苛まれています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "辛い出来事を話して気持ちを理解してもらいたいです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手に同情し、共感できることを示そうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "過去の自分の同じような体験から、相手の悲しみに共感し、深く同情しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "動物を亡くすことの悲しみは十分伝わります。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "過去を思い出して悲しい気持ちになりました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "ただでさえ悲しみが抑えられないのに、ふとしたきっかけからその悲しみが強まることに苦しんでいます。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手も同じ経験をしていました。今の辛い気持ちを伝えたいです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手の悲しみに寄り添って共感を示そうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手の状況を客観的に分析して、慰めようと思うけれど、それでも悲しみの大きさは簡単に乗り越えられないほどで同情するほかないと思っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "自分が経験したことを思い出し、相手の気持ちが伝わってきます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分の悲しみと現状を理解してもらおうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "いつまでも悲しんでいる自分に苛立ちながらも、やはり悲しくてつらいことには変わりがないのは事実です。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手に共感してもらえました。今の不安な気持ちをさらに理解してほしいです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手の悲しみに共感を示して自分の体験からアドバイスをしようとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手に深く同情しながらも、自分の過去の体験から悲しみを癒す方法を伝えることで、少しでも相手の力になろうとしています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "当時の経験と気持ちを相手に伝えます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分の感じているつらさを相手に理解してもらおうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "愛犬が亡くなり、その存在の大きさを認識するにつけ、一層悲しい気持ちが強まっていくようです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "楽しかった思い出がよみがえり、深い悲しみの中にいます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手と同じ悲しみを感じることで共感を示そうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "自分の過去の体験から、相手の喪失感を共有しようとしています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "辛さを実感する出来事を相手に共有します。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "悲しみを乗り越えるためのことを始める考えを示そうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "悲しみは癒えないものの、何とか前向きに生きようとしています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "今の気持ちを切り替える方法を考えています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手の考えを受け入れ、気遣いを見せようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "ペットロスから立ち直ろうとする相手を励まし、優しく見守りたいと思います。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の考えを聞いて安心しました。今後のことが少し心配です。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

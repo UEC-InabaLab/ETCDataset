@@ -1,0 +1,291 @@
+{
+    "dialogue_id": 199,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "現在継続している不満に対して相手に理解してもらいたいと感じています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "詐欺メールが連日送られてくるので、強い憤りを抑えられません。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "最近起きている出来事を思い出す度に怒りを覚えます。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手の心情を理解し、自分もそうであると感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "このような迷惑行為が蔓延するのは、デジタル通信が普及してきた社会の弊害だと、相手の気持ちに同調しています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "迷惑メールの多さには自分も驚いています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手も同じ気持ちである事を察し、更に自分が困っている事を共感字てもらいたいと感じています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "メールだけでなく、不審なセールスや電話にも迷惑しており、本当に止めて欲しいと憤っています。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手に気持ちが伝わったようで嬉しくなりましたが、他にも迷惑していること考えると心配になります。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手の意見をくみ取り、その上で自分が知っている事を相手に伝えたいと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "詐欺メールの被害に遭う高齢者も多く、特に最近はマイナンバーカードを悪用した犯罪が増えていることに、不安な気持ちにさせられます。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "被害者は高齢者が多そうなことと最近の犯罪傾向も伝えます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手の意見に対する自分の客観的な予想を相手に伝えたいと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "新手の詐欺が次々と登場していることを不安と怒りを感じています。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "あらゆる手段で騙そうとする詐欺が腹立たしいです。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "現状に対する自分の怒りを表明すると同時に、その現状を憂いています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "人の不安な気持ちを利用するやり方は卑劣な行為と考えており、社会不安が増大していることに失望しています。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "犯罪者に嫌悪を感じると同時に辛い現状に嘆いています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手の意見に同調し、自分も怒りを感じていると表明しています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "詐欺の手口を考えるくらいなら、そのエネルギーを別の良いことに使えば良いのに、詐欺師達していることに理解に苦しんでいます。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "詐欺の他にやるべきことをしない犯罪者に怒りを覚えます。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手の怒りに対して自分も共感していると表明しています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "何かを考えだす能力があるなら、悪いことではなく、人の役立つことに使えば良いと言う相手の意見に強く同意し、犯罪者に嫌悪感と怒りの気持ちを感じています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手に賛同し、自分の意見も伝えます。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "今の状況は完全には解決はしないので各自が自衛すべきと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "公権力による取り締まりや規制だけでは限界があるので、自分達一般人がこれまで以上に警戒し、対策をせざるを得ない現状に諦めに似た気持ちになっています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "警察の対応には限界があるため一人一人の危機感が重要になることを話したいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手の意見に同意しつつ、違う角度からの解決策もあるのではと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手の考えに同意したうえで、アナログ化やデジタルシステムの改善など、冷静な気持ちで詐欺対策を考えようとしています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "個人の注意が重要に感じつつ、自分が他に思いつくことも伝えます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

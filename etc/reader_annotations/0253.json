@@ -1,0 +1,283 @@
+{
+    "dialogue_id": 253,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "猫と過ごした時間にとても満足しており、この幸せな気分を共有したいと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "嬉しい出来事を相手と共有したいと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "日常の楽しかった出来事を相手と共有したいと感じています。さらに、相手の楽しかった出来事に興味を持っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の猫のいる生活を羨ましく思い、自分も映画を楽しめたことに満足しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手の質問を受けて、自分も楽しかったことを知ってもらいたいと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手をねぎらいたいと感じています。自分も猫が好きだけど飼っていないことを示したいと感じています。さらに、相手の質問に誠実に答えたいと思っています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "名前しか知らない作品への興味が湧いたため、感想を聞いてみたいと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手の話しに興味を持ったことを伝えたいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "答えてくれた相手に感謝しています。相手の返答に興味を膨らませています。もっとよく知りたいと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "好きな作品の魅力を相手に伝えるのが楽しく、恐怖要素を気遣いながらも、ぜひ見てほしいと勧めています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "自分のことに興味を持ってもらえて嬉しいと思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の質問に上手に答えたいと思っています。世界観や雰囲気を伝えたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自分の好みに合う作品を勧めてもらい、新しい楽しみが出来たことを嬉しく思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "面白そうなことを教えてもらえて、気持ちが高ぶっています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手のおすすめポイントに好奇心を膨らませています。さらに実際に実行に移すことを相手に示して、喜びを伝えたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手がホラー好きと知って嬉しくなり、より多くの選択肢から楽しんでほしいと思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手の反応が心地よく、もっといろいろな話しをしたいとわくわくしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の嬉しそうな様子に喜びを感じています。さらに情報を伝えて喜んでほしいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "ドラマ版があることに驚きながらも、待ちきれないほどワクワクした気持ちでいっぱいです。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "楽しい話題を共有してくれる相手に感謝しています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手がくれた追加情報に喜びを感じています。楽しみが出来て興奮しています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手が気軽に楽しめるよう、見やすさをアピールしつつ、猫との時間も気遣っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手の反応が心地よく、自分も楽しい気持ちでいます。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "作品のおすすめポイントをさらに伝えたいと感じています。猫とのひとときも提案して相手に喜んでほしいと思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "提案された観方に共感しつつ、自分の猫に邪魔される光景を想像して微笑ましく幸せな気持ちになっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手の提案を受けて、楽しい気分でいます。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の提案に喜びを感じています。現実を想像すると理想通りにはいかないことを伝えて、冗談ぽく少し笑ってほしいと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "猫との微笑ましい様子を想像して和み、相手が存分に楽しんでくれることを願っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手の悩みをほほえましく受け取りました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の言葉を良い方向に捉えて、楽しい雰囲気になるように伝えたいと思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

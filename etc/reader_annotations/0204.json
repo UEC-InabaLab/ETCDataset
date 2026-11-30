@@ -1,0 +1,276 @@
+{
+    "dialogue_id": 204,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "今後の政府の政策に期待しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "給付金の受給は不確定でありながらも、将来を想像して期待感で胸がいっぱいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "給付金が仮に支給されるのであれば嬉しいと思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の話を聞き初めて政策を知りました。今後の計画を聞きたいです。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "政府からの給付金という話題に興味を持ち、相手の使い道を聞くことで、会話を広げようとしています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "給付金の話があることに少し驚いています。相手の使い道も気になっています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "実際は迷っている最中で決めていません。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "使い道は決まっていませんが、自分の欲しいものを具体的に挙げることで期待感を高めています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "給付金が支給されたとしてもどう使おうかは決まっておらず悩んでいます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の意見に理解を示し、自分の希望も伝えます。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手に共感し、自分も同じものが欲しいという願望を共有しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手が望むスイッチ2購入に共感しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手から予想外の話を聞きました。さらに詳しく聞いてみます。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手と同じものが欲しいという共通点に親近感を抱きつつ、情報を共有しようとしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手が同じものを欲しがっていることに驚いています。相手がどんなゲームが好きなのか気にしています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "面白そうなゲームを紹介しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自分の趣味を相手と共有できる喜びを感じながら、気分を高めています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "おすすめのゲームは深く遊べる内容であることを伝えたがっています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の話を聞いて興味が湧きましたが自分に合わないかもしれません。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "ゲームの難易度が高いことに驚きつつも、興味を示しています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "初耳のゲームの内容が難しそうで不安に感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "自分の経験を伝えることで、相手にもプレイしてもらいたいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自分の体験談を相手に伝えることで相手の不安を払拭し、ゲームの最新作への期待感を相手と共有したいと思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "難しいゲーム内容ではあるがそれ以上に面白いと感じ続編も楽しみにしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の話を聞き、欲しいものに確信を持てそうです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の話を聞いて購入意欲が高まり、改めて給付金が支給されることへの強い期待感を抱いています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手の話を聞いている内に給付金が支給されることを願っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手と同様に欲しいものが出てきました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手と目的を共有できたことに満足感を覚え、自分の期待感も高まっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "もし給付金が支給されたらスイッチ2当選に望みを抱いています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

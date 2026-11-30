@@ -1,0 +1,281 @@
+{
+    "dialogue_id": 936,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "昨日の夜、亡くなった飼い猫が突然現れたことに驚くと同時に、色々な気持ちがこみ上げてきた。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "昨日見た夢で悲しい気持ちになったことを相手に分かって欲しいと感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "夢から覚めた後の悲しみと寂しさを思い出しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "大切にしていたことを思いつつ、犬を飼っていたときに同じ気持ちだったと伝えたい。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の気持ちを察して、思いやりの言葉をかけたいと感じています。自分の経験も重ねて、相手に共感しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "自分の体験談を交えつつ、相手に共感を示しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "何匹も飼っていたのに、別れというのはまったく慣れることがないと思っている。犬とはどれくらいの期間一緒にいたのか知りたい。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "ペットの死はいつも辛いことを相手と共有したいと感じています。相手のペットについて詳しく聞いてみたいと感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "相手も動物を飼っていたと知り、興味が湧いています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "6年ほど付き合いがあったものの亡くなってしまった。ペットは家族のようで、亡くなると辛い気持ちがある。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の質問に対して誠実に答えたいと感じています。さらに相手の心境を察して優しい言葉をかけたいと感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "自分の体験と、相手の気持ちを想像して悲しみが胸に湧いています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "ペットの影響で、心に穴が開いてしまうような状況が続きやすいのは確かだと思っている。亡くなった猫のことを思い出すと色々な考えが巡ってくる。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "ペットを亡くしたときの気持ちを相手と共有したいと感じています。さらに夢の中のペットが温かくて、自分の寂しさを紛らわせるために出てきてくれたのかもしれないことを嬉しく感じています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "ペットを失った悲しみと、夢の中で再会できた喜びが同時に湧きおこっています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "大事にしていたことで、また逢いたいと思っていたのかもしれないと感じている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の様子から、相手の想像に同調して、心が和むような言葉をかけたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "相手の感傷的な気持ちに寄り添って、優しい言葉をかけています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "元気な姿で出てきたのは驚きだった。晩年の介護のことを考えると信じられない気持ちがある。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の言葉に喜びを感じています。自分の実情も交えながら、嬉しい気持ちを相手に共有したいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "晩年の苦労した回想と思わぬ再会によって嬉しさと寂しさを同時に感じています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "優しく介護してもらったことで、幸せを感じて戻ってきてくれたのかもしれないと考えてみた。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手のペットの立場になって相手を褒めたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "相手の心を癒せればいいなと思いながら、慰めの言葉をかけています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "話してくれたことに感謝しつつ、色々とできたことがあったのかなと考えるものの、元気を出すために来たものと解釈してみた。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の言葉に感謝の気持ちを伝えたいと感じています。自分の中にぬぐい切れない気持ちもあるけど、前向きにとらえていきたいと思っていることを相手に伝えたいと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "感傷的な気持ちになりながらも、気遣ってくれる相手へのうれしさも感じています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "悲しき気持ちにならないように来てくれたと思っており、いい関係を持っているなと考えている。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手のことをより励ましたいと感じています。相手とペットの関係を素晴らしいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "相手を気遣い、相手と猫の関係性を褒めています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

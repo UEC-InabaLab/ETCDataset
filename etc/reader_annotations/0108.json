@@ -1,0 +1,284 @@
+{
+    "dialogue_id": 108,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "自宅にやって来たリフォームのセールスマンの対応に追われてしまい、せっかくゆっくり過ごそうと思っていた連休を台無しにされたみたいで、ガッカリした気持ちです。",
+                    "emotions": [
+                        "怒り",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "のんびりできない休暇を嘆く思いです。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "休暇中に起きた出来事に驚きと嫌悪を感じます。",
+                    "emotions": [
+                        "驚き",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手に同情すると同時に、その訪問販売員に執拗な勧誘を受けたのか、気にかかっています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "状況を詳しく知りたい思いです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手に同情し、詳しい内容も聞きたくなりました。",
+                    "emotions": [
+                        "驚き",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "築年数の古い家なので、修繕が必要な箇所がいくつもあると指摘されましたが、連休明けに再訪問するとのことで、不安な気持ちでいます。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "休暇の邪魔は追い払えても再度の厄事に困惑している思いです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "実際の詳しい内容を相手に伝えました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手がリフォーム業者の言いなりになってしまうのではないかと心配し、修繕工事の必要性やメリット等の詳細を十分に確認して欲しいと願う気持ちでいます。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "悪徳業者に騙されないか心配する心情です。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "当時の状況を想像しつつ、詐欺などのトラブルの可能性も心配に感じます。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "警察の情報から、その販売員は近隣に出没している悪徳リフォーム業者だと思われ、次回の訪問時には断るつもりでいるので、相手には心配せず、安心して欲しいと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "被害を未然に防ぐための手立てを伝えたい思いです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の話を聞いて不安に感じます。今後の対策も話します。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手が騙されないで済みそうだと分かって安心し、嘘も方便で断るのが良いと思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "上手く回避できるよう助言したい思いです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "やはり詐欺の可能性が高そうで心配になります。良さそうな対処法も伝えます。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "連休中のせいか、悪徳リフォーム業者とは連絡が取れず、早く断りたいのにイライラさせれています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "休暇中も気が休まらない状況に苛立ちを感じています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "現状を詳しく相手に伝えながら不安と怒りを感じます。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "悪徳業者を撃退するのはなかなか大変なので、相手が問題なく断れるか不安になると同時に、連休明けまで上手く断る理由を考え出して欲しいと願う気持ちです。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "何とか被害に遭わずに済むように願う思いです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の話で業者に怒りを感じました。今後トラブルに発展しないことを祈ります。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手の気遣いをありがたく感じながら、問題がこじれれば警察の力を借りるつもりなので、腹を据えて対応する気気持ちになっています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "最悪のケースも視野に入れ何とかする決意です。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手に気遣ってもらえて嬉しく感じます。今後の対応も話します。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "警察の存在は心強いし、相手に同調すると同時に、これ以上悪徳業者に困る人が出ないことを願う気持ちです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "同意して事が起きないよう思いを込めたい気持です。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "警察に相談するのが一番の解決法だと感じました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

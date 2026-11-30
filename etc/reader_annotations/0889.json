@@ -1,0 +1,278 @@
+{
+    "dialogue_id": 889,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "些細な日常の出来事をただ呟いてみました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "ようやく待望のラーメンを食べることができました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "食べたいと思っていたものをやっと食べることが出来たことへの満足感を抱いています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "大した話ではないと分かりつつも、とりあえず気になったことを尋ねてみたくなりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "塩ラーメンが好きなのか確認します。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の話に興味を持ち、さらに話を広げようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "質問に対して率直に返答しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "質問に対して回答します。塩ラーメンが好きです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "好物を楽しんだ喜びと、健康を気遣う抑制的な気持ちが混在しています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "会話が広がらないので、さらに気になったことを尋ねてみました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "ラーメンの具材に関して質問をしてみます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の葛藤に共感し、相手を肯定することで、ポジティブに会話を広げようとしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "質問には素直に答えようと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "簡単なトッピングでも十分満足でき喜びもあるが驚きもあります。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "ささやかな幸福を嚙みしめるとともに、小さなことにも満足を見出せる自分の前向きな気持ちを肯定しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "率直な相手の心持ちを褒めたい気分になりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "相手の長所と捉え褒めます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手を尊重し、相手の考えが前向きで素晴らしいものとして温かく受け入れています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "褒めてくれた相手のことに興味が湧きました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "謙遜しつつ相手に関して質問を投げかけます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "褒められたことへの照れくささと喜びを感じつつ、相手に関心を向けて会話を広げようとしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "最近の出来事を振り返りながら、この場に相応しいエピソードを絞り出しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "良いタイミングでパソコンが購入でき嬉しい思いをしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "買い物で得をしたことへの満足感と、嬉しい出来事を相手に共有しようと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手の体験談を聞いていたら高揚感が伝染してきました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "高い出費ですが良い買い物をしたと感じました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の幸せを自分の事のように喜び、親近感を高めています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "会話を締めくくる洒落た表現を思いつきました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "互いの満足を共有できて嬉しいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "会話を通じて満足感を分かち合えたこと自体に価値を感じ、心温まる充実感を抱いています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

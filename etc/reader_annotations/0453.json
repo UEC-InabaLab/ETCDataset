@@ -1,0 +1,292 @@
+{
+    "dialogue_id": 453,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "最近、経験したヒヤリハット運転について伝えたいと思いました",
+                    "emotions": [
+                        "怒り",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "原付を運転している時の体験を思い出し、苛立ちと恐怖感を覚えています。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "事故になりそうだった当時の事と、その恐怖を思い出しています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "相手に共感したことを伝えたいと思いました",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手が事故を起こしそうになったことに心配しつつ、迷惑を掛けてきた人に対して怒りを感じています。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "相手が覚えた恐怖に共感しつつ、運転マナーの悪い人に怒りを覚えています。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "運転手の態度の悪さを伝えたいと思いました",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "迷惑を掛けてきた人が笑っていたことを思い出して、怒りと嫌悪感をおぼえています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "追い抜きをしてきた運転手に対する怒りが湧いています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "共感したことを伝えたいと思いました",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "迷惑を掛けてきた人に対して怒りと嫌悪感を感じています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "運転手に対する怒りと嫌悪、失望感といった負の感情が湧いてきています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "自分が経験したことを説明しようと思いました",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "迷惑を掛けてきた人が想定外のことをしたことを思い出し、恐怖しています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "運転手の行動に驚きや呆れの感情を覚えています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "相手に寄り添いたいと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手の人が事故に遭わなくてよかったとホっとしています。また、自分が気を付けていても事故に巻き込まれることはあるんだと、相手のことも自分のことも不安に感じています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "相手が感じたであろう怖さと、交通事故は自分の注意意識だけでは防げないという怖さを思っています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "自分が経験した話をもっと詳細に話したいと思いました",
+                    "emotions": [
+                        "恐怖",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手の言う通り、自分が気を付けていてもどうしようもないと感じ、運転に不安を抱いています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "追い抜きをしてきた運転手の異常さを思い出して恐怖しています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "相手に共感したことを伝えたいと思いました",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "迷惑を掛けてきた人が意外な行動をとっていたことに驚き、またその行動に対して怒りと嫌悪感を覚えています。",
+                    "emotions": [
+                        "怒り",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "件の運転手に対する驚きと呆れ、怒り、嫌悪感が湧いています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "話しを聞いてもらったお礼を伝えたいと思いました",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手に自分の愚痴のようなものを聞いてもらって一安心しました。また、今回のような目に遭う事もあるからと、自分のことも相手のことも心配しています。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "話を聞いてくれた相手に感謝を覚えながら、運転マナーの悪い運転手に対する警戒心も強くなっています。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "相手に共感したことを伝えたいと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "色々ありましたけど、相手に何もなかったということに安堵しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "相手に怪我が無かった事に安心を覚えています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,284 @@
+{
+    "dialogue_id": 358,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "先週あった恥ずかしい出来事を素直に相手に伝えようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "恥ずかしかった出来事を聞いてほしいです。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "誰かに聞いてもらわないと、気持ちが収まらないほど、恥ずかしかったんです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の恥ずかしい話に興味を持ちました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "どのような体験をしたのか心配です。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "どんな恥ずかしいことなのか、少しだけ興味があります。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "大勢の前で転んだ恥ずかしさや、不注意だった自分への情けなさを相手に共有しようとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "注意不足で人前で転んでしまったことを恥ずかしく感じています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "まさか、あんな場所に段差があるなんて･･･よりによって、みんなが揃っている時に･･･と悲しくなっています。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の気まずさに理解を示し、その羞恥心に深く同情しようとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "人前で恥をかくことの辛さについて共感できます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "まあ、恥ずかしいだろうけど、それほど気にすることもないのに、と思っています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "些細なミスをした自分への悔しさを滲ませ、また同じ失敗を繰り返すのではないかと怯えています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "次も同じ失敗をしてしまわないかという不安も付いて回っています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "もう二度と、あんな思いはしたくないと、脅えています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "落ち込む相手の不安な気持ちに寄り添い、前向きな言葉で相手を元気づけようとしました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "ミス経験したことで得られるものもきっとあると思います。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "それほど気にすることじゃないし、みんな忘れてるかもしれないのに、と感じています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の励ましを受けて前向きに捉え直し、教訓を活かして次は失敗しないようにと決意しています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "不注意によるミスは二度としたくないと思いました。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "本当にもう、あんな思いはしたくないと、心に誓っています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "失敗を教訓に変えた相手の姿勢に感心し、相手の今後を応援する温かい言葉をかけようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "失敗をチャンスと捉えて上手く次に繋げていただきたいなと思います。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "そんなに気にすることじゃないのにと、あまり共感できないでいます。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "恥ずかしさは残るものの、話を聞いてもらえて心が軽くなり、親身に寄り添ってくれた相手へ感謝しています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "恥ずかしい失敗談を聞いてもらえたことは良かったです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "やっぱり誰かに話すと、少し薄れるなと、ほっとしています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の心が軽くなったことを嬉しく思い、勇気出して打ち明けてくれたことに敬意と感謝を示そうとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "自分も役に立てたようでうれしく思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "あの性格なら、また同じことしそうだな、と思ってしまいました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,285 @@
+{
+    "dialogue_id": 410,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "学生自体に悩みを聞いてもらっている人がいると伝えて、その友人はとても誇りに思える人だ。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "学生の頃、悩んでいたことがあったのですが、ある友達が相談に乗ってくれて、ありがたいと思うと同時に、その人のことを誇らしいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "良い友人を持っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "友人を誇れるのは凄いと思っており、自分もそのような関係が構築されればよかったと思っている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手の交友関係を素晴らしいと感じ、自分も古くからの付き合っている友人とは、お互いを誇りに思えるような関係性でいたいと、相手のことを羨ましく感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に共感し、自分も同じようになりたいと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "忙しくなった影響もあって、なかなか会えないことはとても残念だが、話ができるタイミングがあればやってみたい。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "その友人とは、今ではなかなか交流する機会を得られないことを寂しく感じていますが、大事な存在であるという気持ちには変わりがありません。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手の共感を受け、現状を伝えました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "会わないと相手と話す機会もなくなり、色々流れてしまうことがあると思っている。会わないのは後悔することもあるので機会があれば会うべきだと思う。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "自分も、会いたい人に会わずに過ごしていることに悔やんでいる側面があるし、時間が容赦なく流れて行くことを考えれば、相手がその友人にまた会いたいという気持ちに共鳴しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に共感を示し、自分が後悔していることを伝えました。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "友人と話したことを今でも思い出すようになっており、色々と助けてもらったことに感謝している。後悔したくないのはもちろんのことだ。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "過去の思い出を振り返ることもあり、改めてその人に救われてきたと痛感しているので、「会う機会を作らないと後悔しそうだ」と言う相手とは、気持ちを同じくしています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に共感し、今でも友人の言葉が支えになっていることを伝えました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "長く会っていない友人とでも、話がしやすいということは知っている。思い出が影響しているのかなと思っている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "旧友とは、普段から過去を振り返るなかで言葉を交わしたりしているせいか、久しぶりに会った時でも、タイムスリップで戻ったみたいに会話が弾むと聞いているので、相手がその友人に再会したいという思いに対しても、共感の気持ちを寄せています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "昔からの友人について、考えていることを伝えました。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "性格や表情というのは簡単に変わったりはしないと思っており、当時のままだと感じる。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "友人と過ごした日々を懐かしく思うと同時に、人間の表情や人柄は年月が経っても大きく変わらないと思うと、また友人に会いたいという気持ちがこみ上げています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "友人を思い出し、昔が懐かしくなりました。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "友人という存在は、年齢を重ねるごとにかけがえのないものへと変わっていると感じており、学生自体はとても影響すると思っている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "長く生きるほど、友人、それも特に若い時に親しかった人というのは、何にも代えがたい存在だったことを認識するようになったと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "昔を思い出し、大事な時間だったと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "お金で買えるものではないと思っているので、友人に対して感謝しようという気持ちは持つようにしている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "友人というのは、金銭による売買で得られるものではないので、今までの人生の中で自分と交流のあった友人は皆、ありがたい存在であったと改めて感謝する気持ちになっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "友人はありがたくとても大切なものだと思っています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "どこかで再開できることに木退位しており、自分も意見には肯定的な立場である。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手の気持ちに共感を覚え、いつの日か大切に思っているあらゆる友人たちとの再会を果たし、幸せな時間を過ごしてもらいたいという気持ちでいます。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "お互い、また昔の友人達と会えたら良いと思いました。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        }
+    ]
+}

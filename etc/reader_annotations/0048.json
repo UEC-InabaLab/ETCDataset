@@ -1,0 +1,281 @@
+{
+    "dialogue_id": 48,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "せっかくのゴールデンウィークなのに、誰かと遊びに行く予定もなくて悲しさを感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "予定がないことがとても悲しいです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IL",
+                    "emotion_transcription": "連休なのに遊び相手がいないことに孤独を感じていました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手だけでなく、自分もゴールデンウィークは誰とも予定が合わないことを再確認してしまい、悲しい気持ちになっています。一方、相手は仕事で忙しくて無理なのだろうかと驚いています。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "相手に共感したい気持ちになりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IL",
+                    "emotion_transcription": "自分も相手と同じ境遇だと思いつつ、誰とも会えない理由は仕事以外にあるのか関心を持ちました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "せっかくのゴールデンウィークも友達のいない自分には宝の持ち腐れだと、自分自身に対して嫌悪感や怒り、悲しみを感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "友達がいないことが悲しいと思いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IL",
+                    "emotion_transcription": "自分は独りぼっちだと悲しさを感じました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手も自分と同じように友達の少ないタイプだと知って、少し安堵しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "相手に共感するために、自分のことも話しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IL",
+                    "emotion_transcription": "相手を励ますために、自分も友達が少なくて同じなんだとアピールしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手は自分の状況に近く、それだけに自分のことを理解してくれていると感じて嬉しくなっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "相手が自分の悲しみをわかってくれたのでうれしいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IL",
+                    "emotion_transcription": "自分と似た境遇の人に会えて少し安心しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手が自分と似た状況にあることにはホっとしました。しかし、世間から取り残されているという感じはするので、寂しさを感じています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "相手と自分が似たような立場にいると思い悲しくなりました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IL",
+                    "emotion_transcription": "自分と相手の価値観はすごく似ていると感じていました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手が感じている悲しさを自分も感じていると共感し、悲しくなった一方で、自分と同じなんだと安心しています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "人とくらべると悲しくなってしまいます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IL",
+                    "emotion_transcription": "相手の気持ちに共感して心に寄り添いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "色々なイベントがあって外出する人はいますけど、楽しそうに外出している人を見ると羨ましくて嫉妬しています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "自分も外出をしたいと思い悲しくなりました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IL",
+                    "emotion_transcription": "自分も自由にいろんなイベントを楽しみたいと感じていました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "そういった情報はテレビを見ていると入ってくるからといって、ゴールデンウィーク中は情報を入れないようにしている自分に悲しさを感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "相手の気持ちに共感できたのでうれしいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IL",
+                    "emotion_transcription": "周りの影響を受けずに、我が道を行く気持ちでやっていきたいと感じていました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "ゴールデンウィークのことを考えると寂しい気持ちだったけど、相手が自分と同じような人だと知って一安心しています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "相手と話して気持ちがまぎれたので、良かったと思います。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IL",
+                    "emotion_transcription": "自分と似たような人に会ったおかげで勇気を持ちました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

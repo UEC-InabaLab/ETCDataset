@@ -1,0 +1,278 @@
+{
+    "dialogue_id": 572,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "連休中に友達から突然のキャンセルを受けて落ち込んでいます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "友人との約束がキャンセルになり、楽しみにしていただけに落胆しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "この悲しみに寄り添ってくれることを、期待しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "ドタキャンされた相手の気持ちを理解した上で、友人の方への気遣いも見えます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "ガッカリする相手の気持ちを思いやり、キャンセルをすることになった経緯を知りたいと思っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "かわいそうだな、励ませたらいいなと思っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "仕事が入ったとはいえ、ドタキャンにはかなり落ち込んでいる様子です。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "友達に急に仕事が入ったためですが、それでも自分としてはやはり気持ちが落ち込んでしまいました。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "分かってくれようとして、ありがたいな、もう少し愚痴らせてほしいなと、甘えています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "どうしようもない理由を突き付けられた相手に共感しています。相手のスケジュールのことも考えてくれています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "やむを得ない事情だけに、文句を言えない相手のもどかしい気持ちが理解できるし、それが直前になってからのキャンセルだと、本当に困るだろうと相手の気持ちに同情しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "仕事が忙しいって、本当に便利な断り文句だよな、自分も気を付けようと思っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "せっかくの休日だというのにYouTubeを見るしかない様子です。相手はどんな休日なのか知りたがっています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "こんなはずではなかったと悔しく思いながら、暇つぶしに動画視聴をするはめになりましたが、相手がどのような休日の過ごし方をしたのか気になっています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "実は、TouTubeは結構楽しかったし、他の人の過ごし方も、興味がわいています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手からの質問に正直に答えています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "自分は親戚とそれなりの休日を過ごしたけれど、残念な気持ちで休日を持て余していた相手の気持ちに同情しています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "YouTubeも空しいけど、子どもの子守だけも結構空しいものよ、という気持ちになっています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手が楽しそうな休日を過ごしていると感じています。逆にがっかりした話を聞きたがっています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "楽しそうな休日を送った相手を羨ましく思う一方、最近になって自分のように落胆した出来事がなかったのか気になっています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "子どもに相手してもらえて楽しそうだし、きっと充実してたんだろうなと、うらやましくなっています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "GWだというのに贅沢な休日をほとんど何をすることなく過ごしたことを後悔しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "連親戚と過ごしたことで、連休中に自由に過ごせる時間が確保できなかった結果、本来やりたかったことにも取り組めず、有意義な時間を送れなかったことが悔やまれます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "振り返ると、なんだか自分も、充実してないGWだったなと思い、悲しくなっています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手もやりたいことができなかったことに同情しています。次回の休みは有意義に使えることを願っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "充実した連休を過ごしていたと思っていた相手が、実はやりたかったことにも取り組めず、残念な思いをしていることに同情し、次の機会には満足できる休日を過ごせるようにと思っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "案外、充実していなかったんだな、みんなそれぞれに満足感が薄いんだなと、大人になる悲しみに襲われています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手からの同情に感謝しています。お互いに次の連休は充実した休みになれるといいですねと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手の気遣いをありがたく思い、お互いに次は良い休日を過ごせるように、エールを送りたい気持ちになっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "他人から空いてると思われないように、自分の休暇は自分で守りたくなっています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

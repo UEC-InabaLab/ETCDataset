@@ -1,0 +1,281 @@
+{
+    "dialogue_id": 325,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "会議のプレゼンで、間違ったことを堂々と発表したことで恥ずかしい思いをしてしまった。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "自信満々の自分の態度が浮いてしまっていたことが予想され、恥ずかしい思いをしたことを共有したいと思いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "先日の失敗を聞いてもらいたいです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "とても大変なことが起きたことを驚き、どこで気づいたのか知りたくなった。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "プレゼンの先行きに興味を持ち、その後どうなったのか、興味が湧きました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手の出来事に驚き、心配しました。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "質疑応答のタイミングで質問され、間違いに気づいた。自分の中で何も考えられないような状況になってしまった。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "恥ずかしさとともに、プレゼンの評価が低いものになるのではないかという恐れを抱いたことを感じてほしかったです。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手からの質問に、当時の詳細を伝えました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "この状況をどのように乗り切っているのかが知りたい。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "相手はこの困難を乗り越えることができたのか、できなかったのか、できたとすればその方法は自分にも参考になるもののような気がしました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に同情し、その後の事が気になりました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "その場は謝罪をして、しっかりしたものを共有することを伝えている。自分の中で間違いをすぐ訂正し、何とか乗り切れたと思っている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "強く後悔をしたこと、至急対応をしたことで自分の焦り具合を共有したいと思いました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手からの質問に、当時の出来事の続きを話しました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "内容を聞いただけで、かなりつらい状況であることが想像できた。メールを送った後の状況が知りたい。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "プレゼンだけでなくミスにより精神的な負担があったことを労いたいと思いました。リカバリーの結果も気になりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に強く同情し、いたわりたいと思いました。その後の事も心配です。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "参加者の方から反応がないので、状況はよくわかっていない。あの状況を思い出すと、常に失敗したという気持ちが強く出るようになってしまった。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "自信たっぷりの自分の姿をとても恥ずかしく感じたことを共有したかったです。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手からの質問に対し、相手の反応や、その後も恥ずかしさを引きずっていたことを、伝えました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "恥ずかしい過去を思い出すことは自分にもあるので、発言に対しては同意できると思う。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "相手の気持ちを和らげてあげたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に強く同情し、慰めたいと思い、自分も同じようなことをすると伝えました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "相手の発言はとても他dさ良いことだと思っており、多くの人が感じていることを知って少し楽な気持ちを持てた。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "相手の慰めの言葉により気持ちがほぐれました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手の発言のおかげで、少し自分を肯定的にとらえることが出来ました。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "多くの人が経験していることであり、話してくれたことで気が楽になったのは良かったと感じる。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "この先もこのことを相手があまり気にしないでいけるように力になれてよかったです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手を慰めることができたようで、安心しました。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        }
+    ]
+}

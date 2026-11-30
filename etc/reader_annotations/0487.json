@@ -1,0 +1,280 @@
+{
+    "dialogue_id": 487,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "去年入院した時に、県外からわざわざ親類が会いに来てくれたことはとても嬉しかった。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "昨年は健康を損ねて大変だったけれど、子供たちが遠方から病院にお見舞いに駆けつけてくれたことを嬉しく思っています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "去年の事を思い出し、嬉しくなりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "会えるのは嬉しいことだと思っているし、気持ちも変わってくるのではないかと思っている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "元気がない時でも、普段は遠方にて会う機会の少ない子供達が駆けつけてくれると、気持ちが晴れやかになるものだと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に共感を示しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "意識がもうろうとしている状況だったものの、娘を見た時に涙が出て感動した。学生だったのに来てくれたことが嬉しかった。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "金銭的に余裕がない娘まで見舞いに来てくれて、顔を見た時は感極まって泣いてしまったほどでしたが、最初は意識さえ定かでなかった自分をここまで元気づけてくれた子供達には感激したし、ありがたい気持ちでいっぱいです。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手の共感を受け、当時を思い出し、喜びを感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "かなり大変な状態だったことを知って、駆け付けた親類の立場がとても分かる気持ちだ。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手が意識がもうろうとする程の状態だったことを知り、その大変さを労う気持ちが湧くと同時に、親を心配して見まいに駆け付けた子供たちの心情を察しています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に同情を示し、当時の様子を想像しました。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "娘は電話で聞いていたようですが、相当泣いたことを伝えており、いろいろ苦労を掛けたのかなと思っている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "最初、電話で知らせを受け取った時、娘は自分でも「ひどい泣き顔」になるほど号泣し、気持ちを落ち着かせるため、バイト帰りの道を引き返してバイト先に戻ったとかで、そこまで心配させたことを申し訳なく思うとと同時に、自分のことを思ってくれる気持ちをありがたいと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "当時のほほえましい出来事を思い出して伝えました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "表現がとても素敵だと思っており、今はいいこととして伝えられるのが良かったと思っている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手の使った言葉の表現を素敵だと感じ、病気になったのは災難だったけれど、親子関係の深さを再確認できたのは良い経験だったのではないかと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手の発言を聞き、良い話だと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "一件を思い出すだけで涙が出てきそうなほど、記憶に残っている。退院して体力が足りないので、もっと健康にいい状態を作りたい。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "そのときのことを振り返るだけでも感激する気持ちが湧いてきますが、まだ体力は回復途上なので、、早く健康を取り戻して、子供達を安心させてあげたい気持ちでいます。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "当時を思うと胸がいっぱいです。元気になって早く子供に会いたいと考えています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "入院は不運だと思っているが、入院したことによって得られた経験があったことはプラスだと思っている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "病気と言う災難を乗り越えて貴重な体験をした相手に対し、子供たちのためにも一日も早く元気になって欲しいと願う気持ちでいます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "悪い事があっても、良い体験もできたので良かったと思います。相手の幸せを願う言葉を伝えました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "話を聞いてくれたことに感謝しており、子供のためにも頑張りたいと思っている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手の励ましの言葉に感謝すると同時に、健康回復を願う子供たちの期待に沿えるよう、努力する決意を固めています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手にお礼を伝え、今後の意気込みを伝えました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "自分も心が洗われるような感じになったので感謝しており、回復を願う気持ちが強まった。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "胸を打たれるような体験談を語ってくれた相手に感謝の気持ちを持つと同時に、早く元気になることを期待する気持ちでいます。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "自分も感動しました。相手を気遣う言葉を伝えました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

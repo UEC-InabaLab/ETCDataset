@@ -1,0 +1,280 @@
+{
+    "dialogue_id": 867,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "ただ聞いてほしくて不安を吐露しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "ゴキブリだらけの山にいくのは嫌な気になります。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "これから直面する嫌な状況を想像し、不快感を抱いています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手の話を聞いて同情しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "相手の意見に同意します。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の状況を理解し、自分の事のように想像して、恐怖心を抱きました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手が同情してくれたので、体験談を交えながらいかに恐ろしい環境であるかということを強調しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "ゴキブリが出るたびに恐怖を感じます。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "過去の経験を思い出し、また同じ状況に直面することへの恐怖心と、避けられないことへの嫌悪感を相手に伝えようとしました。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手の話を聞いていたら何気ない疑問が浮かびました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "ゴキブリから話を展開しようとしています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の状況を想像し、その過酷さを再認識して気を遣っています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手からの質問に答えながら、自身が置かれた環境を嘆いています。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "他にもたくさんの虫が出て恐怖のあまり怒りさえ感じます。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "過酷な環境への嫌悪感を再確認するとともに、墓のある場所に対して憤りを感じています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "会話が煮詰まってきたので他の角度から質問してみようと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "他の墓へ意識を向けて情報を聞き出そうとします。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手のお墓の事情に疑問を感じ、詳しく知りたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "質問に答えつつ、相手のことが気になりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "墓参りへ話を展開しようとしています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "墓地の現状を説明しつつ、話題を相手に移して自分の心理的な負担を和らげようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手と同じような環境に置かれていることを伝えようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "墓参りしつつ虫が多く嫌になります。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自分の状況を伝えることで共通点を見出し、共感を示しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手が実体験から自分の悩みを理解できる人だと知って興奮しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "同じ虫への嫌な気持ちを共有できてうれしいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自分と同じような苦労をしている人がいたことに驚くとともに、共感し合える喜びを感じています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "気休めだと思いつつも言葉をかけずにはいられませんでした。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "これから虫に悩まされます。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "今後も続くであろう嫌な状況に対し、相手に寄り添っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

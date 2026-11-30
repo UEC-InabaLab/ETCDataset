@@ -1,0 +1,285 @@
+{
+    "dialogue_id": 740,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "今日起きた嫌な事を誰かに話そうと思いました。",
+                    "emotions": [
+                        "怒り",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "思わぬ出来事を相手と共有したいと思いました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "ぶつかっていたかもしれないという恐怖と、理不尽な割り込みに怒りを感じて共感してほしいと思いました",
+                    "emotions": [
+                        "恐怖",
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手の話に興味を持ち聞きたくなりました。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手に共感し、心配していることを伝えました。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手の身に起きた出来事が重大で驚きました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "詳しく、相手に知って欲しくて起きた出来事を伝えました。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "まだ落ち着かないものの、相手に状況を伝えたいと思っています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "冷静に当時の状況を思い浮かべました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手にケガがなくてホッとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "安心したものの、相手を慰めたいと思っています。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "ひとまずは良かったと思いました",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手が心配してくれて嬉しい。このような出来事が起きないように、\n相手にも気を付けてもらい所です。",
+                    "emotions": [
+                        "喜び",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手の気持ちを嬉しく思う反面、不安を強めています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "自分の身を案じてくれたことをありがたいと思いました。また本当にトラブルになってしまうかもしれないという恐怖を感じていることを伝えました",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手の意見に共感し、自分の体感でも危ない思いをしたので、それを伝えました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手の不運に同情しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "怖い状況が増えたと自分も感じていることを伝えて共感していることを示したかったです",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "事故が起きてほしくないので、\n自分の気持ちを相手に伝えました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手の共感を受けて、もっと自分の考えを理解してもらいたいと思いました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "思い遣りのない運転をする人が悪いという気持ちを分かってほしいです",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手の意見に共感し、自分の気持ちを伝えました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手の考えに同意していることを強調しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手の意見に同感です",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "少しでも事故が起きないように、願望を相手に伝えました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "共感を得られたものの、不安を拭え切れません。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "安心できない状況をつくる思い遣りのない輩がいなくなってほしいという気持ちを伝えたいです",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手に共感し、同じ意見だったので嬉しい気分になりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手が不安に思う気持ちに寄り添っています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "全面的に肯定であることを伝えました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

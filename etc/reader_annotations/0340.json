@@ -1,0 +1,286 @@
+{
+    "dialogue_id": 340,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "希望がもてず、先が不安になります。そんな気持ちになる事自体も不快です。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "物憂い気持ちになることについて聞いてもらいたいです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自分の生活リズムによる、夜の気分の落ち込みを伝え、今の心境を理解してもらいたいと思っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "相手の不幸感に共感をおぼえ、解決ができればいいと心配になったので、まず質問で話を引き出す事にしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "よくあることだと思いましたが、さらに話を聞こうと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手に共感しつつ、生活習慣を尋ねることで、会話を広げようとしています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "ほとんど感情のないフラットな状態ですが、あえて言うなら目が覚めてしまう事に淡々とした悲しみを感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手の質問に回答しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自分の生活のリズムを具体的に説明しようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "相手への心配から、肯定を交えやすいような質問を続けようと思いました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "早起きで驚きました。昔から同じだったのか、気になりました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の早起きに驚き、相手の詳しい事情を知りたいと思いました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "加齢による衰えを残念に思い、自分の体が嫌になっています。またどれくらい深刻な事なのか、相手の情報をもらって比較する事で心配を解消したいと思いました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "早起きは年齢のせいで少し残念ですが、相手の事も気になりました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "加齢による身体的な変化を残念に感じ、その話題を共有しようとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "自分とは違う体質に少し驚きがあります。うらやましいと言いつつも本気で失望や嫉妬があるわけではなく、むしろ相手への心配が勝っています。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "自分は夜型なので、相手がうらやましいと感じました。早起きをしたら何をするのか、気になりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自分の生活リズムと異なる相手を肯定し、健康的な習慣への称賛と関心を持って、もっと話題を広げようとしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "気分のよさを思い出し、ポジティブな話ができたので若干不幸な気持ちが和らぎました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "最近、朝が素晴らしい事に気が付き、気持ちが良い体験をしている事を伝えました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "朝の心地よさを共有し、その清々しい発見を相手に伝えることで、共感を得たいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "相手のポジティブな面に少し安心を感じています。山に住むとはどういった感じなんだろう、と軽い驚きがあり、良い気持ちにもっとなってもらうためにも質問を続けようと思いました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "素晴らしいことだと感心しました。山について気になることを質問しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の充実した朝の過ごし方に共感しつつ、山での暮らしに対する関心を示しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "自然がまぢかにすると自分の感情がよい方に動くので嬉しいです。一方もっと触れたいという不満もあります。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "朝も夜も、鳥の鳴き声は聞こえるのに、姿が見えないのが残念です。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自分の暮らしの情緒的な豊かさを感じつつ、フクロウの姿が見えないことに対する残念さと、いつか見たいという期待感を抱いています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "共感で穏やかな気持ちになりました。相手の願望が叶うように祈り、心配もしています。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手の環境が素晴らしいと思いました。いつか、相手が鳥の姿を見ることが出来たら良いと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の暮らしを尊重し、願いが叶うように前向きに応援したいと思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

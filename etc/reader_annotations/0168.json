@@ -1,0 +1,289 @@
+{
+    "dialogue_id": 168,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "最近視聴し始めたホラードラマが思っていた以上に怖くて、恐怖感と驚きを感じています。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "ホラーが好きなのですが、想像以上に怖くて、誰かに聞いてもらいたくなっています。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "ホラードラマに恐ろしさを感じていることを共有しようとしています。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "好きなホラードラマの話題が出てきて、興味や好奇心が湧いています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "何が怖いんだろうと、興味がわいて、わくわくしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手と好みが似ていることに対して喜びを感じています。さらに内容に興味を持っています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "話題に関心を示した相手にドラマの内容を伝え、次に相手がどのような反応を示すか期待しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "この怖さを分かってくれるかなと、少し祈るような気持ちです。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "ドラマの内容を説明して相手に分かってもらいたいと感じています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "ホラードラマのショッキングな内容に驚くと同時に、クオリティの高さに感心しています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "ウォーキングデッドか、そんなに怖いかなと思いつつ、話を合わせています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分も見たことのあるドラマだったことへの喜びを感じています。さらに相手に好奇心を持っています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "自分も知っているドラマの話題になり、気持ちが高揚し、もっとこの会話が盛り上がることを期待しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "言われてみると、映像より、醜悪な人間が怖いことに気付きました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手も見たことがあることに対する喜びを感じています。恐怖を感じる具体的なポイントにも共感を求めています。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "ドラマの素晴らしさの話題を共有することで相手との連帯感を感じたし、相手から話をもっと引き出したいという欲求が湧いてきています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "映像が怖かったんじゃなかったんだ、どのシーンが怖かったのかなと、興味がわいています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "恐怖を感じるポイントにも共感しています。さらに相手が興味を持った具体的なシーンを知りたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "印象的だったドラマのワンシーンを振り返るとで、視聴した時の興奮や感動した気持ちを呼び覚ましています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "人間も映像も、心臓に悪かったなと、改めて怖くなっています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分の中に残っている衝撃的なシーンをあげて相手の共感を得たいと感じています。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手の意見を聞いて自分も同じような感想を持ったと感じ、さらに相手とドラマの話を続けて、会話を楽しもうとしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "あれは私も怖かったな、どの人物に肩入れして見ているのか、興味がわいています。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の感想に共感しています。相手に興味を持って、話を広げたいと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "好きなキャラクターの長所を分析することで、ここではそれまでよりドラマを少し客観的に捉える気持ちになっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "こういう安心できるキャラクターが救いだったなと、少し自己分析もしています。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分の好きなキャラクターを伝えて、話が広がっていく喜びを感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手が何故そのキャラクターが好きなのか自分も理解できるし、話を聞いて自分なりにそのキャラクターの魅力的な面を分析する気になりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "同じ人物が好きだなと、一挙に気持ちが上がりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "同じキャラクターが好きだということに対して喜びを感じています。良さを再確認しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,281 @@
+{
+    "dialogue_id": 951,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "長期在職者の孤立した働き方に戸惑いと困難を感じていました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "職場の困った人について伝えたいです。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "職場のベテランが誰のことも信用しない人で協調性に欠けていることに相手は不満を抱いています。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "長期在職者が周囲を信用できない理由を探りながら、状況を理解しようと思っていました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "その人の状況について知りたいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "問題となっているその人に思い上がりを感じています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "説明や対話が苦手なため協力が得られないのだと理解しようと考えました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "その人についての考えを述べています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "協調性が欠如していて仕事の振り分けができないと読んでいます。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "相手の状況を受け止めて、長期在職者が長年の習慣で現在の働き方を継続しているのだろうと理解し、共感していました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "相手に同調しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "ベテランということもあり自分独自のやり方を見つけたのではと推測しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "一方的な姿勢に強い困惑と不満を抱えて、協力できない原因を周りのせいにする態度に疲れを感じながら、状況の難しさを伝えていました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "その人の困った点についてもっと知ってもらいたいです。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "仕事ができない後輩に責任があるとベテランが思っていることに相手は怒っています。自分の協調性の無さを反省してほしいと願っています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "状況改善の困難さを感じて、相手の姿勢が変わらない現実に諦めの気持ちも抱いて、どうすべきか迷う不安を伝えました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "改善はできないのか、当事者の考えが知りたいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "ベテラン社員の人が今からやり方を変えるのは難しいと説いています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "相手の考えが変わらない現実を受け入れて、周囲への影響を最小限にしつつ納得可能な業務を任せるしかないと感じていました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "現状について説明しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "考えを改めさせることは難しいのでバランスを取りながら職場に迷惑にならないよう方法を努めています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "協力を重んじない姿勢に疑問と違和感を抱き、若い社員との摩擦が生じやすい状況を憂いながら職場の空気の重さを感じました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "相手の愚痴をもっと引き出してあげたいと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "全員で協力して業務を成功させるという思考が欠如していると指摘しています。若手からも支持されないのではないかと感じています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "他者の姿勢を反面教師として受け止めて、同じ道を辿らないよう自戒を込めて伝えました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "出来るだけきつくならないように、でも不満は言いたいです。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "若い後輩たちとは距離をとるよう促しています。そのベテラン社員が厄介な先輩と思われても自業自得だと感じています。自分はそんな人になりたくないと感じています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "他者に対して敏感になりすぎず、気を使われたくないと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "相手に同感です。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手に同意しています。職場で浮いた人にはなりたくないと感じています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        }
+    ]
+}

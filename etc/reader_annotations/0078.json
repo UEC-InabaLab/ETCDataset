@@ -1,0 +1,278 @@
+{
+    "dialogue_id": 78,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "自分の人を信頼するまでにかかる時間が平均的なのか、興味があって相手に聞いてみたいです",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分と比較するために相手のことに聞きたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "自分の人間不信がどれだけひどいのか、相手と比較してみたくなりました。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "信頼するまでに時間がかかってしまうこと、自分はもうちょっと何かいい方法がないかなと思っています",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手と似ていることを話して共感を示そうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "自分と同じように人見知りの人がいることに安堵して、自分のことをさらけ出してみました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "人を見極めるのはとても難しいですが、何かいい方法があったらお聞きしたいです",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分の考えを話して共感を示しつつ、相手についてもっと知ろうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "相手の内面を探るために、相手が考える人への信頼度を確かめてみたくなりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "信頼に値する尺度は自分には、血縁くらいしかわかりません",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分のことを振り返り、質問に答えようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "唐突な質問をされたことで何を聞きたいのか分からなくなり、とっさに家族だけに絞ってみました。",
+                    "emotions": [
+                        "驚き",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "共感してくれて嬉しい反面、解決ができないかもという気がしてきました",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手に共感できたので向き合い方について考えようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "自分以外の人を信頼することが本当に難しいことを相手に伝えたくなりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手と自分の悩みは一緒で嬉しいですが、結局はコミュ障な自分に原因があるのかなと思います",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分のだめな部分が原因であることを理解し、相手はどうなのか聞こうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "相手の質問に不安な気持ちを感じたので、具体的にどのようなことで困っているのか聞いてみたくなりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "自分はコミュ力がある方だと思うので原因は一つではないという気づきがありました",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "普段の自分を振り返り、相手よりは人を信頼していることを感じていました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "人を信用できないのは自分のせいと思っていますが、少しでも改善したいという気持ちになりました。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "原因が違うことに気づき、今一度自分を振り返ってみました",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手以上に自分が疑り深いことを理解してもらおうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "相手に心配事を打ち明けられて、自分も同じ気持ちであることに気づかされました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "とても共感しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手に共感を持ったので自分のダメなところも知ってもらおうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "相手も同じ心境であることにうれしさを感じ、自分をさらけ出してみたいと感じました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "同じ気持ちを持っている人に共感してもらえてうれしいです",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "同じ考えの人と話せて安心感を覚えていました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "相手も自分と同じ不安を抱いていることに安堵の気持ちでした。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

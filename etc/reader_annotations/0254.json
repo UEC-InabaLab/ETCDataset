@@ -1,0 +1,280 @@
+{
+    "dialogue_id": 254,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "休暇中の予定を聞いてみたいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の休日の過ごし方に興味を持ち、会話のきっかけを作ろうとしています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手のGWはどんな過ごし方なのか気にしています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "充実した予定とはかけ離れていますが伝えます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "ゴールデンウイークの予定について素直に相手に伝えようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "GWはインドアでゆったりしたい気持ちです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "自分と同じで安心しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自分と同じく予定のない相手に対して親近感を抱いています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手と同じように予定もなく趣味で癒されたい感情です。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "在宅で過ごす良さを相手に伝えます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "外出を避ける自分の選択を肯定し、その選択に満足感を感じようとしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "お金を使わないで済むことに喜んでいます。リラックスした状態でGWを過ごすことは正しいと思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の話に理解を示し、元気づけたいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "外出することも家で過ごすこともそれぞれの楽しみ方があると考え、相手の過ごし方を肯定しながら共感しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "GWの人の多さに不安を感じています。それよりも自宅での過ごし方が気楽だと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "外出の良さと在宅の良さを比較し自分の気持ちを伝えます。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "今の自分の選択である、家で過ごすことを自信を持って肯定し、高い満足感を得ています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "外出は楽しいと共感しています。同時に自宅が過ごしやすいと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "在宅でのお気に入りの過ごし方を聞いてみたいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の肯定的な態度に同調し、家での時間の過ごし方について、さらなる共通点や新しい話題を見つけようとしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "インドアでの過ごし方には多様さがあることを自負しています。相手はどんなことに没頭するのか知りたがっています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "自分が好きなことを詳しく伝え、相手に良さを分かってもらいたいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自分の趣味を共有できる嬉しさと、苦手意識を克服して楽しんでいる驚きや発見を伝えたいと思いました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "自宅で韓国ドラマを見ていてその面白さに圧倒されています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手が伝えようとしていることに理解を示し、さらに詳しく聞きます。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の好みに共感しつつ、共通の話題で盛り上がれることに楽しさを感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "韓国の文化に対して理解できない部分もあるが、それ以上にドラマにハマってしまう感情です。",
+                    "emotions": [
+                        "喜び",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "自分のお気に入りの作品の良さを伝えます。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自分の熱中度を相手に伝えて、楽しさを分かち合いたいと思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "現在見ている韓国ドラマがいかに面白いかを視聴した話数で表現しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

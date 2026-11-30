@@ -1,0 +1,276 @@
+{
+    "dialogue_id": 37,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "これから起こることに対して大きな期待を抱いていることを伝えようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "非日常的な空間に行くので、心が躍っているような感じ。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "これからの旅行を楽しみにしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "自分も相手と同じことを楽しみにしていることを伝えようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "わくわくしているという事はビジネスではなく、旅行だろうな。\n私も旅行に行くので、今からワクワクして心が躍っている。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の旅行に興味を持ち、自分も旅行に行く予定があるので、楽しみな気持ちを共有しようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "話題に上っていることに関して、相手からさらに聞きたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手も旅行だから、どこに行くのかな？\n知っているところだったら嬉しいな。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の旅行に関心を持ち、詳しく知りたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の質問に答えようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "海外ではないけど、国内で安心だし、万博は滅多にないので楽しみです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "旅行先について、相手に伝えようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の答えに対して、自分も同じ気持ちでいることを伝え、さらに詳しく話を聞きたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "私も万博は気になっていたので、聞いて情報収集してみよう！",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自分も万博に興味があるので嬉しくなり、さらに詳しく聞き出そうと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の質問に答えようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "一番のお勧めを言ってみて、相手の反応を見てみよう！知ってるかな？",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の質問に対して正直に答えようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手のしたいことに対して、高く評価していることを伝えようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "珍しい物なので、私も見たいと思いました。相手にとって、楽しい時間になればと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "とても素敵な経験になりそうだと思い、相手を応援する気持ちになりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の反応に対して同感の意を表そうとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "万博も限られた期間しかやらないので、ぜひ相手にも行って欲しいと思い、\n楽しみな事を伝えました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "万博への期待感を相手に伝えようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手を気遣う気持ちを伝えようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "現地は混雑しているので、相手を気遣いしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "万博は混雑すると予想し、少し心配になりました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の心遣いに感謝を持ったことを伝えようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "無事に万博を楽しめるように、相手に安心させようと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の気づかいに感謝し、少し心配しつつも、前向きに楽しもうと思いました。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,279 @@
+{
+    "dialogue_id": 90,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "経験を思い返して、京都に行った時の驚いた体験を思い出しました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "古き良き日本を感じたかったのに、海外の観光の方だらけで、わがままだけど、ちょっと残念な気持ちになっています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "予想を超えた海外から観光客に衝撃を受けました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "相手の体験がどういうものだったのか詳しく知りたくなりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "観光の方が町に増えると、普通に暮らしている人たちに、弊害があるのよねと、同情しています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手が窮屈な思いや大変な混雑に巻き込まれなかったか心配しています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "体験を思い返して、大変な状況だったことを思い出しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "当てにしていたものが使えなかったり、のんびりしたいのに、ごみごみしていたり、気分が落ちるなあと多いながら、話しています。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "大混雑していた当時の状況を思い出し、うんざりとした気持ちを伝えました。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "混んでいない京都を歩くことを想像してみました。混んでいる京都も想像して歩くのが大変そうだと同意しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "のんびり歩くこともできないなんて、なんのための訪問やら、同情しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "観光を楽しめないほどの混雑に同情し、気の毒だと思いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "その時の体験を思い返していました。疲労して嫌な気分になったことを思い出しました。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "この残念で悲しい気持ちを、瞬時に分かってもらえるのは、ありがたいなと思っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "前向きに楽しもうとしたものの、結局は人混みに圧倒され、心身ともに疲れ果ててしまい、落胆した思いを振り返りました。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "相手の体験に同情していました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "かわいそうだなと同情したり、自分も追体験してしまって、疲労を感じながら話しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の状況を思いやり、残念に思いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "京都はほどほど混んでいるのが良いと思いました。その時の体験を更に思い返していました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "私のわがままだけど、ほっとしたくて京都に行ったのに、なんだかなあというのが本音です。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "混雑への複雑な思いを抱きつつも、京都の圧倒的な人気ぶりに深く感心しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "体験の中でも良かった部分はないか考えてみました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "状況は望ましくないけど、京都らしさも残っているのは、救いかなと感じました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "京都の人気や活気を感じ取れたことに安心し、嬉しくなりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "相手の話に同意しました。最終的には良い経験ができたと喜びの感情を抱きました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "京都のかけらは感じられたのだから、こんなハプニングも、また良しといったところかなと思うことにしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手のポジティブな捉え方に納得し、混雑も含めて、価値のある旅だったと満足感を抱きました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "相手を気遣える言葉をかけようと思っていました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "ちょっと人が少ない真冬とか、京都を満喫できる季節を探してほしいなと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "次はもっと素敵な旅が出来るよう、温かくエールを送りました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

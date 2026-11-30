@@ -1,0 +1,294 @@
+{
+    "dialogue_id": 10,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "ドライブ中に理不尽な煽り運転の標的にされてしまったことをアピールし、その苛立ちに共感してもらおうとしました。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "命の危険を感じたことに対して怯え、激しい怒りと不快感を感じています。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "危険な目にあった時に感じた怒りを相手に伝えようとしました。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の発言に共感と関心の気持ちを示し、さらに話題を広げようとしました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "危険な目に遭った相手を気の毒に思って、相手を心配しながら詳しい状況を聞き出そうとしています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手への同情心と、その時の状況を詳しく知りたいという気持ちがありました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "自分の体験した煽り運転被害を詳細に説明し、どれほど不快な思いをしたか分かってもらおうとしました。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "ルールを守っているのに理不尽に煽られて、事故を起こしそうになったことに対して強い恐怖を感じたことを思い出しています。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分のした体験を思い起こし、その時の恐怖感を共有して共感してもらおうとしました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の被害状況に理解を示し、不快感を払拭するための解決策を提案しました。",
+                    "emotions": [
+                        "怒り",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "危険な行為に対して強い怒りと不快感を覚えつつ、相手のことを考えて、適切な対処法について相手に提案しています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手の体験への同情と、自分の考えを提案しようと思いました。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "当時はドラレコを付けていなかったせいで泣き寝入りせざるを得ない現状を説明しつつ、その反省を踏まえて将来的にはドラレコの導入を検討していることをアピールしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "対策をしていなかったことを後悔しつつ、改めて、無責任な運転手に対して強い憤りを感じています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "状況を振り返って自分の反省点を示し、特定の人物像への怒りの感情があることを伝えようとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "煽り運転への罰則をもっと厳しくすべきだという意見を表明しつつ、相手の怒りの感情への共感の気持ちをアピールしました。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手に共感して、報道されても全然減らない自分勝手な運転手に対して怒りを感じ、法律の強化を強く望んでいます。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手の感情に自分の感情と意見を乗せて共感を示そうとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の提案に対する賛成の意思を示すことで、煽り運転ドライバーへの強い憎悪の感情をアピールしました。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手に同意し、悪質な運転手に対して処罰されることを願うとともに、激しい憤りを感じています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手の意見と感情に共感し、さらに自分にどれほどの怒りがあるかを相手に伝えようとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "悪質なドライバーへの怒りに共感しつつも、煽り運転に対して適切な対応をした相手の行動を称賛しました。",
+                    "emotions": [
+                        "喜び",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手が無事であったことに安心し、適切に対応できた相手を称賛しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "安堵感と相手の行動の正しさを伝えようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "自分の行動の正当性を評価してもらえたことへの感謝の気持ちを伝えることで、悪質なドライバーへの怒りを幾分和らげることができました。",
+                    "emotions": [
+                        "喜び",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "事故にならずに済んだことに対しての安心感と、冷静さは保ちつつも、その時はずっと怒りを感じていたことを相手に理解してもらいたかったです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "状況を振り返り怒りはあるが、大事にならなかった安堵感を伝えようとしました。",
+                    "emotions": [
+                        "喜び",
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "煽り運転に出くわしてしまった方の体験談を通して、自分も新たな被害者にならないようにするための参考になったことへの感謝の気持ちを伝えました。",
+                    "emotions": [
+                        "喜び",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の体験から、常に危険が隣り合わせであることを理解し、自分も引き締めて運転しようと決意しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "今回の体験を振り返り考え、得た教訓を示そうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,280 @@
+{
+    "dialogue_id": 62,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "自分の経験を思い返して相手が激怒したことがあるか知りたくなりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "物事にあまり腹が立たない私はおかしいのか、誰かに確認してみたくなりました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自分の性格を振り返りつつ、相手の過去の怒りの経験について興味を持ちました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "自分の経験を振り返り、相手の質問に回答しようとしました。当時感じていた怒りの感情を思い出しました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "私も平穏なら怒らないけれど、怒る時は、結局、自分自身に怒っているのかもと思いました。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "仕事のストレスと自分の不注意が重なって苛立った時のことを相手に素直に伝えようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "相手に共感をしました。自分も同じ経験をしていたけれど悲しみの感情を抱いたことを思い出しました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "洗濯物にティッシュを入れちゃった時、自分に怒る人もいるのかと参考になりました。私はやっぱり怒るではなく、悲しいで、ちょっと違うと思っています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の失敗に強く同情し、自分も同じ過ちでひどく落ち込んだ経験を共有することで、共感し合おうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "経験が同じでも違う感情をもてる相手に驚き尊敬しました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "この人は大らかなんだろうな、自分とは違うなと冷静に判断しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の温厚な人柄に感心し、好意的に感じました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "相手に言われてそうなのかもしれないと思いました。なぜ自分は怒ることが少ないのだろうと考えてみました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "私は怒るのが苦手というか、怒りに伴う心身の消耗から、自分を遠ざけているのかなと分析しました。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "怒ることの精神的な消耗や、激怒した後の自分を見失う感覚に恐れを感じ、怒るのが苦手な理由を説明しました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "相手の話に納得しました。相手の感覚を想像してみました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "無意識に、自分を消耗させる怒りから距離を置く人みたいだな、分析すると、面白いなと思っています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自分とは対照的な相手の感覚に深く納得しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "相手の話に少し同意しました。怒る人を客観視した場合を思い返していました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "私は怒りという動きが苦手な上に、他人の身に起こっている怒りにも、嫌悪感があるみたいだなと、分析しています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手に同意しつつ、他人が怒っている状況に対して一歩引いて少し身構えてしまう自分の心理を冷静に伝えました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "相手の感覚に驚き、賞賛の気持ちを覚えました。自分が同じ状況で見た時の感覚を思い返していました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "ああ、何かある度、怒るから疲労してしまうのだから、怒らなければ、物事が平常運転に戻りやすいのかもと、判断しています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手を称賛し、相手の感性に強く共感しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "相手の感覚に同意していました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "素朴に、どうして自分は怒らないのかと疑問に思っていたけれど、なんだか怒りに対して、悟りを開いてしまったような気分になっています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自分の理想である、穏やかで平和な暮らしの大切さを再確認しながら、その思いに深く同意しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "相手の良い部分をお手本にしようと思っていました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "私も自分のために、怒り以外の感情を出せるように、心がけてみたくなりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の平和的な穏やかな生き方に感銘を受けました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

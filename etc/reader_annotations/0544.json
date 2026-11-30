@@ -1,0 +1,280 @@
+{
+    "dialogue_id": 544,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "お米が手に入れやすくなることに、期待といつまで価格高騰が続くのか不安で話を聞いてもらいたかったです",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "米の価格が深刻化していることを相手に伝えて、共感してもらいたいと思いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "現在の不満と願望を相手に聞いてもらおうとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "価格高騰で困っていることに同意しました。自分も関心のある話題なので備蓄米についての話題を出してみました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "相手と同じ心境であり、備蓄米を待ち望んでいることは同じ気持ちであることを伝えたくなりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手の不満に共感を示そうとしました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "流通していない事実を伝えて、困った具合が深刻なのを共感してもらいたかったです",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "米が少なくなっている事情をそのように乗り切っているのか相手に聞いてみたくなりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "別の不満があることも相手に共有しようとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "どこも同状況なんだと知りました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "相手も同じ悩み事を持っていることに喜びを感じ、親近感がわきました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分の周りの状況を振り返り、現状への不満に共感を示そうとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手も同じ状況で困っていることが分かって嬉しかったので、もっと相手との共通の話題をしたいと思いました",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "米がないことに対して誰かのせいにできないもどかしさを分かってほしいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "現状への不満を強く示そうとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "政府に何とかしてほしいという思いをオブラートに包んで誰かに聞いてもらいたいと思いました",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "備蓄米で改善されない状況に政府に対する不信感を感じました。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "期待はずれな現状に不信感を示そうとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "こんなに困っているのに、政府は何もしてくれないというイライラを相手に聞いてほしいと思いました",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "誰が悪いわけでもないですが、政府に不満を言わざるを得ない今の状況を変えたたいと切に思いました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "対象を明確にして不満を伝えようとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手も同じ気持ちであることが嬉しいです",
+                    "emotions": [
+                        "喜び",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "政府に対する嫌悪感はありますが、それでも何とかしてほしいという願いが強かったです。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手の不満に共感したので、自分の要望を相手にも理解してもらえることを期待しました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手の怒りをうけ、自分の冷静さを少し取り戻しました。自分たちには何もできない失望感を感じます",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "政治家はなにもしてくれないという気持ちがある反面、してくれる政治家を待ち望んでいます。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "今後の対応に期待していることを伝えようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手の冷静な発話で、自分も少し冷静になりました。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "庶民がの苦労を分かってくれる政治家は期待薄ですが、それでも期待するしかない今のご時世を憂いています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手の意見に同意して、今後の対応に期待しようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

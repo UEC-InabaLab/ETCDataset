@@ -1,0 +1,288 @@
+{
+    "dialogue_id": 274,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "友人に裏切られ寂しい気持ちになっており、それを相手に伝え共感してほしいと感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "一緒に遊びに行くことを楽しみにしていたのに、直前になって中止になり、本当に落胆しています。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "以前起こった残念な出来事を思い出すと悲しくなります。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手に同情すると同時に相手の友人に対して怒りを感じ、詳細を知りたいと感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手が落ち込むのは当然だと思いながらも、キャンセルになった経緯を知りたくなりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手に同情し、詳しい事情を聞きます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手が詳細を知りたがっている事を察し、その詳細を感情をこめて吐露しています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "友達が前日にお酒を飲み過ぎて、当日は体調不良で出かけられなったのが原因ですが、明らかに友達の側に落ち度があるのに、自分がこんな思いをするなんて、残念でたまらない気持ちです。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "当時の状況を思い出し驚きと怒りを感じています。相手に同様の経験がないか尋ねます。",
+                    "emotions": [
+                        "怒り",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手の怒りももっともであると納得し、自分にも同じような経験があった事を伝え、相手に同調しています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "すべての責任はその友達にあると納得しながら、かつて自分も友達に嘘をつかれ、約束をキャンセルされた苦い経験があることを引き合いに出して、相手を慰めたいと思っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手に落ち度がないことが分かりました。同時に自分の似たような経験を伝えました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手の経験した事に自分もわかると同調し、自分や相手が経験した事に対して不満や怒りを感じています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手の友達の裏切りに自分も憤りながら、これは人間不信になりかねない事例だから、せめて本当のことを話して欲しいと訴えたい気持ちでいます。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "嘘をついた人物に対し怒りを感じつつ、他人と信頼関係を築くことにも不安になる気持ちです。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "自分の経験した事を思い出し、その際に嘘をついたと感じた人物の行動を思い出し軽蔑を感じています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "その時の友達の様子からすぐに嘘だと思ったのですが、嘘をつくのに人助けを口実にするやり方に、不快感や嫌悪感を覚えています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "当時の状況を詳しく話すと腹立たしい気持ちが蘇りました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手の感情に自分も同調し怒りと嫌悪感を感じ、その要因になった人物に対して相手がどうしたかに関心を持っています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手を傷つけ、平気で嘘をついたその友達の人間性には怒りと驚きを感じますが、こんなことがあった後で、相手はその友達をどのように接しているのか気になっています。",
+                    "emotions": [
+                        "怒り",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の腹立たしい気持ちが痛いほどに伝わります。その後の様子も気になりました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "自分に嘘をついた人物に関して相手が関心を持っている事をくみ取り、相手の質問に答えようとしています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "必要な時以外には特に関わり合いを持たず、適当な距離を保ちながら関係は続けていることを説明したうえで、悪い人ではないものの不信感は拭えないと感じています。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "自分の都合よく付き合うことにしていることを話します。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手の回答に対してそのようなものだろうと感じつつも、まだ腹の虫がおさまらず感情的になっています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "嘘をつく人とは、そのように深入りしない関係が適切だと思い、相手の考えに納得できる気持ちです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "他人との信頼関係の重要性を再認識しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手の怒りももっともだと感じ相手の意見に同意しつつ、仕方ないとあきらめの気持ちを感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "完璧な人間は存在しないので、自分でも嘘をついた友達との距離の取り方は間違っていないと思うし、同じように残念な経験をした相手とは気持ちを共有できたと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の話を聞いて人付き合いの難しさを実感しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

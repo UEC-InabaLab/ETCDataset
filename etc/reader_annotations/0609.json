@@ -1,0 +1,287 @@
+{
+    "dialogue_id": 609,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "自分が心底嫌になったことを相手に伝えようとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分の近況を伝えたいと感じています。落ち込んでいることも分かってもらいたいと感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "ライブに行きたいのに、最近はチケットが獲得できず、立ち直れないほどの失望感を味わっています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の気持ちを慰めようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手に共感しています。さらにより相手の気持ちを察したいと感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "ガッカリしている相手の気持ちがよく分かるので、共感を示すことで慰めたいと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手にもっと状況を詳しく伝えたいと思いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手が共感してくれたことに対して親近感を感じています。さらに悲しみが大きいことを分かってもらいたいと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "これを逃したら、いつまた国内でのライブに行けるか分からないと思うと、ますますガッカリしてしまいました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の気持ちが手に取るようにわかることを伝えようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の状況をおもんばかって、さらに共感を深くしています。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "推しの対象が外国人アーティストなら、限られたライブのチケットを絶対に欲しかったと思う相手の心情に同調して、寄り添おうとしています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "自分の気持ちに変化が出てきたことも伝えようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "結果を受け止めていることを相手に伝えたいと感じています。悲しんでばかりではなく、気持ちを切り替えていきたいと思っていることを分かってもらいたいと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "チケットをゲットするのに努力しただけに、落選のショックは大きかったのですが、競争率からして厳しかったのは事実だし、次のDVDも発表されるし、気を取り直して、これからも推しのアーテイストの作品を楽しもうと考えています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の気持ちに理解を示し、自分が嫌だと思うことも伝えようとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の心情に深く共感しています。派生する話題を出して、相手に共感してほしいと感じています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "身勝手な転売屋の暗躍により、本当に必要としている人がチケットを入手しづらい状況になっていることに強い憤りを感じていますし、それだけの悔しく思う相手の気持ちが理解できます。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "状況に憤りを感じていることを分かってもらいたいと思いました。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手に対して強く同調しています。ファンの不遇に対して辛い気持ちになることを相手に分かってもらいたいと感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "転売屋による迷惑行為によって、自分のように悔しい思いをしているファンが大勢いることを思うと、悲しい気持ちを抑えきれません。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手に少しでも明るい気持ちをもってもらうようにしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手と怒りや悲しみを共有したうえで、今後良い方向に向かっていくよう願いたい気持ちを伝えたいと感じています。さらに、相手が楽しめるように応援したいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "この先、転売対策の成果が上がることを期待すると同時に、気を取り直してDVDを楽しみたいと言っている相手にエールを送りたい気持ちです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の心配りに感謝していることを伝えようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手に同調して、希望を共有しています。相手からの優しい言葉に感謝の気持ちを伝えたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "ライブチケットに落選したことや転売屋の問題で、嫌な思いをしていたけれど、共感や励ましの言葉をくれた相手には感謝しているし、次に発表されるDVDを楽しみにする気持ちが強まりました。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ",
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手を励まそうとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の環境を肯定して、良い時間を持てるよう明るい声掛けをしたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "ライブ会場以外でも好きなアーティストの作品を楽しめるのだから、自宅でのDVD鑑賞を満喫して欲しいと、相手を応援したい気持ちでいます。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

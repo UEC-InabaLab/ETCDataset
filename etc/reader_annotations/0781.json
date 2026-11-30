@@ -1,0 +1,285 @@
+{
+    "dialogue_id": 781,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "マナーを守れない人が多くなってきたと最近よく感じます。",
+                    "emotions": [
+                        "怒り",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "自分が不快に感じた出来事を相手に伝えたいです。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "若者のマナーの悪さが目立ち、腹が立っていることを相手に伝えたいと思いました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "想像しただけで気持ち悪いです。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の状況を想像すると不快感を覚えます。さらに詳しく聞きます。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "相手の気持ちに共感でき、もっと状況を把握してみたいと質問しました。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "突然の出来事で、まるで通り魔に遭遇したかのような気持ちでした。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "当時の詳しい状況を相手に分かりやすく伝えます。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "その場の状況が思い出されて、再び怒りがわいてきました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "若い子はそんなことしないと勝手に思い込んでいました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "自分の偏見に近いものと驚きを相手に伝えました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "若者だけでなく年寄りもマナーが悪いのではと、相手に問てみたくなりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "面と向かって叱る人もいないので、やりたい放題で嫌な気分がしました。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "自分の地域に住む若者の残念な実態を相手に伝えてみます。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "若者のマナーの悪さから話をずらそうとしているように思えたので、自分の経験を語って話をもとに戻そうと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "いつの時代もそういう輩は、いたように思うけど、時代が変わっても変わらないものなのですね。",
+                    "emotions": [
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の気持ちを受け止めました。若者の気持ちを想像します。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "若者の気持ちになって意見を述べてみたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "スタイルは変われど、中身は変わっていないような気がしました。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "昔と今の若者の傾向を比べながら相手に伝えます。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "昔のいわゆるワルとは違って、今のワルはとてもたちが悪いことを主張したいと思いました。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "自分の子供が外で、マナーを守れているか心配になってきました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の話を聞いて不安になりました。子どもには健全に育ってほしいと願います。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "高校生といってもまだ子供なので、目くじら立てて怒るほどでもなく、いずれ成長していくもんだと伝えたかったです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "悪い面ばかり見ないで、良い面も見るように心がけたいです。マナーのいい高校生もいると思ので。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の意見に賛成しながらも少し心配しすぎのような気もしてます。神経質にならず楽に考えたいです。相手に感謝の気持ちを伝えます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "自分が若者のマナーの悪さに過敏になっていたことを恥ずかしく思い、温かく見守ってあげたいという気持ちになりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "ちゃんと見本を見せられる大人でありたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "自分たちができることをしていきたいと思います。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "相手に子供だから成長過程にいることが伝わって良かったと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

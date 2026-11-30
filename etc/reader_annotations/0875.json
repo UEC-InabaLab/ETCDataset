@@ -1,0 +1,283 @@
+{
+    "dialogue_id": 875,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "紫外線が恐ろしいのでそれを防ぐ対策をしようと前向きに決意しています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ",
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "自分は日焼け対策をしようと考えていると相手に伝えたいと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分の中で決心したことについて相手に共有したいと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "相手の言葉に共感しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手の意見に賛同し、必要と考えているものを相手に伝えています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "季節の変化で必要な対策について相手に共感していることを伝えたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "相手の相槌を受けて、さらに紫外線の害について恐怖を感じて困っていることを共有しました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手の意見に同意し、現在進行形で自分が困っていると感じている事を相手に伝えたいと感じています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の共感に喜びを感じています。自分の現状を伝えて、相手に分かって欲しいと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "相手の困り感を受けて、役に立てばと思いアドバイスをしています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手が困っている事を感じ、解決策を提案したいと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手が困っていることを知って、何か対策を提案できないかと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "相手のアドバイスに対し、それが苦手であると申し訳なさと悲しさを感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手の意見は理解しつつ、その案は自分には申し訳ないが合わないと感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "せっかくの相手の提案に申し訳なさを感じつつも、正直な自分の気持ちを吐露しています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "相手の状況から限られたアドバイスしかできないとネガティブな感情になっています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "少し困りつつ、別の案を提案したいと考えています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の反応から、自分に考えられる唯一の方法を提案して相手の反応をみたいと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "限られた選択肢しかないことに無力さを感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手の提案に良い案がなかったことに仕方ないと感じつつも落胆し、現在進行形で困っている事を詳細に説明し相手に理解してほしいと感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分が困っていることの詳細を相手に伝えて、何か他に方法が無いか相手に求めています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "自分の無力さを感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "自分も努力したことを相手に理解してもらいたいと感じつつ、相手の希望に添えなかったことを申し訳なく感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分なりに精一杯行動してみたうえで、いい方法が見つからなかったことを正直に伝えたいと感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "相手に感謝を感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手が自分のために努力してくれたことを理解し感謝しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手がいろいろと考えて行動してくれたことに対して感謝の気持ちを伝えたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "社交辞令で感謝を述べているが実際には感謝を感じてはいないです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手が理解してくれたことにほっとすると同時に感謝しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手が感謝してくれたことに対して喜びを感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

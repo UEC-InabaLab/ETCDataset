@@ -1,0 +1,289 @@
+{
+    "dialogue_id": 172,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "相手が悪いので、とても怖い気持ちです。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "本当に怖い人だったので、今考えても嫌な思いだけが蘇ってきます。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "職場の人間が原因で職を離れた悲しい気持ちを誰かに打ち明けたかったです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "相手の話を聞いて、悲しい気持ちになりました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "本当にトラウマに陥っている感じがしたので、辛そうでかわいそうでした。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "相手の気持ちを考えると切ない気持ちになりました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "今思い出しても非常に辛い経験でした。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "本当に悲しい気持ちになります。一生忘れられない気持ちです。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "職場で遭った恐ろしい体験を相手に知ってもらいたかったです。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "相手が悪質であると思いました。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "厄介な人と関わると本当に怖いし、辛いだろうなと感じました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "お金をせびる会社の状況が理解できないが、ヤクザまがいの振る舞いに恐怖を感じずにはいられなかったです。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "本当に命の危険を感じていました。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "命の危険も感じていたことを思い出して、本当に怖かったです。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "自分の命の危険を感じる体験をもっと相手に知ってもらいたかったです。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "その仕事を辞めて本当に良かったです。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "この人は、凄い経験をしていたんだなぁと思うと、かわいそうな気持ちと、自分だったらと思うと恐怖を感じました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "職を離れたことは残念だが、大事にならずに仕事場を離れたことは幸いだと伝えたかったです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "辞めることが不本意な気持ちもありました。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "いろんな経験をしたことを相手に聞いてもらうことで、気持ちの整理が出来るようにも感じました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "弁護士にも相談し、仕事の離れたくない葛藤と戦ってきたことを理解してもらいたかったです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "相手に同情したい気持ちになりました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "相手の過去を聞き、凄い経験を乗り越えた人なんだと思い、その後どうなったのか凄く気になりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "辛い経験談ばかりでは気が重くなりそうなので、話の気分を変えてみようと質問しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "今の状況を考えると不安な気持ちです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "今は、まだ収入に繋がっていないけれど、好きなことをやれていることをアピールして、少し安心してほしいと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "今の状況を包み隠さず伝えるとともに、１年後に向けた準備も整えていく気持ちを伝えたかったです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "相手が目標をしっかりと持っているので、うれしくなりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "今は、自分なりに頑張っているようなので、安心しました。これから良いことが続くと良いなぁと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "相手の置かれた状況を気遣いながらも、前向きに行動を移せるよう励ましたいと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

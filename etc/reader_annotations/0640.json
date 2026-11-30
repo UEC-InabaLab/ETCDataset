@@ -1,0 +1,281 @@
+{
+    "dialogue_id": 640,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "自分が感じることを分かってもらいたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分の趣味を相手に伝えて、その時の心境を相手に分かってもらいたいと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "テンポのゆっくりとした短調のクラッシック音楽を鑑賞すると、自分でもしみじみとしたメランコリックな感情が湧いてくるのを感じます。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の気持ちに同感し、自分が感じていることに対して相手の意見を聞きたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の言葉に共感しています。自分の状況重ね合わせて、相手にそれを確かめたいと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手の心の動きは、音楽鑑賞でよく見られる現象であると認識したうえで、しんみりした思い出を回想する時にもこうした感傷的な気持ちになったりするので、相手にもそのようなことがないか聞いてみたいと思っています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の質問に詳しく答えたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の言葉に共感しています。相手と通じ合っていることに少し喜びを感じ始めて、さらに話を膨らませて、わざとしんみりした曲を選ぶことを相手に伝えたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "生活や仕事に疲れると、自分の気持ちが、暗く落ち着いた楽曲を選びたくなったり、ノスタルジックな気分に浸ってみたくなることに気が付いています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "その状況に対して自分が思うことを伝えたいと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の気持ちがよく分かると伝えたいと感じています。自分もしんみりすることが悪いことばかりではないと感じていることを分かってもらいたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手が感傷的な気分に浸りたくなるシチュエーションに共感し、自分も静かな音楽を流してノスタルジックな気分になったり、くつろいだりしていることを認識しています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "自分の好みや傾向について知ってもらいたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "音楽から他の媒体にも話を広げて、共通点を増やしたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "音楽以外の作品を観賞する時にも、自分の場合、明るい内容よりもメランコリックな作品を選ぶ傾向にあると自覚しています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "自分が感じることに対して相手の反応を知りたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の好みを受け入れつつ、相手の心境をより深く知りたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手の嗜好を理解しながらも、メランコリックな小説に引き込まれ過ぎて、悲しみの気持ちが増幅されるのではないかと気になっています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "その状況に対する自分の感じ方は少し違うということを伝えようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分の欠点を相手に伝えて親近感をもたせたいと感じています。作品の楽しみ方を相手と共有したいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "感傷的な記述の多い小説は好きですが、自分の性格的なこともあり、現実とは異なる世界の話だと分かって読んでいるので、のめり込み過ぎて悲しみに沈むわけではないので、相手に心配しないようにと思っています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の反応に対して自分が思ったことを伝えようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の気持ちの切り替えができる能力を素晴らしいと伝えたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手が自分とは違って、フィクションの世界だと割り切って小説を楽しんでいると知り、羨ましく感じると同時に、自分も相手のような小説の楽しみ方をしてみたいと思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "自分の好き嫌いについて相手に知ってもらいたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分にも苦手なことがあることを相手に伝えて、相手と近い距離を保ちたいと感じています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "自分のことを羨ましいと言ってくれる相手に対し、自分にも苦手な小説があることを打ち明け、どんな作品でも楽しめるわけではないことを相手に知らせたいと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の反応に理解を示そうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の言葉に共感しています。小説の内容を想像して、より深く相手の気持ちを分かろうとしています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "確かに登場人物や場面展開の多い作品を読むのは苦労しそうだし、その点で相手の意見に同調する姿勢を示そうと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

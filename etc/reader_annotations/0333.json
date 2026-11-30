@@ -1,0 +1,279 @@
+{
+    "dialogue_id": 333,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "素敵な話を共有したいと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "職場に気配りのできる先輩がいることを思い出し、楽しい気持ちになっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "職場の先輩の気配りに感謝し、安心感や尊敬の気持ちを抱いています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "共感する部分が多分にありました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "そういう人がいることは喜ばしいことです。その一方で自分には気配りが足りないと感じているので、そのことを思い出して少し悲しい気持ちになっています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は気配りが不足しているようで、その先輩を尊敬して謙虚な気持ちを持っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "相談に乗ってもらいたくて自分の弱みを見せました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "どうすれば気配りができるようになるんだろうかと驚いています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "理想的な状態に近づきたいと願っていますが、その実現が難しく悩みを抱えています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "自分も同じような状況だということを示して、相手が落ち込まないようにしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "自分はなかなか気配り上手になれそうにないので、そういう人のようになれないのではないかと不安を感じています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "経験から学べることが多いと感じており、そのことに対して納得しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "相手に共感してもらえて、前向きな気持ちになりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "人それぞれ育った環境も違ってきたわけだから、同じようにできなくても仕方ないのかなと不安を感じています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "環境の違いを理解しつつも、目標に向かい努力し続けたいなど前向きに考えています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "自分の立場に少し悲しくなりました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "年相応の気配りが出来ているとは思えない自分に失望しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "気配りができる人間になりたい、強く願っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "自分への言い訳といて共感してもらおうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "昔は大人になったら気配り等は自然と身につくと思っていたけど、そうではないことに驚き、そういう人になれるのだろうかと不安を感じています。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "大人になれば人の気持ちが理解できると考えていたが、実際はそう甘いものではないと気づき落胆しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "相手に合わせましたが、少し悲しくなりました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "いざ大人になってみるとそんな簡単にはいかなくて、子供の頃に想像していた自分になれていないことに悲しみを感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "大人になった今、幼い頃の憧れほどすごくないと感じていて、すこしがっかりしています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "暗い気持ちになったのを元に戻そうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手の人は嘆いているけど、自分もそうだなと感じ、改めて自分に失望しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "理想の大人になれないと思っていますが、これが普通なのかもしれないと考えると少し気持ちが和らぎます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "相手に前向きになってもらおうと言葉を選びました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "気配りのできる大人にはなれていないと悲しさを感じたり、そうなれるのかと心配はしています。でも、相手も自分のように悩んでいるんだと知り、少しほっとしています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "まだ未熟だと感じていますが、自分の足りない部分を認識していることで、人を思いやる気持ちを持てるようになりたい、前向きに考えています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

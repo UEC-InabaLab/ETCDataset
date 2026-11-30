@@ -1,0 +1,294 @@
+{
+    "dialogue_id": 138,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "先日落とした財布が無事に戻ってきたことに触れ、日本人の親切さに感動した喜びを分かってもらおうとしました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "予想外の出来事に驚きと嬉しさを感じて感謝したい気持ちです。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "うれしい気持ちと安心感を知ってもらいたいと思いました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の発言に驚きつつ、財布が戻ってきた時期を尋ねてさらに話題を広げようとしました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の話を聞いて驚きつつ、どれくらいで戻ったか尋ねます。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "安心するとともに、驚きを感じました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "落とした翌日に財布が発見された驚きをアピールしました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "財布が戻ったのは次の日でした。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "相手がより分かりやすいように説明しようと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "発見の早さに驚くと共に、財布の中身への関心の強さも示そうとしました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "届けてくれた人に感謝したい気持ちです。財布の中も被害がないか確認します。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "相手が安心していたのでその気持ちを大事にしてあげたいと思う反面、被害に遭っていないか気になりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "財布本体だけでなく、金銭やカード類も全て無事だったことに感動した心情をアピールしようとしました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "盗まれたものは何もなかったことに驚きと嬉しさを感じます。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "日本の治安の良さを知ってもらいたいと思いました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "落とした財布が完全に元の状態で返ってきたことに驚きつつ、拾得者への関心の強さも示そうとしました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "被害がないと聞き安心しました。届けてくれた人のことも気になります。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "相手の安堵した気持ちに寄り添うとともに、そのような状況に至った経緯に興味が湧きました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "拾った財布をわざわざ交番まで届けてくれた心優しい女子高校生への感謝の気持ちを示そうとしました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "実際に届けてくれたのは女子高生だったことを伝えます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "具体的に説明することで、相手はどのような反応をするかワクワクしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "拾得者の女子高校生を絶賛しつつ、発見場所への関心も示しました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "素晴らしい高校生がいることに驚き、拾った場所にも興味がわきました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "拾ってくれた人の振る舞いに感動しました。その経緯をより深く知りたくなりました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "なくした財布が人通りの多い繁華街の道端で発見されたことに驚いた気持ちをアピールしようとしました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "財布が落ちていた場所を相手に伝えました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "相手が興味を示してくれてうれしかったため、具体的に教えてあげたいと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "拾った財布を届ける人が少ない点を引き合いに出して、拾得者の女子高校生の人間性を再び絶賛しました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "無事に戻ってくるのが珍しく驚きました。同時に届けてくれた人の優しさと相手の喜びを自分も感じます。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "自分の思い込みを少し恥ずかしく感じるとともに、拾ってくれた人に対するポジティブな感情を相手と共有したかったです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

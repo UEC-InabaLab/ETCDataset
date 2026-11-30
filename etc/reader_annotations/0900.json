@@ -1,0 +1,277 @@
+{
+    "dialogue_id": 900,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HZ",
+                    "emotion_transcription": "好きなチームが大負けするのは悲しいです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "応援しているプロ野球チームがぼろ負けして、悲しい気持ちを伝えたかったです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "残念な気持ちを共有してほしいという気持ち",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HZ",
+                    "emotion_transcription": "そんなにショックなのは大事な試合だったからか気になります。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "プロ野球に興味はないですが、相手が落ち込んでいる理由を詳しく知りたくて質問しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "相手の残念な気持ちに共感しつつ、励ましたいという気持ち",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HZ",
+                    "emotion_transcription": "大事な試合でなくても好きなチームには勝って欲しいです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "見るに堪えないほど、チームが大負けしていたことを共感したいと思いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "どれくらいがっかりしたかを伝えたいという気持ち",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HZ",
+                    "emotion_transcription": "スポーツで負けるのは辛いです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "バスケでは同じように悲しい気持ちを体験をしたことを伝えたいと思いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "自分自身のエピソードを伝えて相手を励ましたいという気持ち",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HZ",
+                    "emotion_transcription": "バスケは野球とは違う楽しさがあると思います。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "バスケでも野球でも、期待していたチームの結果が悪いと悲しくなることを分かってもらいたいと思いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "励まそうとしている気持ちを嬉しく思っている",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HZ",
+                    "emotion_transcription": "延長戦で負けるのは互角だった証でさらに悔しいです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "大負けするだけでなく、惜敗する場合も同じくらい悔しいことを共感してもらいたかったです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "悔しかった話をすることで共感を得たいと思っている",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HZ",
+                    "emotion_transcription": "悔しい負け方はどんなスポーツでもあるんだと改めて思います。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "自分が悔しんでいる反面、相手チームの応援団は歓喜しているのを見てたまらない気持ちになることを伝えたかったです。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "相手に共感することで、よりよい関係を築きたいという感情",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HZ",
+                    "emotion_transcription": "不利な状況でも健闘したことは讃えたいです。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "アウェイの環境でも頑張っている選手の姿を見ると勇気が湧いている感情を伝えたかったです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "相手と会話が順調につながっていることの安心感を感じている",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HZ",
+                    "emotion_transcription": "感情移入してしまい、さらに悲しくなります。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "自分の頑張りが結果として出せなかった時を考えるとやるせない気持ちを共感してもらいたかったです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "自分の意見を伝えることで、より自分を知ってほしいという感情",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HZ",
+                    "emotion_transcription": "前を向いて頑張って欲しいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "終わってしまったことを引きずらずに、次の試合で勝つことを願って前向きになってほしいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "肯定的な意見をすることで、相手との関係をよりよく保ちたい",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

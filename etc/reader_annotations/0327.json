@@ -1,0 +1,293 @@
+{
+    "dialogue_id": 327,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "発達障害を抱えた上司を温かい目で見てはいるものの、神経を使ってしまうと吐露しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "発達障害と診断された上司がミスを連発していて、自分としては丁重に対応しているものの、気遣いばかりしているので、気持ち的にも疲れてしまいます。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "職場で感じる複雑な感情を相手に理解してもらいたいです。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "上司を温かく見守る相手を褒めています。その分、気疲れすることはあるのは当たり前だと諭しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "ミスをしながらも、真剣に仕事に取り組む上司に優しく接する相手に敬意を感じるけれど、これでは疲れるだけだと相手に同情し、心配しています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の様々な感情を受け止め対応を褒めたいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "発達障害を抱えた上司を支援することはできるが、現実は周囲の人が面倒に感じていると推測しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "上司も自覚しているし、自分も発達障害の人を支える必要性を感じているけれど、周囲からの理解を得にくい状況では、限界と言うか諦めに似た気持ちになっています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "自分が感じることと厳しい現状を相手に詳しく伝えたいです。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "職場に上司の病気を理解してもらえない状況に心を痛めています。相手の温かい気持ちが職場の状況を変化させることができる可能性を感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手の思いやりのある態度こそが、発達障害の人に理解のない周囲の状況を変える契機になるとして、精神的な負担を感じている相手を励まそうとしています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の優しさは周囲にも影響することを伝えたいです。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "職場で上司が同僚からどんな接し方をされているかを打ち明けています。そんな環境に身を置く自分はこの職場を恐ろしい場所と捉えています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手の意見は歓迎するけれど、実際には周囲の人たちは上司をサポートは不要だと主張していて、集団の圧力の怖さを実感しています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手に理解してもらえました。職場の現状と自分の不安な気持ちを素直に話します。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ",
+                        "恐怖",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "職場の同僚たちからの同調圧力の怖さに理解を示しています。一方で上司を思いやる相手のことを尊敬しています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "発達障害の上司に優しく対応することは間違っていないのだから、周りの圧力に屈せずに頑張って欲しいと、相手を労わりながら励ます気持ちになっています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "周囲に同調せず優しさを持つ相手を尊敬したい気持ちです。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手に感謝しています。疲れの度合いも増してきているので上司だけではなく、自分のことも大事にしたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手からの労わりと励ましの言葉に感謝しながら、自分を大切にこれからも上司をサポートする必要性を再確認する心情になっています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の言葉に感謝したいです。自分のメンテナンスも怠らないようにします。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "無理せず自分への思いやりも大切にしてほしいとアドバイスしています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "疲れている相手の心身を気遣いながら、無理せずに上司を支えて欲しいという思いです。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手が無理をしすぎないか心配に感じました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手に話を聞いてもらったことに喜びを感じています。今後は無理しすぎないことを心がけるようです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "自分の悩みを打ち明けて少し心が軽くなったと同時に、励ましや労わりの言葉をかけてくれた相手をありがたく思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "苦しい思いを吐き出すことができて安心しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手から相談をしてもらったことに感謝しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "自分を信頼して悩みを打ち明けてくれた相手に感謝し、これからも支えてあげたいという気持ちでいます。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の行動と優しさに触れ、支えてあげたい気持ちになりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

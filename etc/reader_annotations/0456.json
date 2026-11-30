@@ -1,0 +1,285 @@
+{
+    "dialogue_id": 456,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "落雷も故障も一瞬で突然起こるものなので、強い恐怖と驚きを感じました。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "嫌な経験だったな、他の人はこんなことあるのか、聞いてみたくなっています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "雷が自分の身の回りに被害を及ぼすとは思ってもみませんでした。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "聞いた話を想像するとやはり同じように恐怖と驚きがあり、相手の事も心配になりました。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "大変だったんだな、怪我とかしなかったのか、心配になっています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "物だけの被害であればよいと相手のことを気遣ってみました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "落雷には個人の力では対処しようがなく、しかも何度も襲ってきて大変な恐怖を感じました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "嫌な経験だけど、言われてみれば、自分は無傷で、不幸中の幸いかと気付きました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "爆音と激しい光が恐怖心を煽られて気持ちが張り裂けそうになりました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "無事だった事に安堵し、自分の身にもし起こったらという心配から、相手の体験をもっと聞きたいと思いました。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "自分にもふりかかるかもしれないから、参考のために、聞いておきたい気持ちになっています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "雷に恐怖感を抱いた相手の気持ちをどのように和らげてあげようか考えました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "雷の音への強い嫌悪感と、いつまで続くかわからない不安から、何とかそれに負けまいと腹を立てつつ対策を講じていました。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "あの日のことを思い出して、よく乗り切ったなと、自分を褒めたくなっています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "好きな音楽で気を紛らわせようと必死でした。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "一つ有益が情報が得られたので少し安心を感じています。相手を気遣いつつ、また自分の今後に役立てるためさらに質問をしたくなりました。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "音楽は参考にしようと思いつつ、雷の後も大変なことに気付いて、気分が落ちています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "元の生活に戻るために相手はどのような行動をしたのか気になりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "出費と手間を残念に思いつつ、遅かれ早かれという開き直りで、若干ポジティブな気持ちになりました。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "そういえば、買い替えも必要だったことを思い出し、また悲しくなっています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "古いテレビが買い換えられる踏ん切りがついて、ある意味良かったとさえ思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "大事にいたらなかったので、安心と同情を一緒に感じています。ですがまだ心配が残っています。雷はいつまた落ちるかわからないので。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "雷の被害は一度きりだったのか、何か対処法は見つかったのか、ぜひ聞きたくなっています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "雷の被害が頻繁にあるのか気になりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "何度も経験しているため、物が壊れたことがない安心より、またいつか起こるのではという不安の方が内心大きいです。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "思い返すと、結構、雷落ちてるなと思い、気分が落ちています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "物が壊れたことは人生の中でたった１回であり、これからは本当に怒らないでほしいと願っていました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "相手に共感し、現状何もない事に安心するより、今後の心配をしています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "努力しても防ぎようのないことって嫌だなと、改めて思っています。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "雷の被害が起こることはそうそうないという淡い期待感がありました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,286 @@
+{
+    "dialogue_id": 418,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "価格の高騰であまり買えなくなる事に強い失望感があり、そんな状況に少し苛立っています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "いつまでお米の話ばかりしなければならないのかと、少し嫌になっています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "コメは主食なので生活費が圧迫されないか不安な気持ちでした。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "値段じたいはもちろん、いつまでこんな状況が続くんだという先の見えない不安にうんざりしています。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "嫌なことを思い出して、ちょっと気持ちが落ちています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "完全に昔の値段に戻るとは思っていませんが、少しでも値段が下がってくれることを期待していました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "相手と同じく不満を感じており、他にも色々値上がりした事についても、さらに酷くなるのではという心配があります。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "値上がりは米だけじゃないことを思い出して、また気分が落ちています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "物価が上がる一方で給料が上がっていないので、これからの生活が不安になります。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "値上がりした商品を躊躇してしまうのに不満と不安があります。また手を出せない自分自身にも少し失望しています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "ああ、買物嫌だなあ、この話題も気が重いなあと、気分が落ちています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "いろんなものを切り詰めるようになって楽しいことも少なくなってきたと感じます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "理由が明確でない悲しさを感じており、考察すれどはっきりわからないのも不安です。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "なんでこんな悲しい話ばかり振ってるのだろうと思いつつ、やめられなくなっています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "悲しい気持ちになるくらい落ち込んではいないですが、もっと明るい話題があることを期待しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "行為じたいに失望感があり、裏切られたような怒りも感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "また、嫌なことを思い出してしまった、嫌な連鎖が止まらないと、気分が悪くなっています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "自分が好きと思っていた人が想像外のことをすると嫌な気持ちになりました。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "相手への同調で怒りを感じています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "わ、かわいそう、でも、明日は我が身だと悲観しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "自分の行動も相手からどのように思われるのか考えることが大切だと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "失望がさらに強くなり、深い嫌悪を感じています。やり場のない怒りに困惑もしています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "悲しみが止まらない、何かいいアイデアはないかな、聞いてみようと思っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "イメージが崩れることからくる悲しみはいつかは消えるのだと楽観視しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "相手と同じく嫌悪感があり、どうにか解決できないか心配になっています。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "我ながら、寄り添っていない、浅はかな回答をしてしまったと、自分に幻滅しています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "イメージは崩れても女優として好きであれば問題ないと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "少し気持ちが落ち着き、心の空しさ、悲しさが強くなっています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "そんなことできるなら、こんなに落ち込まないよと、言いたい気分になっています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "自分の気持ちに整理をつけて別のことに夢中になりたいと期待しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

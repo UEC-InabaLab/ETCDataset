@@ -1,0 +1,281 @@
+{
+    "dialogue_id": 828,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "年末に予定されている旧友との食事会に対する期待感をアピールしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "大学時代の友人たちと再会できることを喜んでいます。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は久しぶりに大学時代の仲間と集まることが嬉しくて、当日の再会を心待ちにしています。懐かしい時間を共有できることを想像し、今からワクワクした気持ちになっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の境遇に共感を示しつつ、旧友と会合を催す頻度を尋ねてさらに話題を広げようとしました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手が喜んでいることを察しています。毎年会っているのか知りたがっています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は相手が楽しみにしている様子を受けて共感し、自然な会話の流れで過去の習慣を確認しようしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "今回の食事会はコロナ禍以来のものであることを示して、その分年末の会合に強い期待を寄せている心情をアピールしました。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "自粛期間中のコロナ禍のことを思い出しています。久しぶりの再会を楽しみにしています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は長く集まれなかった状況を思い返して、ようやく再開できることにしみじみとした嬉しさを感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "約5年ぶりに懐かしの旧友と会える喜びに共感を示しました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手が友人たちとどれくらいぶりに会うのか気にしています。相手が友人たちと再会した時のことを想像しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は久しぶりの再会を想像して、相手が感じている期待に共感しながら、温かい気持ちで会話を続けています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "できるだけ多くの旧友が参加して欲しいという願望を示しながら、今回の食事会への強い期待感をアピールしました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "久しぶりの再会を感慨深く思っています。多くの友人たちとの再会を楽しみにしています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は長い空白期間を思い返しながら、久々の再会を心から楽しみにして、多くの仲間と集まりたい気持ちで満たされています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の発言に同意しつつ、久々の食事会を待ち焦がれている相手の境遇をねぎらいました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手が多くの友人たちと再会することを望んでいます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は相手の再会への期待に共感して、集まりが充実した時間になるよう願いながら、温かい気持ちで励ましています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "今回の食事会にはクラスメイトだけでなく恩師も参加予定であることを説明し、さらなる期待感をアピールしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "友人たちの近況について知りたがっています。恩師にも会いたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は再会への期待がさらに高まって、恩師にも会える可能性を思い温かい気持ちで準備を進めています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "学生だけでなく先生も参加予定であることへの驚きを示しつつ、年末の食事会への関心を示そうとしました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手がお互いに社会人になってからの会話ができそうだと感じています。恩師を参加させることに驚いています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は相手の再会計画に感心しつつ、学生時代とは違った話題で盛り上がる期待を感じ、年末の集まりを楽しみにしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "参加者たちに披露したい話題を挙げながら、当日の食事会を楽しみにしている心境をアピールしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "大人になった友人たちとの会話を今から楽しみにしています。恩師にはこの先会えないかもしれないので参加してほしいと思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は再会で交わされる話題を楽しみにしつつ、恒例の恩師にも参加して欲しいと強く願うう温かい気持ちで話をしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の立場に共感しながら、細やかな応援の気持ちを示しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "学生時代と社会人になった今とを比較しながら会話できると感じています。恩師の気持ちを察しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は相手の再会への期待に寄り添い、懐かしい話題で盛り上がる様子を想像しながら、温かい気持ちで励ましています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

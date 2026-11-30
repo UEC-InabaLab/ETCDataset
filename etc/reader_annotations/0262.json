@@ -1,0 +1,281 @@
+{
+    "dialogue_id": 262,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "同窓会の案内が来て、久しぶりに学生時代の友人に会えるかもと思うと嬉しさを感じてしまった。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "過去の思い出が蘇るような出来事に対して、当時のことを思い返してしみじみとした温かい感情を抱いています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "過去の思い出を懐かしみ、当時の記憶が蘇ったことで、心地よさを感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手に同窓会の案内が送られてきたことに対して驚きを感じ、また友人と会えそうなことに喜びを感じています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "相手の話に関心を示して、質問することで会話を広げようとしています。また、相手の楽しみを願う思いやりや親切心を感じます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の話題に興味を持ち、誰が参加しているのか気になりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "同窓会の案内自体は嬉しいものの、少々嫌なことを感じていて参加をどうしようか迷っています。",
+                    "emotions": [
+                        "喜び",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "懐かしさを感じつつも、久しぶりの再会に対する緊張、今の自分と当時の友人との関係性など、さまざまな思いが交差して迷っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "懐かしさを感じつつも、参加することへの不安や迷いを感じています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手が参加を迷っていることに驚いています。また、事前に参加する人がわからないことに怒りを覚えています。",
+                    "emotions": [
+                        "怒り",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "相手の迷いに共感して、同窓会を楽しむための条件として、だれが来るのかを知りたいといった率直な気持ちを伝えています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "同窓会の参加に迷い相手の心境に共感し、もっと情報があれば参加しやすくなるという配慮を示しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "昔好きだった人に会えるかもと考えると、嬉しさを感じています。その一方でそれが確認できないことに悲しさを感じています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "相手の意見に同意して、かつえの恋心や懐かしさを交えて、再会への淡い期待を素直に表現しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の理解に同意し、過去の恋心への照れくささを感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "参加するかどうか、いつまでに回答を求められているのかと憤りを感じています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "相手の気持ちに強く共感して、自分も同じ立場なら参加したいといった意欲を示しつつ、期限について尋ねています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手に強く共感し、自分事のように同窓会への意欲と関心を示しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "久しぶりの再会となるので、同級生の名前と顔が一致するかどうか、恐れを感じています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "期限といった現実的な情報を共有しつつ、時間の経過による記憶の曖昧さに対し、少し心細さを感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "同窓会の日程を相手に伝えつつ、相手を認識できるかという不安を感じています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "久しぶり会う人に声を掛けたものの、間違っていたらどうしようと怖さを感じています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "再会時のきまずさや、緊張感に共感を求めています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の抱える不安や緊張の場面を想像し、共感を示すことで相手に寄り添っています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "不安に感じる部分はあるものの、行ってみたら案外楽しく過ごせてしまうかもしれないと同窓会を好意的に捉えています。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "緊張への共感を示しつつ、再開後の楽しい展開を前向きに想像しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "緊張への共感を示し、再会がポジティブな体験になるかもしれないという期待感を抱いています。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "久しぶりに会う友人との話題はつきないだろうし、同窓会は楽しい場になりそうだと嬉しくなっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "再開後の楽しい交流を具体的に想像して、期待と満足感を抱いています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "同窓会で過ごす時間の楽しさを想像し、期待感で満たされています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

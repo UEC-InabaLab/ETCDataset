@@ -1,0 +1,283 @@
+{
+    "dialogue_id": 310,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "他人と自分との差に気づくと、自信がなくなり自己嫌悪におちいります。さらにそんな思いにかられる事自体が悲しいです。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "自分の良くない癖について、聞いてもらいたいです。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自分の性格を相手に伝えることで、その辛さや劣等感を相手に理解してもらいたいと思いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "相手の悩みがかわいそうだと思い、何か解決の糸口になればと質問をしてみました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "心配し、詳しい話を聞きたいと思いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の悩みに関心を示し、具体的な状況を聞くことで、より理解を深めようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "自分がだめだと感じると、その感情を抱く事自体が悲しくなります。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手の質問に対し、自分の良くない癖の詳細を伝えました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自分の弱さや胸の内を相手に伝えることで、受け止めてほしいと願っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "相手に共感と同情をおぼえ、自分のことのように解決したくなりました。まずその意思を持ってもらうために促してみました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に共感を示し、何とか解決できないかと思います。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自分の体験を共有することで相手に寄り添い、現状を改善したいと、前向きな姿勢を示しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "自分自身が良くならないと内心ではわかっているのに抜け出せない、という不安感が辛く、自分にも苛立ちを感じます。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に共感を示し、克服したいことも伝えました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手に共感し、今の苦しい状況から何とか抜け出したいと願っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "状況が理解できたので相手の事がますます心配になり、役立てるため自分を例に出しました。また相手にそのまま通用するかという不安も少しあります。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手の解決策が気になるのと、自分の工夫を伝えました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の悩みに深く共感し、自分が行っている具体的な対処法を提案することで、相手を励まそうとしています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "試せる方法が見つかったので少し安心感があります。いっぽうゲームに没頭しても解消できない自分に、ほんのわずか嫌悪を感じています。",
+                    "emotions": [
+                        "喜び",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手の工夫に感心し、自分も取り入れてみようと思いました。自分の工夫も伝えました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の提案を素直に受け入れて前向きな気持ちになりながら、自分が行っている対処法について相手と共有しようと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "相手の方法が自分にも理解できる類のものだったので、同情するとともに肯定してあげて、さらに話をふくらませようと思っています。解決に近づいたかと少し安心感があります。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手の工夫が良いと思ったので、詳しい話を聞きたいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の対処法に興味を持ち、会話を広げることで、緊張をほぐそうとしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "普段の話ができる事で少し気楽になり、いっぽうでそれが気晴らし程度にしかなっていないのを再確認し、ちょっと悲しさを感じてもいます。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手の質問に答え、気を紛らわせる方法を伝えました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自分の対処法を相手と共有することで気持ちが楽になり、劣等感から少し解放され、安らいでいます。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "相手の答えに少し自己嫌悪が読み取れたので、とにかく肯定して気持ちを盛り上げようという同情心がわきました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "ゲームは楽しそうで良いと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "ゲーム自体に興味を持ち、前向きな気持ちを抱いています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

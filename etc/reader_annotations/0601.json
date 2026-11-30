@@ -1,0 +1,279 @@
+{
+    "dialogue_id": 601,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "自分がしたことを伝えようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IL",
+                    "emotion_transcription": "自分で作ったクッキーが美味しかったんだけど、食べ過ぎてしまい罪悪感を感じていました。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DT",
+                    "emotion_transcription": "嬉しい気持ちもあるけど、罪悪感もある。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手のしたことをもっと知りたいと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IL",
+                    "emotion_transcription": "相手が本当に一からクッキーを作ったのか疑いを持ちました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DT",
+                    "emotion_transcription": "興味を持ってくれて嬉しい気持ち",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "自分が好きなことを相手にわかってもらおうとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IL",
+                    "emotion_transcription": "相手からの問いに対して自分の好みを交えながら返答しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DT",
+                    "emotion_transcription": "私の好きなものを知って欲しいと感じました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "さらに詳しく相手が作ったものについて知ろうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IL",
+                    "emotion_transcription": "話を聞いていくうちに、どのような種類のクッキーを作ったのか興味を持ちました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DT",
+                    "emotion_transcription": "どんなクッキーを作ったのか興味がある",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "自分が作ったものについて相手に知ってもらおうとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IL",
+                    "emotion_transcription": "自分の作ったクッキーが硬めであることを説明しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DT",
+                    "emotion_transcription": "どんなクッキーを作ったか分かりやすく説明しようと思った",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手がしていることについてもっと詳しく知りたいと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IL",
+                    "emotion_transcription": "クッキーの興味と、相手のクッキー作りの腕前がどれほどなのか知りたいと感じていました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DT",
+                    "emotion_transcription": "素敵だなと感じたし、よくクッキー作るのか興味があった",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の質問に対して、自分の趣味を詳しく伝えようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IL",
+                    "emotion_transcription": "クッキーだけでなくお菓子全般を作るのが得意だと答えようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DT",
+                    "emotion_transcription": "クッキーやお菓子作りが好きだということを伝えたかった",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手に感心したことを示そうと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IL",
+                    "emotion_transcription": "相手の食べている場面を想像して、心の底から羨ましがっていました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DT",
+                    "emotion_transcription": "驚きとすごいなという気持ち",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手が興味をもって聞いてくれたことに感謝しようと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IL",
+                    "emotion_transcription": "自分の満足のいくクッキーができたので良かったと思ったが、クッキーを食べ過ぎてお腹が膨らんでしまいました。",
+                    "emotions": [
+                        "喜び",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DT",
+                    "emotion_transcription": "素晴らしいと言ってくれて嬉しい気持ち",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の話に共感したことを示そうと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IL",
+                    "emotion_transcription": "クッキー腹でも、勲章みたいなもので名誉あることだと感じていました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DT",
+                    "emotion_transcription": "自分もクッキーを作れたらなという羨ましい気持ち",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

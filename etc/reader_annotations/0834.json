@@ -1,0 +1,275 @@
+{
+    "dialogue_id": 834,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HZ",
+                    "emotion_transcription": "ボーナスが待ち遠しくて楽しみです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "ボーナスが出るのが嬉しくて、居ても立っても居られない気持ちを伝えたかったです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "まだ期間があるが、その時期が待ちきれずワクワクしている感情",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HZ",
+                    "emotion_transcription": "ボーナスで何が欲しいのか知りたいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "相手は何を楽しみにしているのか、詳しく聞いてみたくなりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "楽しい話題に自分自身も楽しい感情になった",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HZ",
+                    "emotion_transcription": "新しい物は便利そうでワクワクします。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "AI対応したPCというかなり高額な商品を買うことを自慢してみたくなりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "欲しいものを購入できる喜びを伝えたい",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HZ",
+                    "emotion_transcription": "便利なものを使うととても助かります。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "今ではAIが生活の必需品であることに共感し、自分の体験も加えて説明しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "自分の日頃の様子を伝えつつ、相手の欲しいものはいいものだと共感したいという気持ち",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HZ",
+                    "emotion_transcription": "新しいものは難しいので覚えるのが大変です。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "AIが使えないと時代に取り残される気がして、不安を感じていました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "便利である一方、時代に取り残されないか心配する気持ち",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HZ",
+                    "emotion_transcription": "便利なものは時間が節約されて助かります。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "自分の仕事にAIを導入されてはいないが、時間短縮の観点でもAIの利用は必須になってきていることを感じました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "AIの良さを伝えることで、相手の共感を得たいという気持ち",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HZ",
+                    "emotion_transcription": "AIに仕事が奪われるのは怖い気持ちです。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "AIの発展で今までの仕事が大きく変化することへの不安感を伝えたくりました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "実際日常で起きている状況を交えつつ、不安を感じている",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HZ",
+                    "emotion_transcription": "この先仕事がなくなったらどうしようと不安です。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "改めて考えると予想しなかったことがAIに置き換わっていることに気が付き、心配になってきました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "現実を知り、不安を感じている",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HZ",
+                    "emotion_transcription": "AIをうまく使えるようになりたいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "今の仕事を続けられるよう、新しいPCでAIを使いこなすことが自分の課題であることを共感したかったです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "自己研鑽を積んで、これから自分のスキルを磨いていきたいという前向きな気持ち",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HZ",
+                    "emotion_transcription": "うまく利用できることを目指したいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "AIで仕事を奪われると考えるより、AIを使いこなすことでスキルを広げていけることを伝えたいと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "相手を肯定し、頑張ってもらいたいという気持ち",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

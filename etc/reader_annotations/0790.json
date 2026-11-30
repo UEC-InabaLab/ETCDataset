@@ -1,0 +1,283 @@
+{
+    "dialogue_id": 790,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "自分がやっている家事の量を夫にも負担してほしいと憤りを感じています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手に自分の行為に対してどう感じるのかを聞きたいと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分が抱えている悩みを相手に打ち明けたいと感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "相手に対して申し訳なさを感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "自分が男性であり相手が女性である事を踏まえて、もし自分なら相手の行為に対してどのようにふるまうかを示唆しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の言葉から自分の立場を踏まえて、できることを相手に伝えたいと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "相手の申し出に対して鼓舞する気持ちが芽生えたと同時に、家事の手順を教えて相手の様子をうかがっています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手の示唆に対しては満足したうえで、自分の要求がおかしくないかを相手に確認してほしいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の前向きな言葉に喜びを感じています。さらに自分が抱いている願望が行き過ぎていないかどうかを相手に確かめてみたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "相手の申し出に同意して決意を表明しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手の要求は自分としてはおかしくないと思うと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の願望を受け入れて、自分も同じような感覚であることを伝えて共感を示したいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "相手の同意に対して、気づいていたのであればやっていと相手の怠慢にわずかに怒りを感じています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手の賛同に喜びつつ、自分の要求は現時点てかなっておらずそれを我慢している事に不満を感じています。",
+                    "emotions": [
+                        "喜び",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の共感に喜びを感じています。さらに自分がつい嫌な言葉を発してしまいそうになることを相手に打ち明けたいと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "相手の言及に対して落ち着いて論理的に提案をして相手を説得しようとしています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手の要求を伝える事が重要であると感じていると同時に、慎重に伝えないとトラブルになるかもと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の気持ちを察して認めたいと感じています。男性の立場に立ってその時の気持ちを相手に伝えて、なるべく良い方向にいくよう模索したいと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "相手の申し出に対して自分が気持ちのコントロールと小言の言い方を工夫できるかどうかに自信がなく、これからできるかどうか不安を感じ、またこれまでの努力を伝え無力さと怒りを感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手の言う慎重に伝える事に理解を示しつつも、それができるかどうかに不安を感じています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分の自信の無さを正直に告白しています。自分の伝え方を具体的に示して、相手の反応をみたいと感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "相手の気持ちに共感しつつも前向きに改善点を相手に提案しています、",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手の示した例に対して不適切であると感じており、改善案を提示してあげようと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の具体例を自分なりに分析して、よりよい伝え方を提案してみたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "今までのやり方を反省し、相手のアドバイスを前向きにとらえて実行に移そうと決意しています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手が自分の示した例に不適切だと感じたことにやはりと思いながらもがっかりと感じると同時に、相手のアドバイスを受け入れようと感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分の言動が間違っていたことを再認識して、相手のアドバイスを実践してみようと前向きな気持ちになっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "自分のアドバイスが受け入れられたことに若干の嬉しさを感じたが謙遜しています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "自分の行ったアドバイスで大丈夫か不安に感じ、その事で相手に最適な提案を出せない事に申し訳なく感じています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分の助言が相手にとって助けになっていることを願っています。自分も足りないところが多いことを詫びたいと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        }
+    ]
+}

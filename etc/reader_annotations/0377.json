@@ -1,0 +1,287 @@
+{
+    "dialogue_id": 377,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "不便になることを相手にも伝えてあげたいです。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "生活の一部になっていた場所がなくなってしまうことに戸惑い、急な変化に心が追い付かない状況でした。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "大型スーパーが閉店することを聞いて、驚きを感じている。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "不便になるので大変だという心境と、教えてくれた相手には感謝しています。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "普段の生活に影響が生じる可能性を考えて、急な変化への戸惑いや心配が混在した気持ちで会話している状態でした。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "買い物に影響が出ることを気にしている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "やはり相手も同じ捉え方をしてくれてうれしいです。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分だけでなく、近隣の人々も影響を受けると考えて、地域の暮らしが変わってしまうことへの不安や残念な気持ちが重なっている状態でした。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "遠くのスーパーしかないので、色々な人が困るのではないかと危惧している。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "特に影響が大きい人に目を向けることで、閉店による影響をより具体化して共有したいと思いました。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "買い物手段が限られてしまう人々がどうやって生活を維持するのか気になり、少し不安を抱きつつ代替え手段を探ろうとしている状態でした。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "高齢者を気にしており、ネット系のサービスを使うことも検討してみているのか聞きたい。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "自分には具体的な影響や代替手段の困難さを想像するのが難しいので、相手に聞いてみたいです。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "生活手段が変わることへの不安があって、さらにネットスーパーの価格面についても気になり、状況を慎重に見極めたい気持ちで会話している状態でした。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "高齢者の人も驚いていると伝えているが、ネットスーパーの情報がわからないので聞き出したい。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "高齢者にとっては代替手段を選ぶのも簡単ではないことを説明し、近所のスーパーが閉店することの影響の大きさをあらためて分かち合いたいと思いました。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "正確な情報は持っていないものの、割高といった話を聞いたことで不安が強くなり、弱い立場の人への影響を気遣う気持ちがありました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "店頭よりも高いことをとりあえず説明して、少し影響が強いかもしれないと話している。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "昔と比べることで、相手には時系列的な想像もしてもらいたいです。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "昔はあちこちにスーパーがあったけれど、今はどんどんお店の数が減っていくことに時代の変化を実感し、失われていく日々の喪失感が強くの混っている状態でした。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "店がどんどん減っていることに悲しみと寂しさを感じている。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "言われてみれば確かに時間の経過とともにスーパーの閉店が相次いでいることに気づき驚きました。相手の心境を思うと、いたたまれなくなります。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "急な変化に戸惑う気持ちを理解して、相手の驚きに寄り添おうとする落ち着いた心境でした。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "各地で閉店していることを聞いて、しみじみと感じるところがある。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "見た目の繁盛と内実は違うことで、閉店に至る本質を相手と共有できると思います。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "繁盛していると思っていたお店が、実は赤字だったかもしれないといった疑念が生じて、状況の裏側を想像しながら戸惑いと驚きが混在した気持ちになっている状態でした。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "地域のスーパーだったので、閉店していることに驚きがある。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "地域の食卓などを支えてきた功績面にも目を向けてあげないと、スーパーもかわいそうだと思いました。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "地域のために続けたかった気持ち、やむを得ず閉店を選択した苦渋の決断を想像、住民だけでなか卯経営者自身も深く辛かったと共感している状態でした。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "経営者を思いやる気持ちを伝えて、やむを得ないことと伝えたい。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}
