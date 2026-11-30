@@ -1,0 +1,275 @@
+{
+    "dialogue_id": 55,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "近況を相手に伝えて、気持ちを分かってもらいたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "素晴らしい映画を見たことに心が満たされ、その気持ちを共有しようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "最近の感動した話をしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の話題に興味を膨らませて、詳しく知りたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手が感動した映画に興味を持ちました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "映画に関心を持ち、続きを聞きたいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の質問に誠実に答えたいと感じています。自分が感じた内容も相手に伝えたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "映画を思い返し、胸を熱くしながら、その余韻に浸っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "感動した映画の良さを伝えたいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分との共通点をみつけて喜びを感じています。さらに相手の好みを詳しく知りたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自分も知っている映画だったので、嬉しく思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "相手が映画を見てどう思ったか聞きたいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分が感じた気持ちを相手に分かってもらいたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "映画の主人公に感銘を受け、主人公の健気さに胸を熱くしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "映画のどこに感動したのか喜びを伝えています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の言葉に深く共感しています。他の映画の話でより広げたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手に深く共感して心地よさを感じ、さらに相手の好みを知りたいと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "感動したポイントに共感しています。他の映画も気になっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の質問に誠実に答えたいと感じています。実際の名前を出して、相手が知っていることを望んでいます。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手も知っているであろう名作を挙げて共感を得たいを思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "同じタイプの映画で共感が得たいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分が知ってはいることを伝えたいと感じています。さらに正直な自分の状況を伝えて、映画が面白いかどうかを知りたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "まだ自分が観ていないことを少し恥ずかしく思いつつも、興味を持っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "紹介された映画の内容が気になっています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "素直な感想を相手に伝えて距離感を縮めたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手が興味を持ってくれたことに対して嬉しさを感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "相手にこの映画を強くお勧めしたいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分の願望を伝えて、情報をくれた相手に感謝の気持ちを伝えたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "良い映画を教えてもらったことに感謝し、その映画を観る楽しみに胸を膨らませています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "映画を教えてもらい、嬉しく思います。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

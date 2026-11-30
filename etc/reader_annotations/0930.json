@@ -1,0 +1,290 @@
+{
+    "dialogue_id": 930,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "電車の中で、荷物を置いて席を空けてくれないという気遣いのない人を見てい苛立ち、また、思いやりを持ってほしいものだと悲しくなっています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "マナーを守らない人に対して怒りを感じたので、一緒に怒ってほしいと思いました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "嫌悪感を覚える状況を説明し、不満と希望を訴えています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "寝てるふりをして何もしようとしない人もいるなと思い出し、イライラしています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手に共感しました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "自分の体験を伝えることでより共感を強調しています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "どうしてそういった気遣いができないのかと、悲しみと苛立ちを感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "席を何だと考えているのか、思い出しても怒れてきます",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "簡単な解決策を提示して、より不満感を強調しています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "公共の場所なんだから、そういう気遣いはしてほしいと悲しみと苛立ちを感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相当怒っているなと感じました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の意見に共感し、より詳しい理由を述べています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "公共の場所なのに、パーソナルスペースを確保しようとする考えに苛立ち、そして嫌悪感を覚えています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "公共の場所で自由に空間を確保できないことは仕方がないが、無駄にパーソナルスペースを取る人が原因になるのは違うということを言いたいです",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の示した理由に、強い同意を示しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "そういうのはお互い様なので、気遣いをしてほしいと感じています。とはいえ、そういう人に注意することも不安だなと感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "なんとなく相手の言わんとすることは分かります。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "嫌悪感を示しつつ、その状況に対する不安感も訴えています。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "譲り合いができないことに悲しみと、そういう人に注意したら何されるかわらかないと恐怖を感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手の言葉に共感しました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の意見に同意しつつ、感情にも共感を示しています。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "そういう騒ぎを起こす人は大体外国人であり、その混沌ぐあいにイライラしています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "気遣いができない人が増えたと思いました。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の意見に同意を示し、更に嫌悪感を覚える具体的な例を挙げています。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "海外だともっとひどいことになっているとSNSの動画で見たことがあり、それを思い出しては悲しみと不安を感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "注意するしないの問題でない気がして、怒りを通り越して呆れます。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の意見に対する具体的な例を挙げて、より不満感を強調しています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "そういう人は電車移動してくれたらいいのにと、悲観に暮れています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "呆れる気持ちに同感です。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "状況の改善を願って、希望を述べています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,296 @@
+{
+    "dialogue_id": 536,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "いつも地震が起きるのを心配しています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "自分が不安に感じていることを知ってもらおうとしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "被災することへの恐怖、不安を誰かに聞いてもらいたいと思いました",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に同情を示しました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の気持ちに賛同したことを伝えようとしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手の不安ももっともだと思います。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "対処できず、脅えて暮らしている状況を伝えました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "自分の置かれている状況の大変さについて知ってもらおうとしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "まさにいつ起こるかわからないのが怖いと肯定してくれてよかったです。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "地震からは逃げられないと思い、相手に同情しました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の気持ちに理解と共感を示そうと思いました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "地震は今やどこでも起きるから、引っ越しは難しいと思いました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手の発言に納得しました。何とか平穏に暮らしたいと思います。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の反応に同意し、自分が抱く不安感を伝えようと思いました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "もはや地球に祈るしかない、あきらめの心境を分かってほしいと思いました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "自分の国が地震が多いなんて嫌だと思っています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "日本にはとくに地震が多いことを不安・不満に思っていることを伝えようとしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "地球に祈るという方法、ちょっと微笑ましく思ってしまいました。相手を肯定しつつ日本列島が異様に地震が多いのが問題かなとも思いました。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に同感です。自分は防災グッズを用意していますが、相手はどうなのか気になりました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "自分が準備していることを伝え、相手はどうしているかを聞こうとしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手に同感です。またどんな対策をしているのか聞いてみたいと思いました",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "自分はあまり用意していないので、相手が素晴らしいと思いました。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の準備の怠りなさに感銘したことを伝えようとしました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手の期待する答えじゃないなと思いながら、状況を思い出して答えました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "準備はしたけど、持っていける自信は無いので、安心材料くらいのつもりだということを伝えました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "どのような気持ちで準備をしているかについて知ってもらおうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "思わぬ相手の言葉に謙遜してしまいました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手を見習って、自分も準備しようと思いました。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手のしていることを素晴らしい思い、自分も真似しようと思ったことを伝えようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "準備は大事だと改めて認識しました",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        }
+    ]
+}

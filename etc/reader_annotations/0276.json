@@ -1,0 +1,284 @@
+{
+    "dialogue_id": 276,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "家族旅行に行きたいと思っていたものの、スケジュールが合わずに行けなくなり悲しくなっている。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "この悲しみを誰かに聞いてもらいたい、同情してほしいと思っています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "予定していた楽しみな家族旅行が無しになってしまい落ち込んでいることを相手に伝えたいと感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "話を聞いて、せっかくの楽しみができないことを残念がっている。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "よくある話だけど、本人には大事件なんだよなと同情しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の状況に共感し同調しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "家族全員が悲しんでいることを伝え、今年もダメになってしまったことを悔やんでいる。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "話を聞いてくれそうだから、もう少し具体的に話そうと、相手に少し期待してしまっています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分だけではなく家族全員ががっかりしていることを伝えて悲しみを分かってもらいたいと感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "旅行先がどの場所なのか聞きたいと思っている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "話したいほど、がっかりなんて、一番の原因は何か、気になっています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の状況をより詳しく知って、気持ちを分かってあげたいと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "去年は北海道、今年は関西を検討しているものの、ダメだったので新しい予定を考える前向きな気持ちを持っている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "そういえば、2箇所も行き損ねたなと、またがっかりしています。でも、次こそはと、決意を新たにもしています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "いろいろな場所に旅行に行っていることを伝え、落ち込んでばかりいないで前向きになろうとしていることを伝えたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "いい観光地であることを共感している。気持ちを切り替えていることに驚きと凄みを感じている。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "次の旅行について考える元気があって、よかったなと、ほっとしています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "家族旅行の楽しさに共感して、前向きになろうとしている姿勢を応援しています。自分のことも少し顧みています。",
+                    "emotions": [
+                        "喜び",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "心の中ではマイナスを引きづっているものの、みんな仕事をしているので仕方ないものと思っている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "今度こそは予定をキャンセルしたくないから、いい知恵をもらえないかなと、ちょっと期待しています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分も相手と同じ気持ちになることを示して共感しています。日帰り旅行に対する相手の意見を求めています。",
+                    "emotions": [
+                        "喜び",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "日帰りならスケジュールを合わせやすいのでいいと伝えつつ、リラックスできる場所を見つけてほしいと思っている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "日帰り旅行という手があるのかと、計画をサポートしたい気持ちになっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "日帰り旅行に賛同して、メリットを想像して明るい気持ちになっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "急に作った旅行もいいかなと思っており、色々考えている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "なんか予定を立てなくてもいい気がしてきて、新たな可能性にわくわくしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の同調に喜びを感じて、日帰り旅行の良さを再確認しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "近場ならお金もかからないので、色々都合がいいことを伝えている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "なんか元気になってくれたみたいで、アドバイスしてよかったなと、こちらも気分がよくなっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "日帰り旅行のメリットを複数あげて、さらに前向きになれるようにアドバイスしようとしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

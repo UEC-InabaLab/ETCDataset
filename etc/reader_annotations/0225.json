@@ -1,0 +1,303 @@
+{
+    "dialogue_id": 225,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "クラウドソーシングサイトでトラブルに巻き込まれてしまった苛立ちを分かってもらおうとしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "クラウドソーシングサイトで取引相手が違反行為をしたらしく、そのために報酬が得られず、ガッカリしています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "ランサーズで困った出来事について共有したいです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手のとった対応を尋ねることで、相手への共感性と関心の強さを示そうとしました。",
+                    "emotions": [
+                        "怒り",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "トラブルに巻き込まれた相手を気遣い、それにどう対応したのか聞きたくなりました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "共感しつつ、その後の出来事をもっと聞きたいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "クライアントのアカウントページが規約違反で削除されていたため、焦って個人的にメール連絡をとってしまった不甲斐なさを打ち明けました。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "入金をチェックしたり、取引相手にメールで問い合わせたりしましたが、自分も不慣れな事ばかりなので、不安な気持ちでいます。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "対応について慣れていなかったこともあり、変なこともしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "その後のクライアントの対応を尋ねながら、さらに話題を広げようとしました。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "取引相手から返信が届いたのか、気になったので、その後の経過を知りたいと思いました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "その後の対応についても気になっています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "アカウントデータ自体は残っていたのに、メール連絡の返信が一切なかった悔しさを分かってもらおうとしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "怒り",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "アカウント登録は削除されていないものの、返信がなく、失望しています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "削除されていないのに返事がないことが寂しいです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の心境への理解を示しながら、運営事務局の対応への関心をアピールしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "怒り",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "違反行為をしたユーザーに怒りを覚えると同時に、クラウドソーシングサイトの対応も気になります。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "その相手は酷いと思います。ランサーズの対応も気になります。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "運営が募集案件を削除しただけで、クライアントに処罰を下さなかったことへの不満をアピールしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "違反行為をしたユーザーへの罰則もなく、問題の案件を削除するだけの措置しかとらなかったサイト運営者に失望しています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "ランサーズの対応に不満があります。改善が必要です。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "悪質なクライアントとやる気のない運営への怒りを語りながら、相手への共感性を示しました。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "災難に遭った以上、何らかの救済策が欲しいと思うなど、相手に同情する気持ちを持っています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "相手の災難にいたく同情しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "今回の経験を通して、たちの悪いクライアントへの警戒心が強まったことをアピールしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "自分はもちろん、自分を気遣ってくれる相手にも、今後同じようなトラブルに遭遇して欲しくないと考え、安心して案件に取り組める環境を望んでいます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "自分も相手の幸運を祈っています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の発言に賛同しながら、クラウドソーシングサイトを安全に利用する難しさへの苦悩を示しました。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "トラブルに遭いながらも、自分を気遣ってくれる相手を励ましたい気持ちになっています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "相手も励ましたいし、自分も励まされました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

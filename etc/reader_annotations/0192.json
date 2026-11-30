@@ -1,0 +1,280 @@
+{
+    "dialogue_id": 192,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "相手に話を聞いてほしいと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "自分が最近心を打たれたことについて相手に知らせたいと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "EY",
+                    "emotion_transcription": "自分が当時の状況で得た感情を、相手に共有したくなりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "どんな話なのか聞いてみたいと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手が話そうとしていることを興味を持ちたずねようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "EY",
+                    "emotion_transcription": "相手の話に興味を持ち、話の詳しい内容を知りたくなりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "アンパンマンについて聞いてみたいと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手がこのトピックスについて知っているかどうか知りたいと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "EY",
+                    "emotion_transcription": "自分が話す前に、相手が持っている知識を事前に確認したくなりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "自分が思っていることを伝えようと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の質問に答えようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "EY",
+                    "emotion_transcription": "相手の質問に答えて共感し、自分も当然知っているということを強調したくなりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "息子から聞いた話を教えたいと思いました",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "自分が体験したことを詳しく説明しようとしました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "EY",
+                    "emotion_transcription": "相手に共感してもらうため、当時の状況をより詳しく伝えようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "知らなかったこと伝えようと思いました",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の話の内容に驚いたことを伝えようとしました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "EY",
+                    "emotion_transcription": "相手の話が予想外で、驚いてしまいました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "もっと詳しい内容を話そうと思いました",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の反応を受け、さらに自分が感銘を受けた内容を伝えようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "EY",
+                    "emotion_transcription": "相手の反応を受けて、さらに詳しく相手に話を伝えたくなりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "自分が驚いていることを伝えようと思いました",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の話の内容にびっくり驚いたことを伝えようとしました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "EY",
+                    "emotion_transcription": "相手の話が自分の予想外の展開だったことを、相手に示したくなりました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "ばいきんまんの意外な行動に感動したことを伝えようと思いました",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "自分が心を打たれたエピソードを相手に伝えたいと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "EY",
+                    "emotion_transcription": "自分が感動した理由を、相手に共感して欲しくなりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "話しの内容に感動したことを伝えようと思いました",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手と同じように自分も感銘を受けたことを伝えたいと思いました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "EY",
+                    "emotion_transcription": "相手の話を少し知っただけでも、自分が深く共感していることを示したくなりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

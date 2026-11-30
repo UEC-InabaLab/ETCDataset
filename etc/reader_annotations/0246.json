@@ -1,0 +1,275 @@
+{
+    "dialogue_id": 246,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "自分の見たアシカの赤ちゃんをかわいそうに感じ、そのことを相手にも共感してほしいと感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "自分がかわいそうに思っている状況について説明しようと思いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "寂しそうな動物に感情移入した気持ちを共感してもらおうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手の気持ちを察し、今後起こってほしい展開を相手に伝えたいと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の気持ちに同感したことを伝えようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手の気持ちに共感を示そうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手が関心は示してくれたので、詳細をさらに説明し自分の気持ちを共感してほしいと感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "アシカの赤ちゃんの様子を見て感じることを分かってもらいたいと思いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "その状況を詳しく説明してさらに共感してもらおうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手がかわいそうと思う事にネガティブな側面でなくポジティブな側面を感じており、そのことを相手に伝えようとしています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の気持ちを和らげようと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "ポジティブな考え方を示そうとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手の提示したポジティブな側面の存在に気付かされ、自分が見た状況にもそれがあった事に気付きうれしく感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の言葉が正しいと思っていることを伝えようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手のポジティブな思考から良い面をとらえようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手が伝えてきた状況に自分もうれしさを感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "この状況で楽しめることもあると伝えようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手の良い捉え方に共感を示そうとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "アシカの赤ちゃんと自分に共通点を見出し、そのことを楽しく感じ、その事を相手に伝えたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "アシカについて自分が抱く肯定的な感情について知ってもらおうとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分が楽しく感じる理由を共有しようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手の意見に賛同しつつ、自分は別の側面である赤ちゃんの成長にうれしさを感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "赤ちゃんに対する温かい気持ちを分かってもらおうとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手の考え方に同意を示そうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "一連の事に関して今後自分のしたいことを相手に伝えたいと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "これからしていこうと決意したことを伝えようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手から得たポジティブな思考を示そうとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手に賛同し、赤ちゃんアシカの今後の無事な成長を願っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "アシカの赤ちゃんに対する自分の思いを伝えようと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手の気持ちに共感を示そうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

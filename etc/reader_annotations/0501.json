@@ -1,0 +1,299 @@
+{
+    "dialogue_id": 501,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "隣の家の騒音がやばいので怒りと嫌悪感で一杯です。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "最近、嫌悪感を抱いていることを、聞いてもらいたいです。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分の状況を相手に伝えて、分かってもらいたいと感じています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "相手の気持ちに共感しています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手の状況に驚き、同情しました。",
+                    "emotions": [
+                        "怒り",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "状況を想像して、共感しています。",
+                    "emotions": [
+                        "驚き",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "夜遅くまで騒がれてすごく不快な気持ちです。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手の同情を受け、嫌悪を抱いている状況を詳しく伝えました。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "時間帯もマナーにそぐわない状況であることを伝えて、気持ちを分かってもらいたいと感じています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "相手の話に共感しています。しかし隣に注意するのは難しいと感じています。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手の状況が予想外でとても驚き、強く同情しました。",
+                    "emotions": [
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "マナー違反の迷惑さに共感して、近所付き合いの難しさにも話を広げようとしています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "隣との関係があるので我慢していますが、限界です。この騒音を解決する方法を知りたいです。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手の同情を受けて、普段我慢していることを吐き出し、解決策を尋ねました。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分の状況の辛さを分かってもらって安心感をもっています。解決策をもらいたいと感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "相手の立場に共感しています。間接的な方法じゃないと難しいと考えています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手の状況を自分に置き換えて想像し、不安を感じ、最低限出来る事を伝えました。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "状況を自分に当てはめて、出来る限りのアドバイスをしようとしています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "騒音は解決したいですが、相手が何をするかわからないのでとても不安です。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手からの返答は想定していた内容で、さらに悪い状況になる可能性もあることが不安なことを伝えました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "解決策に同調して、それを行った時のことを考えて恐怖を感じています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "相手の状況を詳しく聞いて、なんとかいい方法を考えたいと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "他の解決策は無いか、視野を広げて考えてみました。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "環境の現状を詳しく聞いて、より良い解決策が無いか探ろうとしています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "騒音をなんとかしたいですが、ばれるのが怖いです。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手からの質問に、さらに状況を悪化させている要素を話しました。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "実情を説明して、自分が悪い立場になることを想像して恐怖を感じています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "良い方法が思いつきません。相手の行動が変わることに期待するしかないと考えています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "解決策が思いつかず、相手の気持ちを和らげようと思いました。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "良い解決策が見つからずもどかしい気持ちです。少しでも良い方向に行くことを願っています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        }
+    ]
+}

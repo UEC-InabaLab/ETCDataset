@@ -1,0 +1,279 @@
+{
+    "dialogue_id": 240,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "最近の物価高について感じていることを話そうと思いました",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "安くなると良いなと思っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "現在の状況の悪さを嘆き、改善への期待感を示しています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "政府の物価高対応について話そうと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に共感しました。選挙があるので、対策してくれたらと期待しました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手に共感を示し、それに対する自分の意見を伝えています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "国の対応に不満があることを伝えようと思いました",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に共感し、国の対策も足りないと感じていることを伝えました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の意見に共感しています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "今、議論されている内容を伝えようと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "１つの対策が提案されていることを思い出しました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "不安感を和らげようと、状況改善への期待感を示しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "自分の希望について伝えたいと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "安くなること期待しているので、早く実現してほしいです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の意見に詳しい感想を述べて、焦る気持ちと期待感の両方を示しています。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "自分の考えを伝えたいと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "自分の考えは、給料を上げることだと伝えました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の意見に対し、それとは異なる期待感を示しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "相手に共感したことを伝えたいと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に同感です。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の期待に共感し、それとは反する現状への不満を述べています。",
+                    "emotions": [
+                        "喜び",
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "最近経験したことを伝えたいと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "海外旅行に行ったときの体験を伝え、日本も同じようにすべきだと感じたことを伝えました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "自分が驚いた体験を伝え、それを根拠により意見を強調しています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "社会の格差について自分の考えを伝えようと思いました",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に同感です。所得格差が大きく平等になって欲しいと感じていることを伝えました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の意見に強く共感し、より広い対象へと不満感と期待感を広げています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EO",
+                    "emotion_transcription": "相手の意見に共感したことを伝えたいと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に同感です。有意義な話し合いだったと思います。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の意見に強く共感し、それを嬉しく思っています。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                }
+            ]
+        }
+    ]
+}

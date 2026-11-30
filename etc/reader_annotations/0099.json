@@ -1,0 +1,285 @@
+{
+    "dialogue_id": 99,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "休みのことを考えてワクワクする気持ちを伝えようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "GWの具体的な予定は決まってないものの、毎年のように連休が近づくことにワクワクしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "連休への期待感から、楽しい気持ちになっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手に共感できることがうれしく、自分なりの感じ方を交えて相手への共感を示そうとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手に共感し、連休特有の、のびのびとした雰囲気が大好きだと、喜びを感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手の意見に同意し、同じワクワク感を共有しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分が和むシーンを相手に共有しようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "連休を楽しむ家族連れの幸せそうな様子を見て、自分の心も温まり、穏やかで嬉しい気持ちになっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "自分が楽しむだけでなく、幸せそうなほかの家族を見ることも嬉しいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分の幸福感を伝えることで相手に共感を示しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手に同意し、周囲の幸せそうな様子を眺めることで、自分の心も満たされ、嬉しく思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手の意見に同意し、似た内容の発言をすることで共感を示しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "ストレスがかかる場面があることを理解してもらおうとしました。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "連休への期待はあるものの、避けられない事実もあり、イライラした時の状況を思い出し、少し憂鬱な気分です。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "連休の良くない面にも目を向け、不安や嫌悪感といったネガティブな感情も持っています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手の発言に共感して嫌な気持を共有しようとしました。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手に強く共感し、せっかくの楽しさが渋滞で台無しになる不快感や億劫さを感じています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手の意見から、ネガティブな感情が湧いてきて、共感すると同時に少しうんざりしています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "良い面をとらえてポジティブさを示そうとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "混雑は仕方ないと諦めつつも、街が賑わうことは好ましいと思い、前向きな気持ちでいます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "連休のネガティブな側面も受け入れたうえで、それは仕方がないこととして、やはり楽しみであることを再確認しています。",
+                    "emotions": [
+                        "喜び",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手の発言への理解を示し良い面をとらえようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の意見に納得し、混雑を人々が楽しんでいる証拠だと好意的に捉えて、温かい気持ちになっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手の意見を引き継ぎ、ネガティブな面を受け入れ、連休を楽しみたいと思っています。",
+                    "emotions": [
+                        "喜び",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "不安要素を示しつつ楽しんでほしいという願望を伝えようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "厳しい現実に心を痛めながらも、連休ぐらいは人々が幸せに過ごせるよう、願っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "今の生活に不安を抱きながらも、気分転換をして明るく前向きに過ごすことも大切だと考えています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手の願望に共感して自分も同じ気持ちであることを共有しようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手に同意し、皆が日常の苦労を忘れて、のびのびとリフレッシュできることを願っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手に共感し、今の生活に不安があることを認めたうえで、連休中は明るく楽しく過ごしたいと考えています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                }
+            ]
+        }
+    ]
+}

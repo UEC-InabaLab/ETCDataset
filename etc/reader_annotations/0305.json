@@ -1,0 +1,275 @@
+{
+    "dialogue_id": 305,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "上手く作れたことを自慢したかったです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "料理を上手に作れたことがうれしかったです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "久しぶりに作った料理がおいしかったので、相手に教えたくなりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "相手が嬉しそうで、前向きな気持ちになれそうです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "相手の作った料理に興味を持ちました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "パスタに興味があるので、何のパスタが得意なのか探りを入れてみました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "詳しく聞いてくれて嬉しいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "作った料理のことを、詳しく教えてあげたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "粉チーズを多めにかけることが美味しさのポイントとして伝えたいと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "深く聞いてほしいのかなと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "相手の話を聞いてその料理を食べてみたくなり、相手がよく料理をする人のように思えました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "相手が料理上手そうなので、腕前を知りたくなり、料理の頻度を質問しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "褒めてほしいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "興味を持っている相手の質問に答えようと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "料理をするのは家族のためであり、それほど得意ではないことを注意しておきたいと感じました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "自分の知らない話をしてくれそうで楽しい気持ちになりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "料理の作り方について、相手に詳しく聞きたくなりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "パスタ以外にも得意な料理が知りたくなり、自分も参考にしてみたいと質問しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "得意分野を話せて嬉しいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "相手に料理のことを教えるのは楽しいと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "誰にでもおいしく、手軽にできる料理を伝えたいと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "相手に気分良くなってもらいたかったです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "相手が親切に答えてくれたので、うれしくなりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "チャーハンは火加減が難しいと聞いているので、自分の環境でもできるのか気になりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "的確に答えられて、誇らしい気持ちになりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "相手が聞きたがっているので、おすすめの料理について教えたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "チャーハンはパラパラ系だけでなくしっとり系でもいけることを主張したかったです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "ためになる話を聞けて満足しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "自分でも試してみたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "本格的なチャーハンといえばパラパラ系と思っているので、それが作れることが自分の願いであることを伝えたかったです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

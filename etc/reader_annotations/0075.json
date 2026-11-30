@@ -1,0 +1,286 @@
+{
+    "dialogue_id": 75,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "加齢の影響で特定の店に入りづらくなってしまったことへの悲哀をアピールしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "年齢を重ね感じていることを理化してほしいです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "ID",
+                    "emotion_transcription": "自分の体験したことを、相手と共有し共感してもらいたい気持ちです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の発言を深堀りすることで、提示された話題への関心の強さを示しました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "さらに詳しく話を聞いてみたいです。自分の想像を伝えます。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "ID",
+                    "emotion_transcription": "相手の話を不思議に感じ、驚いた気持ちで質問しています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の発言に賛同しながら、若者の集まる施設への入店しづらさを嘆きました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手が少し理解してくれたようです。さらに詳しく意見を聞いてもらいたいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "ID",
+                    "emotion_transcription": "具体的に話すことで当時お店に入った時の気持ちが蘇り、恥ずかしさによる不安感を覚えています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "自分も相手と同世代であることを強調して共感の意思を示しました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "自分の年代や気持ちを伝え、同様に感じていることを理解してもらいます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "ID",
+                    "emotion_transcription": "相手の話に共感したことで自分の経験を思い出し、恥ずかしさによる不安感を思い起こしています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "若者の集まるお店は、一人だと入りづらくても子連れなら気楽という状況への可笑しみをアピールしました。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "その場で感じる無言の圧力や理不尽さに気がついてもらいたいです。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "ID",
+                    "emotion_transcription": "恥ずかしさを感じた理由を分析し、平気になる状況について不思議に感じ驚いています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の発言に賛同しながら、スターバックスにも行きづらく感じている気持ちを共感してもらおうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の言いたいことが分かるような気がします。ふと気になったことを確認してみます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "ID",
+                    "emotion_transcription": "相手の話に共感し驚きつつ自分の経験を話し、少し当時の恥ずかしさによる不安を思い出しています。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の意見に賛同しながら、中年男性にとって入店しづらい施設が多いことを改めて嘆きました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "正直な気持ちを話し、相手が自分の意見をどう思うか聞きます。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "ID",
+                    "emotion_transcription": "相手の話に共感し少し恥ずかしさによる恐怖を覚えています。また自分の気づいたことに驚いています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "若者向けのオシャレな施設に入りづらい点を強調しつつ、スーパーやコンビニといった万人向けの店舗なら気負わずに済むことへの自虐を示しました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の苦痛が理解できます。自分の意見を伝えます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "ID",
+                    "emotion_transcription": "相手に同調し驚きつつ世間の状況を悲しんでいます。そして相手と共有共感したい話をしています。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "中年男性の心情を分析しながら、加齢への悲しみをアピールしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "年齢を重ねることの恐怖や今感じていることを知ってほしいです。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "ID",
+                    "emotion_transcription": "自分の過去と現在のギャップに驚き、また恐ろしさも感じています。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "若者との間に心理的距離感を覚えている現状を打ち明けながら、将来への強い不安を示しました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の気持ちに寄り添い、同様の不安を抱えていることを伝えます。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "ID",
+                    "emotion_transcription": "相手の話に共感して驚きと恐怖を感じています。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                }
+            ]
+        }
+    ]
+}

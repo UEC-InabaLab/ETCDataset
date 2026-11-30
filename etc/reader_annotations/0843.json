@@ -1,0 +1,277 @@
+{
+    "dialogue_id": 843,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "ディズニーの映像を見ていたら久しぶりにうずうずしてしまったようです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "テレビを見て楽しかった記憶を思い出し、ワクワクしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "自分が楽しい気持ちになったことを、理由を伝えて説明しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "ディズニーランドが楽しいと共感を得ようとしています。ディズニーランドに再び行きたいと思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手に共感し、ディズニーの魅力を分かち合おうとしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の話に共感し、自分も同じ気持ちになったことを伝えています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "終始楽しい気分でいられるのがディズニーランドの魅力だと感じています。相手に直近でディズニーランドに行ったのはいつなのか尋ねています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "ディズニーへの特別な思い共感してもらい、相手の思い出に興味を示しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の意見に共感し、その経験に興味を抱いて質問しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "夢の国に行ったのが子供が幼い頃だったので、あれから年月が経っていることを驚いています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "当時の家族での楽しい思い出を振り返り、相手と共有しようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の質問に答えながら、懐かしい気持ちで思い出しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "ディズニーランドとディズニーシーの両方を制覇することは夢だと思っています。1日で両方回れたのか知りたがっています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "両方を楽しんだことに羨ましさを感じ、詳しい状況に興味を示しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の話に驚き、より詳しい内容について質問しています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "シーとランドの周り方について説明していたら楽しかった記憶が蘇ってきているようです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "心残りを少し感じつつも、子供たちの賑やかな様子を微笑ましく思い出していました。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の質問に詳しく答えつつ、懐かしい想い出に楽しい気分になっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "夢の国は広いので1日では回れないと思っています。アトラクションの面白さとポップコーンの美味しさに満足しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手に共感し、同じディズニーファンとして楽しい気持ちを分かち合っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の話に納得し、自分の体験と重ね合わせて強い共感を示しています",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "人気のあるアトラクションは行列に並んでいては体力を奪われて楽しめないと感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "ディズニーを楽しむには体力や混雑への備えが必要だと感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "より楽しむためには気持ちの準備も必要だと訴えています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "ディズニーを楽しむためには行列に耐えられる体力が必要だと悟っています。待っている間をどうやって楽しむべきなのかが課題だと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手に同意し、年齢による体力の衰えに共感を求めました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の意見に共感しつつ、自分の体験と重ねてより楽しめる方向性を探っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "お金と体力自慢こそが楽しさだと感じています。貴重な時間をくれた相手に感謝しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "会話を楽しめたことに感謝し、前向きな気持ちを抱いています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の意見に同意して、楽しさを共有できたことに感謝を示しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

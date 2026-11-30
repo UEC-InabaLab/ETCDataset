@@ -1,0 +1,283 @@
+{
+    "dialogue_id": 711,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "自分にとって悲しい話を聞いて欲しいと思いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "置かれている状況にがっかりしています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "GWという大型連休が終わってしまったことに悲しさを感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手の話を聞いて、同じ状況を思い出し辛いて思い出しました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "辛い状況に共感しました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "連休を終えてからの仕事や会社は辛いものだろうなと感じて、悲しんでいます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手が共感してくれて嬉しいです。\nもうしょうがないから、前向きな話をしようと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "状況に対して考えていることを相手と共有したいです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "休み明けの今は辛いので悲しいです。でも3日頑張れば土日になるので、そのことを考えると嬉しくなります。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手の話に共感しました。また頑張れば休みが来ることで相手が前向きになってくれて良かった。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手の反応を受けて、状況に期待を持ちました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "金曜日頑張れば、休みが来るということに喜びを感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "また休みに入っても天気が良くないので、少しガッカリしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "心配していることもあると、わかってほしいと思いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "週末が近づいてきたものの、天気が悪そうだと知って驚き、そして悲しんでいます。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手の話を聞いて、土日は雨が多いことを思い出し話そうと思いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手に共感し、不幸に思うことを共有したいです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "週末に限って雨天の日が多いのは何の嫌がらせなんだろうかと悲しみと怒りを感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手の話を聞いて、やっぱりそう思ってたんだと思いました。\n土日の雨が嫌な事を共感してもらおうと思いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手の反応を受けて、ネガティブな状況に理解を示しました。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "雨自体嫌だけど、土日の雨はもっと嫌だなと悲しんでいます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手の話を聞いて、土日が雨の時の事を思い出し、悲しくなりました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "嫌な感情を共有することで、共感を期待しています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "せっかくの休みが雨だと悲しいだけでなく、損した気分にもなって怒りを感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "会話の中から雨で思い出し、梅雨が来ることを話そうと思いました。\n梅雨が憂鬱だと共感してもらおうと思いました。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "不快な感情を相手にわかってほしいです。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "雨が多いというのに、もうすぐ梅雨になってしまいます。となればさらに雨天が続くことは予想されますし、そのことを考えるて悲しくなっています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手も梅雨は苦手とわかり、同じ思いに共感しました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手の感情に理解を示しています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "梅雨は雨が降るというだけでなくジメジメとして過ごしづらいので、それを考えると悲しくなり、そして嫌悪感を覚えています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        }
+    ]
+}

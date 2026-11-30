@@ -1,0 +1,279 @@
+{
+    "dialogue_id": 191,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "最近感じたことで、他人に親切にされたことがとても感動的なものだった。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "人の温かさに触れた出来事を思い出し、その嬉しさを相手に伝えています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分が感じた嬉しかった出来事について相手と共有したいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "どのようなことで感動しているのかが知りたい。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の体験を一緒に喜びつつ、何があったのか興味を持っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の話題に喜びを感じています。より詳しく聞いてみたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "スマホを忘れた時に、わざわざ持ってきてくれたのがとても感動的だった。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "スマホが見つかったことへの安心感と深い感謝を伝え、共感してもらおうと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "嬉しかった出来事を相手に素直に伝えたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "良い人に出会えてよかったと思っており、中には悪い人がいるのにと思っている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手が無事にスマホを受け取れたことに胸をなでおろし、親切な人に感銘を受けています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手が出会った親切な人を褒めたいと感じています。犯罪も起こりうる世間でより一層よい出来事だったと伝えたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "他人に親切なことをするのは珍しくなってきており、今では少なくなったなという気持ちがある。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "人の優しさへの感謝と感動を再確認し、相手に共感してもらえて満足しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の言葉に共感しています。さらに親切にしてもらえたこと自体が本当に幸せな出来事だったのだと再確認しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "当たり前のことが減っていることにがっかりしている。自分は海外でスマホを盗まれたので、返してくれた人がうらやましい。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自分の苦い経験と比べ、相手の幸運を羨ましく思っています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の言葉に同調しています。自分が経験した親切とは真逆の出来事を取り上げて、今回の感動を大きくとらえています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "海外は日本以上に犯罪に巻き込まれるリスクがあると思っている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の辛い経験に同情し、相手を気遣っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の過去を想像して、察する言葉をかけたいと感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "親切な人ばかりだった場合、感動しなかったかもしれないと思っている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "世の中の現実を寂しく思いつつも、だからこそ今回の親切の尊さを嚙みしめています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "親切がもし当たり前のようになっていたとしたら、これほど心を動かされなかったのかもしれないと客観的な視点についても相手の反応をみたいと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "言われたことが本当のように感じており、なかなか遭遇できないことに感動している。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の言葉に納得し、親切にされたときの大きな感動を再確認しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の言葉に強く賛同しています。自分の気持ちを再認識しています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "良い出会いがあったことに感謝してほしいと思っている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "素晴らしい話を聞くことができ、喜ばしい気持ちになっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手に起きた幸せな出来事を喜ばしく感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

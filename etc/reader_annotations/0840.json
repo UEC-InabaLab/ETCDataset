@@ -1,0 +1,276 @@
+{
+    "dialogue_id": 840,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "ただただ嬉しくて、誰かに聞いてもらいたくなっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "連休中は充実したうれしいことがありました。相手に話を聞いてもらいたいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "久しぶりに娘と会えたことを誰かに伝えたかったです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "嬉しそうなので、話を盛り上げたいなと思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の気持ちを受け止め、どのような思い出か詳しく聞きたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "相手が嬉しそうだったので、もっと詳しいことを聞きたくなりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "楽しかった出来事を思い出して、また気持ちが弾んでいます。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "連休中に体験した出来事を振り返り楽しい気持ちになっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "少し自慢げに楽しかったことを包み隠さず話したくなりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "楽しい時間だっただけに、今はさみしくないのかなと気になりました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の気持ちを受け止めつつ、その後感じたことを確かめます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "相手が自慢げに話してくるので、少し困らせてみたくなり意地悪な質問をしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "さみしくないですか、って聞かなくてもいいのにと感じました。でも、私の娘はやはり優しいなと、改めて嬉しくなっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "その後寂しく感じたことを思い出しました。しかし違う気持ちになることもあると伝えたいです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "正直に寂しいというのは癪なので、うれしいことをアピールしたくなりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "親子関係がいいんだなと、うらやましく思い、関係性に少し興味がわいています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "話を聞いて安心しました。相手の考えを確認します。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "子供への愛情が強そうなので、もっと本心を聞いてみたくなりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "私に質問ばかりする、この人が、充実したGWなのか、気になってきました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "子どもを見ると愛情やうれしさを感じます。相手の様子も確認します。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "子供について執拗に質問してくるので、話題を変えてみたくなりました。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "娘さんに比べて、息子たちはちょっと冷たいなと、落ち込みました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "自分の体験とともに嬉しさや悲しみを感じていることを相手に伝えます。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "自分の子供が帰ってこなかったことを自虐ネタにしてみたくなりました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "息子さんと一緒に、なんて余計な一言を言ってしまい、ちょっと反省しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "桜の良さを認め、自分も嬉しくなりました。相手の感じている気持ちにも配慮します。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "GWまで桜が咲いていたことに少々不信感を持ちましたが、相手の子供が帰ってこなかったことを不憫に思いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "なんか言い合いになりそうだから、無難に会話を閉めようという心持ちです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "来年良い思い出ができることを想像すると嬉しい気持ちです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "子供の話題を広げられたくなくて、桜の話に絞りたくなりました。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        }
+    ]
+}

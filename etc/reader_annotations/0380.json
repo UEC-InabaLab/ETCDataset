@@ -1,0 +1,278 @@
+{
+    "dialogue_id": 380,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "予想外の天候の変化に驚きを感じています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "驚いた出来事を共有したいです。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "まさか天気予報が外れるとは私は思ってもみませんでした。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の状況を推測し、予期せぬ雨で外出の予定が狂ったのではないかと心配しています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "なぜ驚いたのかを詳しく知りたいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "天気は晴れだと思っていたのでしょうか。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "少し予定が狂ってしまったことに落胆しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "相手が心配するほどではないと伝えたいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "洗濯のタイミングを逃してちょっと残念です。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "天気が回復してほしいと願っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "相手の希望通りになると良いと思います。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "やはり晴れの日に洗濯をするのは気持ちいいですしね。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の気遣いに感謝し、信頼する予報が外れたことへの戸惑いと驚きを改めて伝えています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "心配してくれて嬉しいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "私は天気予報が外れるとは思いませんでした。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "予定が狂うことで、やる気が無くなってしまう虚しさに同意しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "相手の気持ちにも共感します。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "洗濯をいつするか決めるのは難しいですよね。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "天候で予定が狂ってしまったことへの困惑と落胆を感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "気持ちをわかってもらえて嬉しいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "予想だにせずせっかくの計画が台無しになると悲しいです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "困っている相手を助けたいと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "他の解決法は無いのかと思います。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "コインランドリーというのも便利みたいですよ。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "近くに店舗がない事実を思い出して残念に思っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "自分の中に無かった発想ですが、難しいです。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "身近にないものはすぐに頭に思い浮かんできませんね。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "提案が役に立たず残念に思いながらも、無事に洗濯が出来るよう、相手を応援しています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "提案が役に立たなかったのは残念です。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FR",
+                    "emotion_transcription": "今に不安なく洗濯できる日が来ることを願っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

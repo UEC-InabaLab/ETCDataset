@@ -1,0 +1,275 @@
+{
+    "dialogue_id": 473,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "自分の失敗したことを話したかったです",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "申し訳ない気持ちとやってしまったという反省の気持ちを感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "失敗したことを聞いてもらいたいです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "相手がどんな心情なのか気なりました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "相手に同情しています。今どんな気持ちを抱えているのか聞きたい気持ちです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に同情し、心配しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "あまりの気まずさを相手に知って欲しいと思いました",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "申し訳なさを感じつつも、どうにかして関係を修復したいと考えています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "とても気まずい状況を説明しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "相手の心情を気遣いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "何故さっさとプレゼントを渡さないのか気になっています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手の状況が良くなるように、提案してみました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "本当に大丈夫なのか心配で、相手の答えを知りたいと思いました",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "自分の中ではもう遅すぎると感じています。それでも渡したらどうなるのか気になっています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "プレゼントを渡すのが遅くないか心配で、確認しました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "相手に安心して欲しいと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "全然大丈夫じゃないと思っています。でも渡さないより渡したほうがいいとも思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手の状況を少しでも良くするために、助言しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "相手の返答に心が落ち着きました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "本当は不安で一杯ですが、話を聞いてもらえて、ほんの少しだけましになりました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "気まずさを改善できるかもしれないので、安堵しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "相手が落ち着いたので、どんなプレゼントを贈るのか気になりました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "変な物を渡したらやばそうなので、プレゼントの内容を確認したいと思っています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手が納得してくれたようなので、具体的な話を進めようと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "何も決めていないことを相手に知ってもらいたいと思いました",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "仲直りできるちゃんとしたプレゼントを選びたいと思っています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "困った状況を伝えました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "自分のお勧めを提案してみました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "まだ決めてないことに少し驚きました。無難な物をあげたほうがいいと考えています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "プレゼントの提案をしてみました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

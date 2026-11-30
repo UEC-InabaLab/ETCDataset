@@ -1,0 +1,279 @@
+{
+    "dialogue_id": 824,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "今日の出来事を話しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "今日の出来事を相手と共有して話題にしようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "今日経験した出来事を相手に伝えます。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手が見たという出来事に驚いたので、詳しい内容を聞きたいと思いました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手の話に関心を持ったので気になったことを聞いてみようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "事故に驚くとともに当時の詳しい状況を聞きたくなりました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手の質問に答え、当時に詳しい状態を話しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "その時の状況を思い出してその悲惨さを伝えようとしました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "当時の詳しい状況と自分が感じたことを伝えました。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手が見た不幸中の幸いな出来事に安堵し、さらに状況を聞きたいと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "状況を想像して恐怖を感じました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "被害が人に及ばずに安心しました。事故の状況を想像すると衝撃の大きさをイメージできます。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "事件を目の当たりにして、自分も同じことを起こさないかと、不安を感じています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分が持っている不安を相手と共有しようとしました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "大型連休中でも日常生活でも事故は起こり得るので心配です。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手の不安さに共感し、自分も危ない目に合わないか恐怖を感じています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "起こりえる状況を想像して不安を感じました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "交通安全は自分だけの問題ではありません。そう思うと心配です。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "不安要素を掘り下げてみて、やはり恐怖を感じています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分の感じている不安も交え、相手に共感を示そうとしました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "用心しても起こる事故と通学する子どものことを考えると不安な気持ちです。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "事件をたくさん見聞きし、なくならない事への無念さを感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "状況の改善の難しさに無力感を示そうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "大きな事故の報道に触れ、無事故であることの難しさを実感しています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "事件が多いことに共感し、自分も気を引き締めようと感じました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手の考えに同意し、自分がすべき心がけを示そうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手に共感し、今後の生活で注意することが身に沁みました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "事件を無くそうと願い、自分も気を付けようと思いました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "状況が改善されるように自分の願望を示そうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "無事故であることを祈らざるを得ない気持ちです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

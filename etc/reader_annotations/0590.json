@@ -1,0 +1,280 @@
+{
+    "dialogue_id": 590,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "自分の疑問に対して相手がどう思うか知りたいと思いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分の持っている疑問を相手に伝えたいと感じています。そして相手に答えてほしいと感じています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "自分の中に人を羨む気持ちがあることを自覚していて、それが嫉妬の感情であったら自己嫌悪になりそうで、不安な気持ちでいます。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の疑問に答え、もっと詳しく聞きたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の質問に誠実に答えたいと感じています。さらに相手に具体的な例を聞きたいと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "一応、羨む気持ちと嫉妬の感情は近い関係にあると思うけれど、最近になって相手がそのような疑問を抱いたきっかけがあったのか、気になっています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "自分が見聞きしたことを相手に伝えようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分が実際に感じた経験を相手に伝えたいと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "一攫千金を手にした人を間近で見て、嫉妬と言うほどでないにせよ、羨ましく思い、その時の自分の感情についてもう少し知りたい気持ちになりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の話に驚き、自分が感じたことを伝えようとしました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の話に少しの驚きを感じています。相手の心情がよく分かることを伝えたいと感じています。",
+                    "emotions": [
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "羨ましい話であることには違いないけれど、少し嫉妬したくなる気持ちも理解できると思います。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の反応に同感したことを伝えようとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の反応に、自分や相手だけではなく、もっと大きな視点から共通する心情であることを共有したいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "人間の自然な反応なのだから、やむを得ないのではないかと納得しかけています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手と同じような体験をしたことを分かってもらおうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分の経験を相手に伝えることで、共感していることを相手に分かってもらいたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "自分の似たような経験を思い出し、同じような感情を抱いたことを説明し、その気持ちを共有しようと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の話に興味を持ち、もっと知りたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の話題に対して、自分が知りうる感覚を精一杯伝えたいと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "株式投資で成功するには運用のノウハウが必要なので、すべて運任せの宝くじとは違う難しさがあり、それについてもう少し知りたいという興味を持ちました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手と同じようなことを考えたこと、またその状況に感心したことを伝えようとしました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手が反応してくれたことに親近感を覚えつつ、自分の感じたことを共有したいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "その難しい株式投資で成功した人を見て、本当に驚いています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "自分が抱いた気持ちを相手にわかってもらおうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手が話してくれた内容を褒めたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手の話から、他の人の成功を羨ましく思う感情は、自分一人だけでなく、一般的に人間が抱いているものだと、改めて知った気がします。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "GI",
+                    "emotion_transcription": "相手の気持ちに同意し、自分が不安に思っていることを伝えようとしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手に深く共感しています。よくない感情が生まれないようにしたいと感じていることを共有したいと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手が気にしているように、他人が成功しているのをみると、嫉妬の感情が強まりそうで、自己嫌悪になりそうで不安です。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        }
+    ]
+}

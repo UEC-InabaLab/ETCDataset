@@ -1,0 +1,284 @@
+{
+    "dialogue_id": 500,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "毎日の通勤に嫌気がさしています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "通勤をすることは本当に嫌であると思っています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IL",
+                    "emotion_transcription": "箱詰めの密閉空間が耐えられないと感じていました。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "なぜ通勤をそこまで嫌うのだろうかと驚いています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "相手がなぜ通勤を嫌がるのか気になりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IL",
+                    "emotion_transcription": "なぜ電車に乗って嫌になるのか感じていました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "通勤の嫌な部分を思い出して、悲しくなっています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "車内で他人とぶつかることがあることは本当に苦痛です。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IL",
+                    "emotion_transcription": "他に対応手段がなく諦めを感じていました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "確かに自分も以前通勤通学をしている時は大変だったので、嫌という気持ちはわかると悲しくなりました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "相手に同情したくなりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IL",
+                    "emotion_transcription": "相手の話を聞いて過去の自分の電車がらみの出来事を思い出しました。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手が通勤のない在宅ワークだと知って驚き、そして素敵なことだと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "相手がうらやましくなり、混雑を解消する方法を聞いてみたくなりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IL",
+                    "emotion_transcription": "今の状況に課題を感じながら、電車を使わず自宅で仕事をするのを羨ましく感じていました。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "せっかく相手から相談を受けたのに、ちゃんとした答えを返せないことに悲しさを感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "答えるのが難しい質問であると思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IL",
+                    "emotion_transcription": "人のずるい部分が見え隠れして嫌に感じていました。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相談に乗ってもらったけど、やはり今のまま我慢するしかないのかと悲しくなっています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "我慢しなければいけないように感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IL",
+                    "emotion_transcription": "自分の立場では苦しいと諦めを感じていました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "方法はあるにはあるけど、それはそれで大変な方法だなと悲しさと困惑を感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "昔の話はしなければ良かったと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IL",
+                    "emotion_transcription": "お金をかけてまで楽をしようとは思わないと感じていました。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "確かに電車に座すことができれば、悩みは解決できるだろうと驚いています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "座ることができれば負担が軽くなると思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IL",
+                    "emotion_transcription": "どんな形でもいいから、楽に電車に乗りたいと感じていました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "結局通勤を快適にするために適切な方法を思いつかなかったので、悲しい気持ちになっています。また、以前通勤ラッシュで苦しんだ時のことを思い出して、不快な気持ちや嫌な気持ちになっています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "良いこともあったのでうれしかったため、相手に言っておきたいと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IL",
+                    "emotion_transcription": "悪いことだけに目を向けるのではなく良いことも必ずあるということを知って欲しいと感じていました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,275 @@
+{
+    "dialogue_id": 270,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "自分の観葉植物が枯れて悲しんでいます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "がっかりしたことを考えて、ネガティブな感情でいることを伝えようとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "植物に興味がある人だといいなと思っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手を労わりながら自分も同じであると慰めています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手と似たような体験を話して共感を示そうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "根腐れの情報を伝えて、栽培の話が広がったらいいなと思っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手も同じだという事にホッとしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手の体験に共感を示そうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "やっぱり水がネックなんだなと気付いて、もっと話したくなっています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "専門家の話を相手に教えている優しさがあります。同時にお金のもったいなさを痛感しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分の知っている知識を相手と共有して、自分のネガティブな感情も共感してもらおうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "自分の失敗を伝えて、参考にしてくれたら嬉しいなと思っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手への気遣いを感じます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手に同情を示し、気になったことをたずねようとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "もっと詳しく聞いて、自分の参考にしたいなと、興味がわいています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "自分の経験を詳細に伝えたいという気持ちです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "質問に答えて、失敗体験を相手に共有しようとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "良かれと思ってまずかった、悲しい経験を思い出しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "植物への水のやり方の調整が難しいことに考え込んでいます。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手からの情報に納得し、自分の普段感じている衝動を伝えて共感を示そうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "植物を大切にする人は、意外と同じ盲点があるなと驚いています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手も同じ愛情を持っていることに喜びを感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手の気持ちを理解して共感を示そうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "植物に対する見解が同じで、嬉しくなっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "自分の行いが間違っていることに反省をし前向きな気持ちでいます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分の過去の行動の反省して間違いを正そうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "植物の話がしやすい方で、よかったと思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手と同じように前向きな気持ちになっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手と同様に過去の反省をいかして前向きに楽しもうと感じました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "これからもガーデニングの情報を交換できたらいいなと思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

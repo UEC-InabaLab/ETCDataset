@@ -1,0 +1,279 @@
+{
+    "dialogue_id": 709,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "最近ショックだった話を相手に聞いて欲しいと思いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "気落ちしている状況を、相手にわかってもらおうとしています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "嵐の大ファンだっただけに、活動終了することを知ってすごく悲しんでいます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "自分も嵐には思い入れもあり、相手に共感しました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "共感はできないものの、相手の感情に理解を示しました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "とうとう嵐が解散してしまうことを知って、驚いています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手が共感をしてくれて嬉しいです。\n悲しいですが、コンサートに向けて前向きになりたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "質問に回答しようとしています。とてもがっかりしています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "嵐が解散することはとても悲しいです。だからこそ、嵐のラストコンサートには行っておきたいと考えています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手はコンサートに行くつもりだけど、チケットがとりづらいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "反応を受けて、状況が不安になりました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手のようなファンも大勢いるだろうから、チケット争奪戦は大変なことになりそうだと悲しみと恐怖を感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手がチケットをとれるか心配してくれている。\nでもファンクライブ枠なので少しだけ期待しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "自分なりに考えていることを伝えたいと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "他のファンは大変かもしれないけど、自分は会員番号が早いおかげでチケットは取れそうだと喜んでいます。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手がファンクラブ会員と聞いて、これはチケットをとれる可能性が高いと思いました。争奪戦なので\n羨ましいと思いました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手の話しを聞いて、状況にさらに関心を持ちました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "チケットを取るのは大変そうだっただけに、相手はすんなり取れそうことが意外で驚いています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手が共感してくれたので、頑張ろうと思いました。\n相手は嵐について知っているのか聞いてみました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "話しを聞いてくれる相手のことも知りたいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "他のファンより取りやすいことは喜ばしいものの、それでも確実ではないので恐怖を感じています。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "正直にいうとあまり詳しくはないが、\n有名な曲なら聞いた事があるので話をしてみようと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "質問を受けて、できる範囲で回答したいと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "嵐の曲を思い出しつつ、でも解散してしまうんだなとも感じて悲しんでいます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手が話してくれた曲はドラマに使われた曲だったので、有名だと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "期待した回答を得られてうれしいです。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手が嵐の曲を知ってくれていることに驚き、そしてそのことが凄く嬉しいと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手にこの曲なら、よく歌うことを話して\n話を盛り上げようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手の反応と、楽しそうな感情に理解を示しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "カラオケで自分が歌う曲名を知ってくれていたことに喜びを感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

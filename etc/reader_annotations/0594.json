@@ -1,0 +1,282 @@
+{
+    "dialogue_id": 594,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "自分は人前で堂々と話すのが苦手なのに、そのことを相手から否定されて悲しい気持ちになっています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "人前に出て話すのが苦痛なのですが、そんな自分の性格を知り合いに「理解に苦しむ」と指摘されてしまい、辛い気持ちになると同時に、人前で臆せずに話せる人にコンプレックスを感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "自分の欠点を思いながら、知人への劣等感と羨望を抱いています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "自分も人前に話すのが苦手なので悲しいものの、相手も同じ悩みを抱えていると知って驚きと喜びを感じています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "自分も人前で話すのが苦手で、緊張のあまり頭が混乱するほどなので、相手の気持ちは十分に理解できるし、それほど自己嫌悪に陥ることはないと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "相手の悩みに共感し、寄り添おうとしています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "人前で話すことが苦手な自分が役員に選ばれてしまいました。自分に役員が務まるのかどうか不安を感じています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手も同じ悩みを持っていると知って心強く感じる一方、自分は役員に任命されて、人前で話さないといけない立場になったことに、大きな不安を感じています。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "相手が自分と同じ考えを持っていて安どと喜びを覚えつつ、自分の苦手な仕事を任されてしまった不安にも苛まれています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "同じ立場の人に人前で話すのが苦手な人の気持ちが理解できないと言われたので、そんな人と上手くやっていけるかどうか強い不安を感じています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "人前で話すのが苦手な人には周囲の理解が欲しいと感じながらも、同じ役員の人から適性がないことをほのめかされた相手の心情を思いやっています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "相手の状況を想像し、今後を心配しています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "そういった人が役員をしているから、自分には苦手なイベントが多いのかと気づいて驚いています。一方で、自分はそういったイベントが苦手なので、嫌なものや嫌だと落ち込んでいます。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "自分にとって苦痛で負担の大きい仕事が多い理由に気が付き、少し合点がいくと同時に、他の役員たちに不信感を持っています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "これを機に幾つかの物事を理解して驚きや納得感を得られたと振り返りつつ、それでも結局イヤな事はイヤだという現実に戻って憂鬱な気分になっています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手の事情を知って、相手は本当に大変そうだと感じて悲しくなっています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "理解を得られない職場環境で苦手な仕事を割り振られている相手の苦労を察し、負担を和らげるためにも周囲の人には配慮して欲しいという思いでいます。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "相手の悲しみに共感を示しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "自分のように苦手な人もいることを他の役員たちにわかるようにしないとと不満を感じています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "人前に出ると緊張して上手く話せない性格の人がいることを周囲に知ってもらう必要があると気が付き、そのための努力をすべきと心を決めています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "自分の苦労と頑張りを相手に共感してもらえないかと期待しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手の気持ちを他の役員の方が理解してくれるかどうか、不安に感じています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "役員をするなら、各人の気持ちを汲んだうえで、気分良く働けるようにしたいので、すべてとは言わなくても、相手の主張が周囲に受け入れて欲しいと願う気持ちでいます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "相手の気持ちに寄り添って心配しながら、相手の同僚に対する不安も感じています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手が自分の不安な気持ちを理解してくれていることに喜びを感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手の意見に賛同しながら、自分も話す時は自信をもって主張したいと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "思うような自分になれていない情けなさを覚えています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手が今回のトラブルを頑張って乗り越えようとしている姿を見て、満足しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手にはあまり精神的に思いつめず、気持ちよく働ける職場環境づくりに努力して欲しいと励ます気持ちでいます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "相手を心配しつつ、そっと応援の言葉を贈っています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        }
+    ]
+}

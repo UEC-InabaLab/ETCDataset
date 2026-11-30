@@ -1,0 +1,275 @@
+{
+    "dialogue_id": 907,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "非常に残念な思いをしたことを伝えたいと思った",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "落ち込んだ気持ちを晴らそうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "ショックな出来事に共感してもらおうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "状況に同情したいと思った",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "同情してなぐさめようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手の気持ちに共感しようとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "どうしても見たかったが、それがかなわずいかに残念な気持ちであるかということを語りたい",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "音楽の趣味について話して共感を得ようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "状況を理解してもらうため説明をしようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "知っている音楽家であったため、残念な気持ちに配慮しつつ少し話題を変えられればという気持ち",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "話を合わせて相手の気分を上げようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "想像を巡らせてポジティブな感想を伝えようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "なかなかみる事ができないコンサートであったことを伝えたかった",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "ある程度落ちついてきました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "周囲の人への共感を示そうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "話題の転換ができず、相手の気持ちに寄り添うことにしようと思った",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "相手の反応に相当なショックさを感じて、寄り添おうとする気持ちが強くなりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "残念な気持ちに共感を示そうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "どうしても見たかった、残念だという気持ちを理解してほしい",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "思い出してまた辛い感覚になりました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "当時どれだけショックであったかを知ってもらおうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "共感することで相手の残念な気持ちが少しでも和らげばいいなと思った",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "掛ける言葉がなかなか難しいと思いま乚た。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手の気持ちに立って行き場のない感情を示そうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "共感してくれたことが嬉しかった",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "真剣に聞いてもらえて楽になりま乚た。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手への感謝を伝えつつ、次の機会への期待を示そうとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "少し前向きになってくれてよかったと思った",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "前向きになってくれて良かったです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手が良い結果になることを願っていました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

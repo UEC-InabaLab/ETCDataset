@@ -1,0 +1,277 @@
+{
+    "dialogue_id": 591,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手にニュースの話題を共有してほしいと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "最近の世の中の情勢を伝えます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "話題のニュースを相手に共有したいと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "自分が連休を取れない事を悲しく感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "多くの人が経験していることに羨ましさを感じます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "そのニュースを聞いて、羨望を感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "自分も相手と同じで連休を取れない事を悲しく感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "現実の厳しさや虚しさを実感しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "仕事ばかりで全然休めず、悲しみを感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "自分も相手と同じであり、加えて自分にお金がない事にも気付き一層悲しく感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手と同じように現実の厳しさを実感しています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "休みがもっと欲しいです。お金もないので旅行にもいけないのが悲しいです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "忙しさが自分の仕事事情によるものだと、あきらめを感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "厳しい現実を受け入れなければならない気持ちです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "仕事ばかりで休みがない自分にあきらめと悲しみを感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "自分も相手と同じく忙しさが自分の仕事事情によるものであり、やりきれないと感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "自分の職業を伝え、同様に休日を取ることの難しさを実感しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "自分の仕事に誇りを感じていますが、連休がとれないことに悲しみを感じています。取れる人に嫉妬します。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "自分の事情によるものだとは理解しつつも、今の状況に不満を感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "就職当時の覚悟と現在の気持ちにギャップを感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "相手に共感しています。自分が働いている時に楽しんでいる人に嫉妬を覚えます。悲しくも感じます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手と同じく不満を感じており、それを何とか打開しようと考えています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の気持ちが理解できます。今後の改善方法を伝えます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "相手に共感しています。上と相談しているのでまとめて休みがとれることを願っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手に同調し、応援しようという気持ちになっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の意見を聞き、応援したい気持ちになりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "相手の行動に理解を示し、上手くいくことを願っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FO",
+                    "emotion_transcription": "相手の同調を感じつつ、労働環境が少しは良くなっていると感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "新しい制度と今後の世の中に期待します。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "働く人が休みをとれる環境に近づいているのが嬉しいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,282 @@
+{
+    "dialogue_id": 719,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "値段が下がらず、対応に怒りを感じています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "お米の値段が高い現状を憂いています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "お米に関して、政府への不満があります。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "共感し、怒りを感じています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に同意で、腹が立っています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "同感です。政府に怒っています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "しっかり行動して欲しいと怒りを感じています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "政府の対応に腹を立てています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "政府への不満がたくさんあり、吐き出したいです。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "動きが遅く、怒りを感じています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "農業を取り巻く環境を想像して、怒りを感じています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "自分も同じように思っています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "誰が利益を得てるのか、知りたいと感じています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "農業をとりまく環境に疑問を持っています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "高騰の影響について話しを聞きたいです。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "明確ではないことに怒りを感じています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "農業を取り巻く環境が不透明です。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "自分も詳しくはわかりませんが、同じような疑問を持っています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "本当の話は何か不安に感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "要因がたくさんあって、わかりません。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "はっきりした情報がわからずに困惑しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "不安を感じています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "不条理に思える事ばかりで、何とかならないものかと思っています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "農林中金に不満を覚えつつ、現状がどうにかならないかと思っています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "政治家に呆れています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "本来はやるべき人間がいるのに、やらないから問題だと思います。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "自分は現在の政治家に不満を持っています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "共感しています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に激しく同意です。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "まったくその通りだと共感します。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,278 @@
+{
+    "dialogue_id": 651,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "イライラを家族にぶつけてしまったことを思い出し、悪いことをしたという悲しさと、そんな自分に対して苛立ちを覚えています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "当時のことを思い出して、自分があとから気まずい気持ちになったこと、反省したことを共感してもらいたいと思いました",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "感情を抑制できず、怒りの気持ちを抱いてしまったことを思い出し後悔しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "家族にイライラをぶつけてしまうぐらい、精神的に追い詰められていたんだろうと悲しさをかんじています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手のことを共感しつつ、それは仕方ないことだと思いました",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の状況に強い共感を示し、気持ちを慰めようと前向きな推測を伝えています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "家族にイライラをぶつけたことはいけないことだと思い出し、悲しみを感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手が共感してくれてほっとした半面、やはり自分に至らない点があったのではと思ってしまいました。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の慰めを受け止めつつ、後悔と反省の気持ちを抑えられないでいます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "そういうことをしてしまったのは仕方ないとして、家族に申し訳ないという気持ちを持っていることはよいことだとうれしく感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "そうなってしまうのは相手だけではないということ、ちゃんと反省してることがエライということを伝えて、そこまで気にしなくてもよいと思ってくれたらと思いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手を慰めようとして、状況を一般的なものと捉え、反省の気持ちがあること自体を褒めています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手に申し訳ないという自分の気持ちを理解してもらえたことに、喜びを感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手の気遣いが嬉しく思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の心遣いに感謝を示し、反省を前向きな気持ちに切り替えています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手が悔やんでいることは自分にもあることなので、そういう場合は悲しくなるなと思い出して悲しくなったり、過去の自分にイライラしています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手の言葉に同感です。自分も同じことがあると思い出しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の意見に同意して、さらに慰めようと自分にも同じ状況と感情があることを伝えています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手も自分と同じ悩みを持っていると知り、ほっとしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手も同じ経験をしたことがあると聞いて仲間意識を感じました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手に共感を示し、反省を前向きに活かそうと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "ただ、頭ではわかっていても、そう簡単に気持ちを落ち着けることはできないものなんだなとしみじみ感じ、落ち込んでいます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手の言葉を肯定しつつ、それが難しいんだと日ごろ思っていることを言ってしまいました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の意見に同意を示しつつ、それが難しいことも嘆いています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手だけでなく自分もできないことだと改めて感じ、落ち込んでいます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手の言葉に同感です。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "自分の実感を述べて、相手に共感を示しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "気持ちをすぐに落ち着けることはできないものの、誰しもそういう悩みを持っているのだと知って安心しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "同じ悩みを持つ者同士、うまくやっていけたらと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の話に同意を示し、前向きな気持ちで励ましています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

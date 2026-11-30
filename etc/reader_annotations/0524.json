@@ -1,0 +1,289 @@
+{
+    "dialogue_id": 524,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "自分が今気になっている話を相手に聞いてもらおうと思いました。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "若者や外国人の騒音問題に悩まされていて、憤りを感じています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分の近所で起こっている困りごとを相手に共有したいと感じています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手の話を聞き、その場面を想像したら大変だなと思いました。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手が騒音問題に悩まされていると知って驚き、そしてその元凶となっている人達に嫌悪感を抱いています。",
+                    "emotions": [
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の状況を想像して察する言葉をかけたいと感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手が共感してくれたので、詳しく話そうと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "コンビニ本部や警察に連絡しても事態は改善せず、若者や外国人だけでなく、コンビニ本部や警察にも苛立ちと嫌悪感を覚えています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分ができる対策を取ったにもかかわらず、解決できなかったことを相手に共有したいと感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手の話を聞き、その対応をされたら自分も怒る可能性があると思いました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手が苛立ちを覚えるのは当然だと感じ、事情を知った自分まで警察やコンビニ本部に怒りを覚えています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の状況に対して、自分も同じように怒りを感じるところを素直に伝えたいと感じています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手に話をしたものの、実際問題解決出来る状況にないかなと自分でも思いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "強く出ようにもご近所な手前強くでることもできず、そんな自分にも不満を感じています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手が気持ちを汲んでくれたことで、少し冷静になって、自分が抱えている複雑な気持ちも吐露したいと感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手の話を聞いて、自分もどうしたらいいのかわからなくなりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手の方なりに何とかしようと思っても、どうしようも出来ないように感じます。解決法もなく、ただ苦しんでいるだけの相手を見て、悲しみを感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手を慮って、思いやりの言葉をかけたいと感じています。解決しにくい状況であることを再確認して悩んでいます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手も解決策を考えてくれて申し訳ないと思いました。\n自分の今出来ることを伝えようと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "結局自分に出来ることは警察に連絡するだけしかないということに怒りを感じています。また、自分で注意するのは不安だしと、自分の不甲斐なさに嫌悪感を覚えています。そしてそんな状況に、悲しみを感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "今できることを冷静に分析して、あまり危険な行動は控えようと自制していることを相手に共有したいと感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手の話を聞いて、危険と隣り合わせということを伝えようと思いました。\nいかに危険な目に合わないかを伝えようと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手が暴走せず、自分では動かずに警察に連絡しかできないと考えていることに安心し、満足しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の状況を慮って、危険なことはやめてほしいと願っています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手が気遣ってくれてくれて嬉しくなりました。\n危険な目に遭わない対策をしようと考えました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手から自分の考えに賛同をもらえたことで、満足感を得ています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の言葉に感謝の気持ちを伝えたいと感じています。自分ができることをしていきたいと少し前向きな気持ちになっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手の話を聞いて、不甲斐ない自分に落ち込みました。\n改めてそういう事があると、思い出し、相手と話せて良かったと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手が危険な方法を選ばないようにしているのは喜ばしいことです。かといって困っている現状は変わらないわけで、そこに悲しみを感じています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の気持ちを想像して思いやっています。力不足を感じつつも、会話ができたことに対して感謝の気持ちを伝えたいと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        }
+    ]
+}

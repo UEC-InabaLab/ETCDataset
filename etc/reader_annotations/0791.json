@@ -1,0 +1,286 @@
+{
+    "dialogue_id": 791,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "最近、ニュースで見て感じたところを\n相手にどのように思うか聞いてみよう。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "昨今の不満に、同調してくれたらいいなと思っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "現状の政治に対する不満を抱いています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "自分も同じ事を思っていました。相手に共感しました。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "同じことを考えてる人がいるんだなあと、自分の考えに、ほっとしています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "現状に対する不満を共有し、相手に対して同調と理解を示しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "自分が感じている事を相手に伝え、どう感じているか聞きたい。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "自分の意見を述べて、相手の不満も聞いてみたいと思っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "現状の政治体制に対して強い苛立ちや不信感を抱いており、そのことを相手に分かってもらおうと思いました。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手に共感しました。自分の考えを伝えて、共感して欲しいと思いました。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "同じことを思っているんだな、もっとつっこんで話してみようと、調子に乗ってきました。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "政治家の利己的な姿勢に対する不満と憤りを感じており、世代交代を強く願っています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "政治に関しての駄目な所を相手に伝えて、共感して欲しいと思いました。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "自分もみんなも、だめな部分は分かってるんだよなと思いながら、意見を述べています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "与野党双方への不信感からくる失望と、日本の将来が良くならないことへの不安や諦めの感情を抱いています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "自分の意見を聞いて、どう思っているのか？聞いてみようと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "自分の感じていることを、つらつらと話す気になっています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "日本の未来を良くするために、若い世代の活躍に期待を寄せています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "話がわかってくれて嬉しい。少し前向きな話をしよう。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "自分が期待している面を、聞いてもらいたいなと思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "若者の政治への関心の高まりを知り、抱いていた不安が和らぎ、将来に対して希望を感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手の話に共感しました。自分も前向きに話してみようと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "使える新しいツールについても、考えるようになっています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "SNSの影響力を肯定的に捉え、若者の政治参加の広がりが日本の未来を変えていくことへの期待を抱いています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "お互いに少し明るい未来が見えて、少し嬉しくなりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "新時代やツールに期待しつつ、同調してほしいなと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "若者の政治参加に強く期待しており、現状を良い方向へ変えていきたいという前向きな熱意を感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "今の気持ちを伝えて、相手にも前向きな気持ちになって欲しいと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "困っている時は、基本に立ち返る大切さに気付いたところです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "若者の政治参加を強く後押ししたいという願いを込めて、未来が良くなることへの期待感と希望を抱いています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

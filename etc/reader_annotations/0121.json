@@ -1,0 +1,277 @@
+{
+    "dialogue_id": 121,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "経験を思い返して不満なことを思い出しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "私のセンスが悪いのか、母に気遣いが足りないのか、落ち込んでいます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自分のプレゼントを母が喜んでくれず、不満や寂しさを感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "相手の経験を想像して悲しくなりました。何故着てくれないのか理由を知りたくなりました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "かわいそうと同情すると同時に、プレゼントって、意外と難しいよね、と思っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手に寄り添って同情し、その背景について知りたいと思いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "自分の経験を思い返して、特に不満を感じさせるようなことはしていないと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "自分は気を遣ったつもりだけど、何がよろしくなかったのか、もし気付いたら、教えてほしいです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "なぜ受け入れてもらえないのか分からず、納得のいかない苛立ちと戸惑いを感じています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "相手の経験に同情の気持ちを抱きました。母親との仲を知りたくなりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "プレゼントというか、物の問題じゃなく、関係性の問題はないのかしら、と感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の苦しさに同情し、原因が知りたく、母との関係性を気にかけています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "母親との過去を思い返して仲は良いはずだと思いました。何故着ないのか更に分からなくなり悲しくなりました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "関係も悪くないのに、ますます使ってくれない理由が分からなくなってしまったと、さらに悲しくなっています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "普段は仲が良いからこそ、拒絶されているような感じがして、深く落胆しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "相手の母親との仲を羨ましく感じました。相手に優しい言葉をかけるべきだと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "何か使わない理由があるんだろうけれど、本当に謎だなと、私も返答に困ってきました。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "良好な親子関係を羨ましく思いつつ、落ち込む相手の心を少しでも軽くしようと優しく励ましています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "相手の優しい言葉を嬉しく思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "結局、真相は分からなかったな、なんかすっきりしないなと、気持ちが沈んでいます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の温かい言葉によってモヤモヤが解消され、相手に感謝しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "相手の経験の難易度は高いのかを考えていました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "やっぱり、プレゼントそのものが好みじゃなかったのかなと、推測しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "プレゼント選びの難しさに共感を示し、相手や母のどちらか一方だけに非があるわけではないと諭しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "経験を思い返して同意の感情を抱きました。悲しさを感じている場合ではないと思いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "本当にプレゼントって難しいな、子どもの頃は、選ぶのがただただ楽しかったのにと、気分が沈んでいます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手に納得し、今後は母の立場に立って考えようと前向きに捉えなおしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "相手が自分も大切に考えてくれると良いと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "なんだか落ち込ませてしまったな･･･私の言葉選びの方が、問題がある気がしてきました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手を優しく思いやり、母を思う相手の素敵な気持ちも同じように肯定してほしいと願っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

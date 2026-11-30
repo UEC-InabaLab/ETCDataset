@@ -1,0 +1,281 @@
+{
+    "dialogue_id": 112,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "大阪万博は良かったなと思っている。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "大阪万博を訪れた時の盛況ぶりを思い出し、ワクワクした気持ちになっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "大阪万博で感じた興奮を共有したいと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "実際に行ったのか気になっている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手が大阪万博を訪れたと知り、テレビだけは分からない現地の活況ぶりを教えて欲しいという好奇心に駆られています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の発言に興味が湧いて、もっと知りたいと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "実際に行き、パレードがとても美しかったことを知ってもらいたい。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "パレードが非常に印象に残っていることを伝え、当時の興奮がよみがえってきています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分が感じた感動を相手に伝えたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "地方ではなかなか行けないので羨ましい。何を見たのか知りたい。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "地方在住者の自分には体験できないような華やかなイベントを体験した相手を羨ましく思い、パビリオンで見聞したことも教えて欲しいと思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分の状況を相手に伝えつつ、さらに相手の話を深堀したいと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "自分が楽しんだ項目について話している。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "特に楽しかったパレードと人工知能であり、自分がワクワクしたことを相手に伝えようとしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "具体的な名前を出して、相手に何が楽しかったかを共有したいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "人工知能が何を指しているのか気になっている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "人工知能の展示について、興味をそそられ、もっと教えて欲しいと思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分の知らない内容に好奇心が膨らんで知りたいと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "ロボットがメインであることと同時に、美しいところだったと説明している。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "ロボットやAIのブースが中心の、豪華なパビリオンであったと回想しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "出来る限りの説明で伝えたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "他の国のパビリオンに行ってみたのか気になっている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "今の話でさらに好奇心を刺激され、他にもどのようなパビリオンを見学したのか、知りたくなりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "まだまだ話を広げて知りたいことが沢山あると感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "日本文化を中心に楽しめてよかったと思っている。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手は外国のブースの話を期待しているようだけど、自分にとってとりわけ楽しかったのは、日本文化を紹介したブースだったと、当時のことを振り返っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手が求めているものではないかもしれないが、自分が楽しんだ内容を伝えたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "日本の技術がとてもいいことに気づかされたことに憧れている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手の話から、大阪万博への関心がますます強まると同時に。日本の技術者たちの努力や成果を誇らしく感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "日本を誇らしく思っていることを伝えて、自分の願望も相手に分かってもらいたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,278 @@
+{
+    "dialogue_id": 97,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "相手の連休の予定が聞きたいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "GW期間中の今、相手にどんなスケジュールがあるのか尋ねています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "連休なので、相手の過ごし方が気になりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "相手の問いかけに答えています",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "予定していた旅行を実行に移すようです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手の質問に対して、答えました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "相手の話を引き出そうと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手の楽しそうな旅行計画に興味を持っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手の計画に関心を持ち、詳しいことを質問しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "旅行が楽しみであることを伝えています。相手の予定も知りたいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "北海道の富良野にようやく行くことができて喜んでいます。相手の予定を尋ねています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "質問に回答し、相手の過ごし方も尋ねました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "自分も好きな北海道と聞いて、うらやましく思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手が北海道旅行に行けることを羨んでいます。北海道の食文化を好んでいます。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "自分も北海道が好きなので、相手がうらやましいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "相手も北海道が好きと知って嬉しいです。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "鮮度の高い乳製品の他に美味しい食べ物があるのか相手に尋ねています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "共感してくれたので、相手のおすすめを質問しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "相手に応じて北海道でおいしかったものをすすめています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "ソフトクリームは種類が豊富なのにハズレがなくて美味しくお勧めだと思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手からの質問に対して、自分の体験を思い出して伝えました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "新しい情報が聞けて嬉しいです。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "空港でのソフトクリームが絶賛されていることに驚いています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "良いことを聞きました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "気持ちよく送り出したいと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "良い旅になることを願っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手が楽しめますようにと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "相手の優しい声掛けに感謝しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手の優しい気遣いに感謝をしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手からの見送りの言葉に、お礼を伝えました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,278 @@
+{
+    "dialogue_id": 309,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "今の辛い気持ちに共感してもらいたかったです。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "落ち込んでいる理由を聞いてもらい、同情を買おうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DT",
+                    "emotion_transcription": "頑張っても無駄な感じがしてしまっている",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "相手の落ち込んだ気持ちに寄り添うとともに、気持ちの持ち方を変えてもらいたいと思いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手に共感を示しつつも、暗に自分自身で克服するよう促しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DT",
+                    "emotion_transcription": "少し気持ちがわかるので寄り添ってあげたいと感じた",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "相手が自分の気持ちに共感してくれてうれしかったです。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手の言葉に対して本音を吐露しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DT",
+                    "emotion_transcription": "なんとかモチベーションを上げたいと感じている",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "相手の気持ちを肯定するとともに、より具体的な方向性を示すことで相手の気持ちをもう一歩進めてあげたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手に同調しつつも、自分自身で克服するようにと遠回しで誘導しようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DT",
+                    "emotion_transcription": "何か気分転換になるものを見つけてほしい気持ち",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "相手の提案に強く同意し、前向きな気持ちになりました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手の意見を評価したことにより、ヒントが隠されていることに気付きました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DT",
+                    "emotion_transcription": "何か好きなことを見つければ、少しはやる気が出そうだと感じた",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "かみ砕いた説明を繰り返すことで、相手の納得感を高めてあげたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "他人と比べることの虚しさを分かってほしかったです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DT",
+                    "emotion_transcription": "好きなことを見つけて、自分らしく楽しく過ごしてほしい気持ち",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "これまでの自分の考え方をあらためようと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手の話から得るものがあったと感じました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DT",
+                    "emotion_transcription": "この経験で良いことも得たと感じた",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "相手には冷静にこれまでの自分を分析し、納得して生きていってほしいと願いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "相手がこちらの話を理解してくれていると感じたので、トドメの言葉を投げかけようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DT",
+                    "emotion_transcription": "どうせなら楽しく過ごすのが大事だと伝えたい",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "新たな気持ちで生きていける気がして相手への感謝の念が強くなりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "学びの多い会話だったことを率直に評価しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DT",
+                    "emotion_transcription": "話を聞いてもらって感謝しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "相手のこの先の人生がより良いものになればよいと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "II",
+                    "emotion_transcription": "前向きな言葉で締めくくりながら、相手に感謝を伝えようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DT",
+                    "emotion_transcription": "気持ちが前向きになって安心した気持ちです",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

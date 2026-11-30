@@ -1,0 +1,279 @@
+{
+    "dialogue_id": 186,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "とても驚いたことを知って欲しいと思いました",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "素晴らしい作品に出会えた感動と、作者が小学生であることに対して驚いたことを相手に伝えています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "作品が綺麗だったのと、作者が小学生という驚きを誰かに聞いてもらいたいと思いました",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "相手の話にとても興味を持ちました",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の話を聞いて驚き、具体的な内容について知りたいという関心を抱いています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "小学生の作った作品に関心をもち詳しく聞きたいと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "自分がとても関心したところを知って欲しいと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "作品の魅力を熱心に話すことで、その素晴らしさや作者の観察眼に対する感心と喜びを感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "話題に喰いついてくれて嬉しくて、沢山話したいと思いました",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "その作品に興味を持ちました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の感性に同調し、作品の具体的な描写について興味深く尋ねています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手の様子をみてますます詳しく聞きたくなりました",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "その作品のことをもっと知ってもらいたいと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "作者の活躍を誇らしく感じ、その才能と実績に対して感銘を受けています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "この小学生さん、ほんとにすごいんですという気持ちを伝えたかったです",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "相手の話を聞いて更に話を聞きたくなりました",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "小学生という若さで色々と活躍していることへの驚きと、作品に対する強い関心を示しています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "自分も見てみたいと思いました",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "相手に話がもっと伝わるように詳しく話しました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自分の好きなものと出会えた喜びと、その作品の個性に対して満足感を抱いています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手にも是非見てほしいと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "相手の話を聞いて自分も見たくなりました。後相手のことを知りたくなりました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "新聞や動画に対する強い興味と、お互いに猫好きという共通点を見つけたことへの親近感と嬉しさを感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "思ったより気軽に見れるのは驚きでした。猫好きということで猫飼いなのか興味がわきました",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "相手も興味をとても持ってくれて嬉しくなりました",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自分の猫について話すことで、共通の趣味を持つ相手に勧めたいという親切心や共有する喜びを感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手も猫好きとわかって仲間のように思えて嬉しいです",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "相手のお話を聞けてとても良かったと思いました",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手から素敵な情報を得られたことに満足し、ポジティブな気持ちを抱いています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "同じ猫好きからの情報なら間違いないという期待がありました",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

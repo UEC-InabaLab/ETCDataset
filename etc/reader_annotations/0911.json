@@ -1,0 +1,288 @@
+{
+    "dialogue_id": 911,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "鳥の糞が落ちていただけでも恥ずかしいのに、知らないおばさんに指摘されたこともショックで、気持ちをわかってもらいたいと思いました。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "当時の状況を振り返り、気落ちしています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "知らない人から話しかけられて、嫌なことが分かったことに恥ずかしさを強く覚えている。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "見ず知らずの人に惨めな状況を指摘されたときの気持ちは大変だったろうなとかわいそうに思いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手の気持ちに同調しました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "自分だったらどのように考えるか伝えて、共感している。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "自分の羞恥心の大きさを分かってもらいたいと思いました。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "同情してもらったことで、もっと気持ちを理解してほしいと思っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "とても恥ずかしいことを伝えて、相手の質問へ丁寧に答えている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "こんなにショックを受けているのは、お気に入りの服だったからかもしれないと思いました。さらに追い打ちをかけるように知らない人から声をかけられたときの惨めさがよくわかりました。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手の気持ちをより深く理解しようとしています。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "話に共感する姿勢を見せて、恥ずかしいことを理解している。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "より具体的に説明することで映像化してもらえば、自分の気持ちがより伝わりやすいと思いました。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "恥ずかしい状況になった原因を知ってほしいと思いました。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "目立ってしまうことで恥ずかしさが余計に出ていることを伝えている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "一体どうやってそのような境遇に追い込まれたのか、知りたくなりました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "理解を示し、もっと詳しく状況を知りたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "どこでそのようなことが起きてしまったのかが気になっている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "なぜよりによってそのタイミングであのアーケードを通ったのだろうと後悔しました。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "もっと理解してもらおうと、状況説明をしています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "どこで起こったのか説明すると同時に、当時のことを思い出している。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "知らないおばさんではなく、知り合いで指摘してくれる人がいなかったのだろうかと思いました。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "話しを深掘りするために、もっと話しを聞きたくなっています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "1人で動いていたのかが気になっており、質問を投げかけている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "糞がついたまま意気揚々とノリノリで歩いていた自分を想像すると、一層惨めな気持ちになりました。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "失敗したことを思い出して、嫌な気持になりました。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "1人で歩いていたことで起きた問題に恥ずかしさを覚えて、少し嫌悪感も出ている。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "自分の質問が相手をより惨めな気持ちにさせてしまったかもしれないと思い、フォローする言葉が必要だとk感じました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "同情し、相手をフォローしたいと思いました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "相手を敬うような意見を伝えて、安心させている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

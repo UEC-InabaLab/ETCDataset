@@ -1,0 +1,293 @@
+{
+    "dialogue_id": 472,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "不注意な運転に対して強い不満と憤りを感じています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "自転車に乗って危険な運転をしていた人に怒っています。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "最近起きた出来事を思い出すと怒りと恐怖を感じます。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "危険な運転をする人が未だにいることに呆れつつ、相手が怪我をしてないか心配しています。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "自転車の運転手に呆れています。相手を心配しています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "話を聞いて驚くと同時に相手が心配になりました。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手への感謝を伝え、反省せずに平然としていた人への恐怖と不快感を覚えています。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手に感謝しています。自転車の運転手の態度には理解できず怖がっています。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手に気遣ってもらえて嬉しいです。当時の加害者の様子を思い出すと恐怖を覚えます。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自分も自転車のマナー違反に遭遇した際の不快感や恐怖に共感しています。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "自分も同じようにマナーの悪い自転車と遭遇し恐怖を感じています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手が受けた迷惑行為に驚くと同時に、自分も似たような経験があることを思い出し恐怖を感じています。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "法改正のニュースにひとまず安心しつつも、実際にマナーが改善されるか先行きを懸念しています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "自転車に関する規制も厳しくなっていくことを喜んでいます。ただしマナー違反が改善されるのか心配しています。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "取り締まりの厳罰化が進み安心することもありますが、全域に適用されるか心配に思います。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の懸念に同意し、厳罰化されてもマナーを守らない人々への苛立ちや現状への失望を感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "意味のある取り締まりにしないといけないと感じています。事の重大さは事故が起きてからだと感じています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "社会の現状を嘆きたい気持ちです。万が一のことがなければ行動できないことにも嫌悪感を覚えます。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "周囲の意識の低さに呆れつつも、まずは自分の身の安全を守るために気を引き締めています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "これは自分にも起こり得ることだと注意を払っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の話を聞き誰にでも起こり得ることとして交通マナーを守ることを徹底したいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "人々の冷淡さを感じながら、お互いの安全を祈って前向きに注意を呼びかけています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "他人ごとにしてはいけないと感じています。お互いが相手を思いやることが無事故になると信じています。お互い交通トラブルに遭わないようにと注意を促しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "他人事にせず、全ての人がマナーを守ることが大切です。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自分で気を付けなければならない社会の現状を恐れ、安全を脅かされていることに不安を感じています。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手のことが信じられない状況に怖さを感じています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "万が一のことを常に意識しなければならない社会に恐怖を覚えます。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手に共感し、誰もが怯えずに暮らせる平和な社会になってほしいと切望しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "巻き込み事故を気にしないでいい安全な交通環境になってほしいと願っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "誰もが安全に暮らせる社会を望みます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

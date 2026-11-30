@@ -1,0 +1,285 @@
+{
+    "dialogue_id": 263,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "普段の生活での気付きを質問します。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "アニメのリメイク作品が増えたように感じ、何故なのか気になっています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "最近気になることについて相手の見解を聞こうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "昔知っていたアニメのリメイクをみれて嬉しいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手の意見に同意しますし、リメイク作品に触れて驚きと同時にノスタルジックな気分になりました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "衝撃を受けたことを思い出し、相手の思っていることに同意しようとしました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "全く同じことを述べようとしたのに先に言われた驚きと喜びがあります。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "自分が言いたかったことを相手に先に言われて、ほんの少し悔しい気持ちがありますが、それ以上にリメイク作品が見られることを嬉しく思っています。",
+                    "emotions": [
+                        "喜び",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手が自分と全く同じことを思っていたのでテンションが上がりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "懐かしい当時の記憶が思い出されるとともに、同じことを書こうとした点で驚きを感じます。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "以前の作品をあまり覚えていなかった分、リメイク後の作品を見た時のインパクトが大きかったと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "出来事を思い出して衝撃の深さを伝えようとしました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "昔のなつかしさに喜びを感じます。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手も自分と同様、昔見た作品の記憶が曖昧だったのですが、リメイク版を見られるようになって、懐かしい気持ちに浸っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手と懐かしさを共有して共感を深めようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "懐かしいアニメに対して当時と現在とのアニメの差異について答えます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "昔の作品の出来栄えを再評価し、良い作品が時の試練を乗り越えて数多く存在することに、懐かしさと感動を覚えています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分の感じた気づきについて相手に伝えたいと感じました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "懐かしいアニメを思い出しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "昔のアニメ作品の感染度に高さに改めて驚くと同時に、数年前のリメイク作品を視聴して、胸がこみ上げるような懐かしさを感じました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手に共感を示し、別の作品の良さも伝えようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "昔のアニメの良さを伝えます。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "デジタル技術に頼らず、手書きで制作した懐かしいアニメ作品が高い評価を受けていることに驚きを感じています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手に共感できることにうれしさがあり、驚きを共有してさらに共感を深めようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "良いリメイク作品のアニメであり、是非みんなにみてもらいたいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手が自分のお気に入りのアニメを見ていなかったことを少し残念に思い、もっと多くの人にこの作品を楽しんでもらいたいと思っています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手の発言に少し落胆したので良さを改めて伝えようとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HR",
+                    "emotion_transcription": "相手の意見を受けて、同意を示し肯定的に伝えます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手が話題にしている作品が深夜に放送されていたため、見逃したことを残念に思いながら、諦めずに別の方法で見鑑賞したいという意欲を持っています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "残念な気持ちと相手の語る内容に感化されたことを伝えようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

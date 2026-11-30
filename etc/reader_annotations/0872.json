@@ -1,0 +1,290 @@
+{
+    "dialogue_id": 872,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "災害時に上手く立ち回れるかという不安に襲われています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "災害に対する不安を聞いてもらって、不安を紛らわせたいと思いました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "災害が心配です。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "相手の防災意識に感心し、それと比較して自分の危機感の薄さを自覚しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手がいろいろと準備していることを尊敬しました。自分のことを振り返り、不安になりました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "自分はあまりできていないので、相手に感心しました。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "災害時の備蓄と、それを維持する難しさについて相手に伝えています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "準備したものの管理がままならないこともあることを思い出しました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "自分の備蓄状況を伝えました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "相手と話しながら、防災についての不安が少し増しています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "賞味期限や準備する量について同感です。自分はこうしているということを聞いてもらおうと思いました",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に共感し、自分の対策方法を伝えました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "相手の非常食管理法について褒めています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手の取り組みに感心しました。自分の場合は津波の方が心配だということを伝えておきたかったです",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に感心し、自分が注力している対策について伝えました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "相手は水・食料問題とはまた違った問題を抱えていると知り、興味を強くしています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "津波被害想定地域にすんでいることは初耳でした。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "津波について見聞きした内容を思い出し、避難するのは大変だと感じました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "自分ではどうにもできない部分の津波対策についての不安と疑念が湧いています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "対策が間に合ってるのか、不安な気持ちです",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "周囲も対策をしていますが、それでは不安が残ります。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "どれだけ備えても安心できない自然災害の怖さについて考えています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手の不安に共感します。想定外は常に起こりうると思いました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に深く同情しました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "怖さの中に少しの安心感も覚えています。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手が共感してくれたので少し前向きになれました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "出来る事からやって安心を得ていることを伝えました。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "会話の中で生まれた不安な気持ちが残っています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "自分のした準備が不安を和らげるということに共感です。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に同感です。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                }
+            ]
+        }
+    ]
+}

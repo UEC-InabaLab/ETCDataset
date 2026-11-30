@@ -1,0 +1,290 @@
+{
+    "dialogue_id": 421,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "大事にとっておいたアイスを勝手に食べられたことに、悲しさと憤りを感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "楽しみにしていたものを失って、失望と寂しさを感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "大切なものを奪われた喪失感と、そのことを共有することで慰めを求めています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手の体験したことを自分も経験したことがあったため、そのことに共感して悲しみと怒りを感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "相手の経験に対して、自分も同じような出来事があったことを伝え、親近感や共感を示しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手に共感を示すことで、相手に寄り添おうとしています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手も自分と同じような経験をしたと知って驚いています。また、そういう自分勝手なことをする人に対して憤りを覚えています。",
+                    "emotions": [
+                        "怒り",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "相手の勝手なく行動に対して納得することができない、苛立ちや不満を感じています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の共感に対して喜びを感じつつも、勝手に食べられたことへの苛立ちを募らせています。",
+                    "emotions": [
+                        "喜び",
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "不思議とお高いアイスを買った時に限ってそういうことをしているように感じ、そのことに気づいたことに驚きつつも、憤りを覚えています。",
+                    "emotions": [
+                        "怒り",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "相手の不満に同意しつつ、自分の経験に基づいた「あるある」として不満を共有しています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の怒りに同意し、同じような被害状況を共有することで、話を広げようとしています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手も自分と同じような考えを持っていることに驚き、そして共感出来たことに喜びを感じています。そして勝手にアイスを食べる人のこと思い出しては、苛立ちを覚えています。",
+                    "emotions": [
+                        "喜び",
+                        "怒り",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "相手の意見に強く同意して、確信犯的な行動に対して不信感や苛立ちを深めています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手に共感しつつ、加害者への強い憤りを感じています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "自分勝手なことをする人のことを思い出し、憤りを感じています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "犯人が特定できたといった事実を伝えて、呆れや諦めを含めた複雑な心境を伝えています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "犯人を知っているため、事実を相手に伝えようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "自分も犯人が誰か思い出して、憤りを感じています。ただ、相手も犯人が身内にいることに共感を感じ、少し嬉しくなっています。",
+                    "emotions": [
+                        "喜び",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "共通の悩みを共有できたことで、親近感を覚えて、状況を客観的に見ておかしくなって、笑いがこみ上げてきました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "犯人を知って驚くとともに、自分の場合の犯人も明かすことで、親しみを感じています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "憤りを覚える体験ではあったものの、共感できたことで悲しみが少し和らいだことに驚いています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "悩みを共有できたことで孤独感が薄れて、心が軽くなるような安心感や安らぎを感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手と悩みを共有できたことで孤独感が解消され、気持ちが軽くなりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "相手の言う通り、共感したら悲しみが薄らいだことに驚いています。また、同じ目に遭わないようにしなければと怒りと悲しみを感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "相手との対話を通じて気持ちが前向きになって、次の対策を考えることで前向きな意欲が湧いてきました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の心が晴れたことに安心し、次は絶対に守り抜こうという前向きな決意を抱いています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IJ",
+                    "emotion_transcription": "互いに気を付けないといけないことを共感できたことで、嬉しさを感じています。また、相応の罰を設ける必要があると怒りと悲しみも感じています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "相手を応援しつつ、前向きでユーモアある提案をすることで、会話を明るく締めくくることができました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手を励ますとともに、犯人に対して仕返しのような楽しさを提案することで、会話を明るくしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,290 @@
+{
+    "dialogue_id": 944,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "知人の父親が詐欺に遭って大金をだまし取られてしまった件への怒りをアピールしました。",
+                    "emotions": [
+                        "怒り",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "友達の父親が投資詐欺にあってしまったことに驚いています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は身近な人が詐欺に遭ったことで驚きと心配を感じ、被害の大きさに胸を痛めています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "よりにもよって、詐欺の犯人が身近な知り合いであることへの悲しみをアピールしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "被害にあった人が身近な人から騙されてしまったことを悲しんでいます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は身近な人が裏切られた状況に強い悲しみを覚えて、信頼が崩れる辛さを感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "信用していた知り合いの投資家に大金をだまし取られてしまった男性への同情心を示しました。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "友人の父親のことを気遣っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は信頼していた相手に裏切られた状況を思い、被害に遭った友人の父親を気の毒に感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "詐欺被害に遭った男性の近況を尋ねることで、さらに話題を広げようとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "身近な人ならば信じてしまう気持ちを理解しています。警察には行ったのかを気にしています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は被害の深刻さを思い、信頼していた相手に裏切られた状況を心配しつつ、早く相談して欲しいと感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "詐欺被害に遭った男性が警察に相談中であることを説明しつつ、騙し取られたお金が戻ってくる見込みはないことへの辛さもアピールしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "警察からお金が戻らない可能性が高いと言われた友人の父親のことを心配しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は被害の深刻さと救済の困難さを知り、友人の父親が受けた大きなショックに胸を痛めています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "被害男性への同情心を示しつつ、警察の今後の対応への関心をアピールしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "お金が戻らない可能性が高いことを知り心配しています。せめて逮捕されてほしいと願っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は被害の深刻さに胸を痛めて、加害者が処罰されない可能性に不安とやるせなさを感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "投資関連の詐欺は犯罪行為の立証が難しいことに触れ、いつ誰に騙されるか分からない世の中の生きづらさを嘆きました。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "投資詐欺による立証の難しさと誰が敵になるか分からない時代を憂いています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は詐欺の立証が難しい現状に不安を覚え、誰を信用すれば良いのか分からない社会への恐れを感じています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の意見に賛同しつつ、自分も巻き込まれかねない詐欺事件への警戒心を示しました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "どうしようもできない現状を気持ちで言い表せないでいます。特殊詐欺なども怖いと感じています。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は詐欺被害の広がりに不安を覚えて、被害者のやるせなさを思いながら、社会の物騒さに心を痛めています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "不況が長引くにつれて、どんどん手口が巧妙になっていく詐欺事件への不安を打ち明けました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "怒り",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "特殊詐欺を怖がっています。犯罪が増加するのは不景気が原因だと推測しています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は経済悪化に伴う犯罪増加に恐れ、特殊詐欺の身近さに強い不安を抱きながら、社会の先行きを心配しています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "純真な若者をターゲットにした悪質な詐欺事件が一日も早く根絶されることへの期待感を示しました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "無知な若者が犯罪に巻き込まれている現状を憂いています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は知識のない若者が被害に遭う現状に強い悲しみと不安を覚え、早く安全な社会になって欲しいと願っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        }
+    ]
+}

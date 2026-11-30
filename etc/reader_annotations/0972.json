@@ -1,0 +1,276 @@
+{
+    "dialogue_id": 972,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "今後の心配なことを聞いて欲しいと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "普段食べているお米が高い状況になっているので、生活への影響が強くなっていると感じる。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "米の値上がりが長引き状況に困惑し、今後の生活費のやりくりに強い不安を抱いています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "相手の話に共感しました",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "この状況が続いてしまうと、米を買うのはとても大変になってしまうと思っている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手に同意し、一向に改善の兆しが見えない物価高の先行きに強い不安感を覚えています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "相手の情報を聞きたいと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "備蓄米が売られていると知っているものの、並んでいるところを見ていないので聞きたい。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "店頭に備蓄米が並ばない異常な状況を実感し、今後米が入らなくなるかもしれないと焦りを感じています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "自分も同じ境遇なのを知ってもらおうと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "同じく見ていないことを伝えて、どのように流通しているのかがわからないと伝えたい。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自分も同じ状況なので困惑し、国の備蓄米が届かない仕組みに不満や疑問を感じています。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "疑問に思ったので、相手が知っているか気になりました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "備蓄米がどのように動いているのかが想像できず、今どこにあるのか気になってしまう。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "流通の仕組みに疑問を抱き、必要な人に米が届かない現状に納得がいかず、不満に思っています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "自分の考えを相手に知ってほしかったです",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "買占めによって転売が進んでしまうことを懸念している。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "不当な転売や価格の吊り上げが行われている可能性を危惧し、さらに家計が圧迫される事態を心配しています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "自分が今後どうするか知ってほしかったです",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "海外の輸入米を買ってみたいという期待感のある気持ちを持っている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手に同意しつつ、家計を守るための現実的な代替策を見つけて少し前向きに行動しようと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "相手の行動に共感しました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "日本以外のお米を食べてみるのもいいと思っているので、その考えに賛同している。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の選択を肯定し、新しい選択肢に目を向けた前向きな姿勢を応援しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "相手も共感してくれたので、今後行動に起こそうと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "麺類だけでは家族にも怒られるような気がしているので、輸入米を買ってみたいという気持ちを強くしている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "国産米へのこだわりを捨て、生活を守るための現実的な一歩を踏み出そうと意気込んでいます。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BX",
+                    "emotion_transcription": "美味しいままなら良いんだけどなと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "美味しさがどのようなものか気になるものの、美味しければ嬉しい。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の選択がうまくいくことを願っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,298 @@
+{
+    "dialogue_id": 317,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "家族との外出の際にテレビ番組からインタビューを受けて緊張のあまり、どんな話ができたのか思い出せず恥ずかしがっています。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "外出先でテレビ局の取材を受けてしまい、予想外のことに上手く対応できず、驚きと困惑と、恥ずかしい気持ちを味わっています。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "先日体験した驚きと恥ずかしさを相手に伝えたいです。",
+                    "emotions": [
+                        "喜び",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手のその状況を考慮すると緊張していっぱいいっぱいになるのは仕方ないとフォローしています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "突然、取材を受ければ誰しも冷静に対応できないのは当然なので、驚き、混乱している相手の気持ちに同調すると同時に、どんな気持ちでその時の放送を視聴するのか、気になっています。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の貴重な経験に驚きました。放送がどのようなものになるか様々な気持ちが入り混じった感じです。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "自分のインタビューがオンエアされるかは分からないができればオンエアされたくないと思っています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "自分の受けた取材が、後日放送される番組の中で取り上げられるか分からないけれど、恥ずかしいから採用して欲しくないという戸惑いと不安な気持ちでいっぱいです。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "放送当日が不安です。取材当時のことを話し、不採用になることを期待しています。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "緊張した状態のインタビューをオンエアされたくない相手の気持ちを理解しています。一方で家族にとっては良い思い出になるのではないかと羨んでいます。どんなお店だったのか尋ねています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "不安に思う相手の気持ちは理解できるけれど、家族との外食した先での取材なら、良い思い出になるし、むしろ羨ましいと感じます。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の気持ちを受け止めます。取材を受けたことの良さを伝え、当時のお店のことも聞きます。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "そのお店の場所が桜が咲いている場所で有名のようです。テレビ局からすると地元民である相手が来てることを物珍しく感じたようです。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "どんなお店に行ったのかと聞かれたので、店の立地や客層などを説明して、相手の関心に応えようとおもいました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "お店が取材場所になった詳しい理由を伝えます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "改めて相手がいきなりテレビの取材を受けるはめになったことに同情しています。他の家族も一緒に取材を受けたのかを尋ねています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "地元のお店で取材を受けるのは確かに想定外の出来事であり、動揺する相手の心情をもっともだと思う一方、家族も取材を受けたのか、気になっています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "当時のさらに詳しい状況を聞きたいです。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "取材を苦手とする家族もいたので相手は子供と一緒に取材を受けたようです。子供の方が肝が据わっていて驚いたようです。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "大人の自分よりも積極的にインタビューに答えていた子供を思い出し、感服しています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "家族の様子を伝え、子どもの対応が意外だったことも話します。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手の子供の度胸の良さに驚いています。身構える大人よりも素直な子供の方が緊張しないと説いています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手の子供のしっかりした対応に感心すると同時に、子供と言うのは意外と予想外の出来事への対応能力が高いものだと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "子どもの対応を褒めました。同時にその行動が納得できることも話します。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "自分の子供から驚かされることが多いと感じています。テレビのインタビューは恥ずかしかったがポジティブに捉えています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "恥ずかしい思いをした一方、子供の早い成長ぶりに驚かされ、感心したのも事実でしたし、大切な思い出になったと、先日の出来事を良い面から捉えられる気持ちになりました。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "子どもの成長に驚くとともに、この経験の良さも相手に伝えたいです。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "子供の成長に驚く相手に共感しています。様々な感情が湧くであろうオンエアをポジティブに楽しんでほしいと願っています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "子供の成長ぶりは驚くべきものだと再認識したうえで、今回の出来事は恥ずかしかったけれど、良い思い出にもなったのなら、楽しみながら番組を見て欲しいと、エールを送る気持ちでいます。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の気持ちがよく伝わります。放送当日が楽しみになりそうです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

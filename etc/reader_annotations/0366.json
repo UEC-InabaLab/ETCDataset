@@ -1,0 +1,286 @@
+{
+    "dialogue_id": 366,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "近所の本屋が次々閉店している切なさを分かってもらおうとしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "本屋の閉店で厳しい状況になっていることを嘆き不安も感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "好きな趣味を継続するのが困難にならないか不安な思いです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "読書好きな人にとって、憩いの場である本屋が次々閉店することがどれだけ辛いか共感してもらおうとしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "読書する人のことを思うと不安な気持ちです。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "不安な思いに寄り添い話を聞きたい心情です。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "作品を手にとることができる実店舗の本屋には、ネット書店にはない魅力があることをアピールしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手に理解してもらえて嬉しく思いますが今後の生活にも不安を感じます。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "手に取り確かめる事が出来なくなるのではと考えるだけで不安になる思いです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "自分も立ち読み派であることに触れながら、相手の意見への共感性を示そうとしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "自分も同じ気持ちで本屋がなくなってしまうことが心配です。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "行動に同感でき気持ちが理解できる事を伝えたいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の対応に感謝しつつ、実店舗の書店がなくなることへの危機感を改めて強調しました。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "自分の気持ちが伝わったことに喜びを感じ、本を手に取ることの良さを実感しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "理解してもらえた喜びと更なる共感を得たい思いです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "本屋での立ち読みにはネット書店の試し読みとは一線を画す楽しさがあることをアピールしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "本屋で実際に本を見ることの良さとネットの不便さを伝えました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "確かめたい行動が出来ない落胆する思いに共感して欲しい思いです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "ネット書店は便利な反面、過去の履歴から同じジャンルの本ばかりおすすめされる仕様になっている点を嘆きました。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "ネット購入の場合と比較しながら本屋の良さを改めて伝えたいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "不便さの別例をあげ、手に取れることの良さを再共感して欲しい思いです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の意見に賛同しつつ、実店舗の本屋で掘り出し物を探す楽しさをアピールしました。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の意見に納得しました。ネットより本屋で探すことの良さを面白く感じます。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "納得出来る部分に共感し良さを再確認できた思いです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の意見に強く賛同しながら、実店舗の書店が一つでも多く存続して欲しいという想いをアピールしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の言葉に驚き喜びも感じました。自分も掘り出し物を見つけられるように本屋さんを応援したいです。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "嬉しくなる表現に前向きに行動したい感覚です。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の提案に強く賛同しながら、実店舗の本屋を慈しむ気持ちをアピールしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手と同様に本屋さんにたくさん通いたいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "感化された思いです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

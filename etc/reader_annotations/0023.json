@@ -1,0 +1,281 @@
+{
+    "dialogue_id": 23,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分の知っている情報を相手に共有して、反応を見ようとしています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "同じ趣味を楽しめる仲間がいることに嬉しさを感じてます。相手にこの趣味の話を共有したいと思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "普段の行動を相手に知ってもらおうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "珍しい情報に興味を持っています。身近な人が関係する物を持っている状況を思い出して、好奇心が湧いています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "相手の趣味に少し驚きを感じています。兄が同じ趣味があることを思い出しています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分の趣味とは違うので関連した相手が興味を持ちそうな話をしようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "アナログレコードの良さを伝えて共感してほしいと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "アナログレコードの良さを相手に知ってもらいたいと思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分の知識からその良さを相手に伝えようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "アナログレコードの音の良さに共感して喜びを感じています。図書館で聴く曲に対して興味を持っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "自分もレコードの良さを感じています。相手がどんな音楽を楽しんでいるのか興味を持っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "過去の出来事を交えて相手の話への関心を示そうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "視覚的にも楽しめるという新しい視点からの情報共有で、さらに好奇心を刺激しようとしています。曲の情報も提供しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "聞くだけではなく視覚的にも楽しめることを共有したいです。自分の好きなアーティストも共有したいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "楽しみ方を交えて相手の質問に答えようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "真空管アンプで視覚的にも楽しめることに対して喜びを感じています。ビートルズの曲で多くの人と喜びを共有できるという広がりを想像しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "レコードの別の魅力を知れて嬉しいです。ビートルズの魅力があることにも共感しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手の話への関心を示して感想を述べようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "最近の曲も音質のいいレコードで聴きたいという願望を伝えています。新しい刺激を求めています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "新しい曲がレコードで出ないことに少しの怒りを感じています。古い曲だけでは不満があります。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分が感じている不満と要望を相手に共有しようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の意見に共感しています。さらにどんな曲をレコードで聴きたいか興味を持っています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "相手と同じ気持ちを感じています。相手の好きな曲を知りたい気持ちです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "感じている不満に共感を示して相手の考えを聞こうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分が聞いてみたいアーティストの名前を挙げて共有しています。注目度についても期待感を持っています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "相手に自分の好きなアーティストを共有したいです。将来的に価値と価格が上がることに少し不安を感じています。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "こんなものがあればいいという願望を相手に共有しようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "アーティストの好みが似ていて喜びを感じています。レコードの可能性に期待感を持っています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "同じアーティストが好きで嬉しいです。若い人にもレコードの良さがわかると感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分の興味と考えを交えて相手に共感を示そうとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

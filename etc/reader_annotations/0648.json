@@ -1,0 +1,280 @@
+{
+    "dialogue_id": 648,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "自分の現状の話を聞いてもらいたいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "信頼でき、安心しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "自分が恵まれた状況にあることをありがたく感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "相手の状況に驚きつつ、信頼できるならよかったと思っています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "話を聞き、大変だと感じています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手を心配しつつ、恵まれた状況にあることへの安心感を伝えようとしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "共感してもらえて嬉しいです。もっと話したいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "信頼でき、負担が軽くなって良かったと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手に同意を示し、自分の安心感をより詳しく伝えようとしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "相手が深刻な状況ではなくて良かったと思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "話を聞き、良かったと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "自分の意見を伝えつつ、相手がそのような恵まれた状況にあることへの安心感を伝えています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "共感してもらえるのがとても嬉しいです。これまでの自分の経験も聞いて欲しいと思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "良い方向に行ってくれることを望んでいます。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の意見に同意を示し、自分の実感を伝えることでよりそのありがたさを強調しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "相手の話に納得しています。言うとおりだと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "相手の話を聞き、共感しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の意見に同意して、自分の感覚も伝えることでより共感を強調しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "共感しています。AIの可能性についても考えはじめました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "AIになるのか興味を感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の意見に強く同意しつつも、今後の状況変化に対するわずかな不安も述べています。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "人との交流を重要視するならば、AIに関しては不安があります。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "ロボットは悲しいと感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の意見に共感を示し、予想される状況変化に対しても不安感を共有しています。",
+                    "emotions": [
+                        "喜び",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "AIに関しては自分は違う考えを持っていて、ポジティブです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "AIも親身に寄り添ってくれたので、活用して欲しいと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の感情に共感を示しつつ、自分の意外な体験から、より明るい方向へ進む可能性も期待しています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "確かにAIにも良いところがあると思います。将来に期待したいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "共感しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の意見に同意して、驚きの体験や今後への期待感も共有しています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                }
+            ]
+        }
+    ]
+}

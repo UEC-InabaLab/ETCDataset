@@ -1,0 +1,281 @@
+{
+    "dialogue_id": 440,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "最後の心温まるプレゼントをくれて、嬉しい気持ちになりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "ギター教室を退会することになっている生徒から、お別れの日に花束と手編みのアイテムを贈られ、寂しさと嬉しさが入り混じった気持ちです。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "自分が遭遇した嬉しい出来事を伝え、その感情を共有したいと思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "エピソードが素敵で、自分まで嬉しい気持ちになりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "生徒さんからの心のこもったプレゼントを贈られた話を聞いて感動すると同時に、それほど感謝されていた相手の講師としての資質に尊敬の気持ちを持っています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の喜びに共感し、その理由について詳しく説明することでより強調しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "別れは寂しいですが、成長が見れて嬉しかったです。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "ギターも上手く、小学生の頃からずっと見てきた生徒だったので、むしろ自分の方が感謝したい気持ちでしたし、プレゼントをいただいた時は涙が出るほど嬉しい気持ちになりました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "嬉しい感情をより詳しく説明し、更に深い共感を求めています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "大切な生徒さんとの別れは寂しいだろうし、話を聞いてあげたい気持ちになります。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "話を聞いていて本当に素晴らしい生徒さんなので、もう教室に来ないと思うと相手も寂しいのではないかと気遣うと同時に、他にどんな生徒がいるのか気になって、質問してみました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の状況に寂しさもあると伝えることでより深い共感を示し、慰めたい気持ちで質問しています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "たくさんの生徒さんに囲まれて嬉しい気持ちです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "子供から86歳の人まで様々な年代の生徒を8名教えてくると伝え、自分の教室に関心を示している相手の気持ちに応えようとしています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の質問に対し、詳しく答えようとしています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "それほど慕われていて、素敵な先生なのだろうと思います。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "受講生の中に86歳の人がいることに驚きながらも素晴らしいと思い、また優しく穏やかな相手の性格も相まって生徒たちも楽しみながら受講しているのではないかと想像するだけで、自分の気持ちも明るくなるのを感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の答えに驚きと感心を抱き、相手を喜ばせたい気持ちで前向きに評価しています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "年齢に関係なく挑戦する姿に勇気をもらいます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "いくつになっても新たなチャレンジを試みる86歳の受講生に心から尊敬の念を抱いており、そうした人と間近で接する機会を得られたことをありがたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "自分に与えられた環境に喜びを感じていることを伝えています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "そこまで音楽を楽しめているのは、先生のサポートも素晴らしいと思います。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "その86歳の人が楽しくギター教室に通っているのも、親切に教えてくれる講師がいるからだと思い、相手の人間性に敬意の念を持っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手を褒めることで、喜びの感情に強い共感を示そうとしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "生徒さんがいるから、自分も楽しむことができています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "教える自分としても、音楽を一緒に楽しんでくれる生徒の存在が支えになっていることをつくづく実感しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "自分の与えられた環境に喜びと感謝を感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "音楽を通じて、素敵なつながりがあることを聞けて嬉しい気持ちになりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "子弟の枠を超えて音楽を一緒に楽しんでいる教室の光景を想像し、素晴らしい環境の中で働く相手を好ましく感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手とその環境の素晴らしさを褒めることで、より強い共感を伝えようとしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

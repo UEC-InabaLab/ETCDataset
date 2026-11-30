@@ -1,0 +1,287 @@
+{
+    "dialogue_id": 11,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "先輩からゲームを返してもらえなくてイライラしていることを相手に分かってほしいと感じています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "貸した物を返さない相手に怒りを感じています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "いらいらする出来事を思い出して相手に共有しようとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の状況に共感しています。自分も同じようなことを多く経験していることを共有しようとしています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "相手の気持ちがわかります。自分も同じ様な経験があるので怒りがわかります。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手と同じような不快な出来事を交えて共感を示そうとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "同じ状況を分かってもらえて少し心が軽くなっています。同時に不安はぬぐいきれていません。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "共感します。返す気がないのではないかと不安になります。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "感じている不安をあげて共感を得ようとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "過去のことを思い出して、少し怒りを感じています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "同じ気持ちです。怒りが募って自分の選択に後悔しはじめています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分の考えをあげて相手に共感を示そうとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "同じような境遇になったことがある相手に、その時の対応方法を聞いていみたいと感じています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "相手がどのような対応をするのか気になっています。伝えることへの怖さも感じています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手がどのような行動をとるか気になったので聞いてみようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "はっきりと言えない状況を相手に共有しようとしています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "返してほしいと思っていますが、相手との関係があるので強くはいえないです。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "状況を考えて相手の質問に答えようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の言葉に自分の行動を決心するきっかけをもらって納得しています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "相手に自分の気持ちを伝えたほうが良いと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "相手の発言から感じたどう行動すべきかを伝えようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "人間関係たいして含みを持たせつつ、今度は誰かに対してではなく自分にイライラすることがあるという事実を共有しようとしています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "相手によって対応は変えたほうが良いと思っています。外食時にメニューをすぐ決めれない優柔不断な自分に怒りと嫌悪を感じています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "話を変えて別のいらいらするエピソードを相手に共有しようとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の話に共感しています。自分自身も自分に対してイライラすることがあるという事実を再確認しています。さらに相手と同じであることに対して少し嬉しさも感じています。",
+                    "emotions": [
+                        "喜び",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "相手の気持ちがわかります。自分も同じような経験と思いがあります。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "自分に感じる怒りをあげて相手に共感を示そうとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "優柔不断な自分を共有して、お互いに慰め合いたい気持ちになっています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "自分はじっくりメニューを決めてもいいと思っています。しかし相手がいると待たせる心配があり焦ってしまいます。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IE",
+                    "emotion_transcription": "焦る状況を思い出し、その経験談を相手と共有しようとしました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,283 @@
+{
+    "dialogue_id": 72,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IH",
+                    "emotion_transcription": "自分たちだけ取り残されたような悲しい気持ちを感じました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "自分は出かけないので、出かける友達が羨ましいです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分のつまらない状況に少し悲しみを抱いています。友達を羨ましく思ってしまう自分を少し責めています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IH",
+                    "emotion_transcription": "自分も同じ状況であると伝え共感を示し、質問することで会話を広げようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "自分も相手に共感しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分の状況も相手と同じであることを伝えて親近感を持たせています。羨ましく思う気持ちを理解して、友人の旅行の話を膨らまそうとしています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IH",
+                    "emotion_transcription": "自分がどこにも行く予定がないので、どんな場所でもとにかくうらやましいと感じました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "友人の行く場所には苦手さもありますが、やっぱり羨ましいです。羨ましく感じる自分に悔しさもあります。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "友人の楽しそうな状況をうらやむと同時に、自分の苦手なものも吐露しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IH",
+                    "emotion_transcription": "相手の好みに合わせたいと思い、さぐりをいれました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "自分も羨ましさはありますが、それ以外の楽しみ方もあると思っています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "沖縄に対するプラスのイメージを共有したいと感じています。さらに、ゆっくりすることの幸せにも共感を得たいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IH",
+                    "emotion_transcription": "いい面を思い出し、状況をポジティブにとらえようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "いつも通りには寂しさもありますが、ゆっくりする良さもあるとは感じています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手のあたたかい言葉に心がほっこりしています。プラス思考になりつつあります。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IH",
+                    "emotion_transcription": "相手の状況にメリットがあることを伝えるとともに、話題を変えて会話を続けようと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "休みの良さにも共感してもらえて良かったです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "さらにメリットをしめして明るい気持ちを作ろうとしています。相手の趣味にも興味を持っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IH",
+                    "emotion_transcription": "状況に少し悲観しながらも、身の回りにある小さな楽しみを思い出しています。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "旅行に行かないことに納得しようとしています。他にささやかに楽しんでいることもあります。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "現実的に対応しなければならないことを努力していることを素直に話そうとしています。趣味とまではいかないけど、自分の好きな時間について共有したいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IH",
+                    "emotion_transcription": "相手の状況を推察し慰めつつ、どんなドラマが好きなのか知りたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "子供のいる大変さに共感します。同じ趣味があって少し嬉しいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の境遇を思いやっています。さらに共通の好みを見つけて喜びを感じ、話を掘り下げたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IH",
+                    "emotion_transcription": "少し気恥しい感じがしたけど思い切って好みを伝えようと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "好きなものの話ができてうれしいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "ドラマについては相手の望むような答えが出来ていないかもしれないと感じつつ、他の音楽の話題にも広げたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IH",
+                    "emotion_transcription": "自分もこの機会にチェックしてみようと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IB",
+                    "emotion_transcription": "意外な話が聞けたり、好きなものの話ができて良かったです。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の発話に同調しつつ、提案してくれたドラマに興味を持っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

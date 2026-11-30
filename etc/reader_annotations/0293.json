@@ -1,0 +1,285 @@
+{
+    "dialogue_id": 293,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "自分はどうして自由に過ごせないのだろうと悲しくなります。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "心の中で、自分もあんな風に過ごしたいといった思いが芽生えて来る状態でした。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "遊んでいる人の様子を見て、自分も楽しくなっているが羨ましい気持ちがある。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "相手は自分と同じ境遇にあるようで、とても親近感を感じます。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "混雑の大変さを理解しつつ、連休を楽しめる人たちへのあこがれが心に残る状態でした。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "どこも混雑しているが、楽しんでいることは嬉しいと思っている。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "具体的にどのような場面で羨望の気持ちが強くなるかを相手に示して、より強い共感を得たいです。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は同じように自由に出かけられないといった思いが心に残っていて、少し切ない気持ちになっている状態でした。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "テレビニュースでいいところに行っている人を見て、自分も行ければという気持ちがある。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "本当はどのような場所でも旅行に行くことができればうれしいですが、あえてマイナスな面を強調して羨ましさを紛らわせたいです。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は気軽に旅行に出かけることができないといった思いが心に残っていて、少し複雑で寂しい気持ちになっている状態でした。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "大阪万博は行けないのではないかと思っており、行ける人を羨ましがっている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "相手は、外出先によってはいいことばかりではないのだということを強調することで自分の気持ちを和らげてくれようとしていると思います。その気持ちに応えるためにも、共感する言葉が必要だと感じます。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "混雑への警戒や負担感などがあって、楽しむ前に気持ち的に疲れてしまうかもしれない、少しネガティブで慎重な気持ちになりました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "混雑していることを知って驚き、行くだけで疲れそうだと感じている。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "困難な理由をさらに重ねることで、楽しい旅行に出かけられない厳しい環境にあることに共感してもらいたいです。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "楽しそうなイベントに参加することができないもどかしさ、費用面で踏み切れない悩ましさなどが重なってしまい、少し落ち込んだ気持ちになりました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "関東に居るので、関西の旅行先は行けないのかなという気持ちになっている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "少しは相手の気持ちを和らげられるように、出来ることを聞いてみたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "相手との会話を広げたい、このような気持ちがあったので、前向きで穏やかな好奇心から質問をしている状態でした。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "関東ではどこがいいのか聞きたいと思っている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "なるべく満足感の高い観光地を案内して相手に満足してもらいたいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "箱根や軽井沢など、季節的にも過ごしやすいですし、無難で喜ばれそうだと思い、落ち着いた前向きさで答えている心境でした。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "箱根や軽井沢のような観光地がおすすめだと伝えたい。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "相手の提案に何らかの前向きな反応が必要だと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "それでもいつかは行って見たい、前向きな思いがあって、憧れと好奇心が混在した穏やかな気持ちで会話している状態でした。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "まだ行ったことがないものの、行きたい観光地であることを好意的に思っている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "自分の提案に共感してもらえてうれしいので、より具体的なコンテンツについても教えてあげたいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分自身もその場所の魅力を把握しているので、自信を持ちおすすめできる、明るく弾んだ心境でした。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "行ってみてほしいと伝えて、おすすめしている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,289 @@
+{
+    "dialogue_id": 641,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "保護猫カフェに行った時に、野良猫たちを取り巻く過酷な現状に強いショックを受けたことを分かってもらおうとしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "保護猫と触れ合ってかわいい猫が辛い環境にいること、それを知って悲しい気持ちになったことを相手に共有したいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "愛おしく思う気持ちとかわいそうという気持ちが混在する心情です。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "保護猫カフェに関する質問を通して、相手の話題への関心を示そうとしました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "そういう店があることを知って少し驚いています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "新しい知識が得られ気になる心境です。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "自分の暮らす港町は猫の多い土地柄なので、処分対象になる野良猫を一匹でも減らすために保護猫カフェが多く設立されていることを説明しました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "その場所に野良猫と猫好きが多く、保護猫カフェが多い現状を共有したいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "地域特有の状況を伝えたい心情です。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "保護猫カフェで生活しているネコたちの境遇を尋ねることで、さらに話題を広げようとしました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "保護猫カフェにいる猫がそこにくるまで、どういった環境にいたのか知りたいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "状況を理解し詳しく聞きたい思いです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "保護猫カフェにいる猫たちの中には、飼い主の身勝手な理由で引き取られてきた可哀想な子もいる現状を分かってもらおうとしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "野良猫だけではなく、人間の勝手な事情で保護猫になることがあるという現状を相手に共有したいです。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "様々なケースが有る事を知ってもらいたい思いです。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "一度預かった命を勝手な理由で飼育放棄した無責任な飼い主たちへの不快感を示しました。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "人間が動物を飼うならちゃんと責任を持って欲しい気持ちです。その気持ちを相手にも共感してほしいです。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "人の身勝手さが伝わり腹立たしい思いです。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "自分の住んでいる賃貸物件ではペットを飼えないので、保護猫カフェに通って現地のネコたちをサポートする意思があることをアピールしました。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "相手の発言に共感しています。保護猫カフェは触れ合うだけではなく、支援もできるから通い続けたいという気持ちを相手にも知ってほしいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "したくてもできない事でも出来る事を探して実行している思いを伝えたいです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "保護猫たちとの良好な関係性を強調しながら、相手の心優しい人柄を称賛しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "相手がやさしい人間だと感じています。猫もそれに気づいているということを相手に共有したいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "行動を奮い起こさせる思いやりの心を褒めたい重いです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の言葉に感謝しながら、保護猫たちをサポートし続けていく意思をさらに強めました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "褒められて温かい気持ちになりました。これからも変わらずに猫に関わっていきたいという気持ちです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "気持を理解してもらえて更に頑張ろうと思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "野良猫たちの置かれているシビアな現状を知る切っ掛けを作ってくれた相手に感謝の想いを伝えました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "猫の現状を教えてくれた相手に感謝しています。その感謝を伝えたい気持ちです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "新しい知識を得て思いを巡らせることが出来た事に感謝したい思いです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

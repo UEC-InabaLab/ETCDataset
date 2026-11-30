@@ -1,0 +1,298 @@
+{
+    "dialogue_id": 462,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "近所で頻発している盗難事件への不安な気持ちを共感してもらおうとしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "身近な場所で窃盗事件が相次いでいることに、強い不安と憤りを感じています。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "洗濯物が盗まれてしまう被害に怖さを覚えている。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の気持ちに寄り添いつつ、一日も早い事件解決への期待感をアピールしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の恐怖心に共感し、犯人への憤りとともに、自分の周辺でも起こるのではないかという不安を抱いています。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "最近の事件が多すぎることに怖さを覚えている。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "自分も盗難被害に遭った点を強調しながら、犯人への怒りの気持ちをさらに共感してもらおうとしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "怒り",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "過去に自分が遭った被害を相手に伝え、今も近くに犯人がいるのではないかという不気味さに怯えています。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "実体験を説明して、同じ人が犯人ではないかと疑っている。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の発言への驚きを示しつつ、事態悪化を防ぐためのアイデアを提案しました。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手が過去に遭った被害に強い衝撃を受け、激しい嫌悪と恐怖を感じています。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "犯人に対して嫌悪感があることと、怖さを覚えている。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "一被害者として、犯人に怒りと恐怖の感情を抱いている現状を分かってもらおうとしました。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "被害を受けた時は憤りの気持ちが強かったものの、今は恐怖心の方が勝っていることを相手に伝えようとしました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "当時の気持ちを伝えて、今も怖い状況であると説明している。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の発言に共感しつつ、犯人が身近な人である可能性への不安をアピールしました。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の恐怖心に寄り添い、犯人が身近にもいるかもしれないという、不気味な状況に恐怖を募らせています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "犯人が知り合いだった場合の気持ちが怖さを強くしている。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "被害状況を説明しながら、犯人の大胆な行動への驚きをアピールしました。",
+                    "emotions": [
+                        "怒り",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "人目のある日中に平然と犯行が行われている事実に衝撃を受けました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "日中に盗みをしていることに驚いており、なぜなのかという気持ちもある。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の発言への驚きを示しつつ、大胆不敵な犯人への怒りの心情をアピールしました。",
+                    "emotions": [
+                        "怒り",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "犯人の異常さに疑問を感じながらも、非常識な犯人に憤りを感じています。",
+                    "emotions": [
+                        "怒り",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "なぜこのようなことをしているのか不安と疑問がある。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "窃盗犯に怯えるだけでなく、警察と協力して立ち向かう意思がある点をアピールしました。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "犯人の異常さに怒りがだんだんと強くなり、対処法について考えました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "今度は警察に相談して解決しようと思っている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の発言に賛同しながら、一日も早い事件解決への期待感を示しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の決断を支持し、一刻も早く犯人が捕まるように祈りました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "早く解決してほしいと強く願っている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

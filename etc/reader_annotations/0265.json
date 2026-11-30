@@ -1,0 +1,278 @@
+{
+    "dialogue_id": 265,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "学生の頃の眠っていた記憶が懐かしくもあり、嬉しくもなったので誰かに言いたくてたまらなくなりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "当時の母校での思い出を振り返り、温かく満たされた気持ちになっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手に自分の経験したことを共有したいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "相手がとても嬉しそうだったので、詳しい話をきいてみたくなりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の思い出に親しみを感じ、興味を持っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手の話題に関心を持ちました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "自分の思い出のまま変わっていなかったことが珍しいことなのか確認したく、相手の意見をもらいたと思いました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "母校の変わらぬ姿に驚き、嬉しくなって相手の母校のことも気になっています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "興味を持ってもらえてうれしいです。相手のことも知りたいと思いました。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "自分の場合は懐かしさを感じたことはなく、むしろ変わり果てた校舎にびっくりしたことを伝えたかったです。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "変わってしまった母校の姿を思い出し、時の流れに不思議な感覚になっています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "質問を受けて、回答を示そうと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "最近若者の間で使われるエモいという言葉の意味と使うタイミングを知りたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自分が抱いている感情にしっくりくる表現を探しつつ、相手に共感を求めています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "関心を持ってもらえた話題をもっと広げたいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "自分もエモいという言葉を知らないため、エモーションの意味から懐かしさも当てはまるのではないかと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の状況に合う言葉を一緒に考えつつ、相手に優しく寄り添っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "質問をされたことに、自分なりの考えを伝えたいと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "ずっとエモいという言葉が気になっていて、誰かに聞いてみたくなったのですが、逆に相手に迷惑をかけた感じになって申し訳なく思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "言葉の意味をうまく理解出来ないことに気まずさを感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手の反応を受けて、不快に思われていないか心配になりました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "流行り言葉を理解していない自分が悲しくなってきたので、言い訳じみた回答をしてしまいました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の気遣いをフォローし、自分の思い出を振り返って温かい気持ちになっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "誤解を解いて、共感できる部分もあることを知ってもらいたいです。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "相手も自分と同じ境遇であることが分かって安心しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の優しさにホッとし、時代の変化の早さに戸惑いを感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手の反応が快いもので安心しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "流行り言葉についていくことが大切とは思わないので、自分の考えをはっきり伝えたかったです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手に優しく寄り添い、相手を励ましています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手の意見に同調しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

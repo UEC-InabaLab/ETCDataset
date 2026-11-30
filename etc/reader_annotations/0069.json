@@ -1,0 +1,275 @@
+{
+    "dialogue_id": 69,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "期待が外れて非常に残念に感じている",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "悔やしい気持ちを聞いてもらいたいです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "期待外れに落胆しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "期待が大きすぎたことをいさめる感情",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "相手に冷静になってもらいたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "期待を掛け過ぎたのではと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "失敗を次の糧にしようとする気持ちを感じる",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "相手の冷ややかな対応に少しイラッとしました。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "少し気恥ずかしい感覚です。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "会話にあまり興味はなさそうであるが、相手の気持ちを汲み取り、共感をしめそうとしている",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "引き続き冷静に対応しようと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "確率は上がるはずだと思えます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "くじに依存傾向があることは自分でも感じており、やめたほうがいいかなという思いを感じる",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "よく考えたら納得できました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "出費が増える分期待が外れた時の落胆度が大きいと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "相手を完全に否定するのは気が引けるので、間接的な表現で相手を築けないようにしたいという感情",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "相手のガッカリ感を少しでも減らしたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "難しい選択になりそうだと思えています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "あきらめきれない感情",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "納得はしましたが、まだどこか引っかかるところがありました。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "期待を叶えるには出費は不可欠で悩ましいと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "よくないことへの依存を感じつつ、相手を傷つけないよう配慮をしようという感情",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "正解は無いので、考え方しだいだと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "気持が理解できる思いです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "共感してもらえたといううれしい感情と共に、今後の活路を見出したという肯定的な感情",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "話を聞いてもらえてスッとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "諦めたくない希望として継続したい心境です。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "相手が自分との会話で喜んでくれたことに嬉しさを感じている",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "前向きな話ができて良かったです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DP",
+                    "emotion_transcription": "感化された思いがしています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

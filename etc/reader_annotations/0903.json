@@ -1,0 +1,290 @@
+{
+    "dialogue_id": 903,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "野球をしていて驚くほどうまくいかず落ち込んでいます。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "その時の状態に悲しんでいます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分の趣味で起こった悲しい出来事を相手に共有したいと感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手が草野球をしていることに驚きました。ピッチャーをしているだけでも尊敬したい気持ちです。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "相手のことをすごいなと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の様子から、相手を慰めたいと思い、褒めて少しでも気持ちが明るくなってほしいと思っています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手に褒めてもらえました。野球歴を話しつつ、落ち込んでいることを伝えました。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "自信を失い、悲しんでいます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分の状況を相手に説明して、聴いてくれる相手に心境を吐露したいと思っています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手が長く野球をしていることが分かりました。相手の気持ちに寄り添いながら、元気を取り戻してもらいたいです。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "慰めたい気持ちと、話を聞き、悲しみを感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手のひたむきさを褒めたいと感じています。さらに心境を察して慰めたいと感じています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "打たれてしまった理由が思い当たりました。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "コンディションが悪く悲しんでいます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の言葉に納得しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "悪い日もあればいい日もあります。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "慰めたいと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手に同調して少しでも心を和らげたいと感じています。話を明るい方向に持っていきたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の言葉で少し元気になりました。次回は良いプレイができることを願います。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "次は良くなって欲しいと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "相手の質問から、前向きな気持ちに変わりつつあり、願望を相手に伝えたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "良いプレイが出来た日は気持ちも前向きになりそうです。普段の練習の様子も気になりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "相手のことを慰めたいと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "いいイメージをさらに膨らませたいと感じています。相手の状況を詳しい状況を知りたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "普段の練習の様子を伝えます。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "協力してもらえることに、嬉しいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "自分の努力を相手に分かってもらいたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "仕事が終わってからも練習していることに驚くと共に尊敬したい気持ちです。次回の健闘を祈ります。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "HS",
+                    "emotion_transcription": "すごいことと、次は良くなるよう願っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DO",
+                    "emotion_transcription": "頑張っている相手を褒めたいと感じています。さらに相手を応援したいと感じています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                }
+            ]
+        }
+    ]
+}

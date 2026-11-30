@@ -1,0 +1,275 @@
+{
+    "dialogue_id": 896,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "嬉しい気持ちを共有しようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "物価高で、外食も思うように利用しづらい状況の中、リーズナブルな価格で食事を提供してくれる飲食店をありがたいと感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "生活を楽にしてくれるサービスに出会えて嬉しくなっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "とても共感できました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手の意見に共感し、無料サービスもある飲食店の存在をありがたいと思いつつ、こうした話題を持ち出してきた相手が外食をする機会が多いのか、興味を持っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "相手の話から、普段の暮らしに興味が湧いています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "話に食いついてくれて良かったです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "かつてはよく外食をしていたけれど、節約のために週に1、2回にまで回数を減らし、今では自炊中心であることを伝え、質問してきた相手の関心に応えようとしています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "自分の最近の暮らしぶりを思い出しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "自分の気持ちも共感してほしくなりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "自分にもお気に入りのランチがあることを伝えたうえ、週に1度は外食している相手を羨ましいと感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "パン食べ放題サービスを利用する時の満足感を思い出しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "謙虚になろうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手のお気に入りのランチも美味しそうでコスパが良さそうだと感想を述べ、自分が利用するのは低価格の飲食店ばかりであると伝え、相手が思うほど贅沢をしている訳ではないと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "安い外食が多い自分を思って、少し悲しい気持ちです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "共感するところが多いと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "子供がいることもあり、自分も外食する時はリーズナブルな店が中心だと伝え、相手に共感しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "子供が生まれてからの外食スタイルの変化を思い出しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "どこまで感覚が似ているのか気になりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "リーズナブルなお店でも、それなりの価格のするメニューもあり、多く注文し過ぎると思わぬ出費になることもあると、冷静に気を引き締めています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "節約になりそうで実際はなかなか難しい事に悲しみを覚えています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "共感できることばかりで嬉しいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "飲食店に限らず、一見リーズナブルなお店でも、意外と高くつくことがあると思っており、相手に共感しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "かつて100円だったものが今は100円でなくなってしまった事に悲しみを感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "嬉しさも共有したくなりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "物価高の中、それでも100円ショップのように低価格帯の商品を中心に品ぞろえをしているお店があるのは、心強いし、助かると感じています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "価格上昇を抑えてくれる企業努力に、感謝を覚えています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HT",
+                    "emotion_transcription": "ちょっと悲しくなりました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "商品が値上がりしても、それと同時に所得も増えれば、家計への負担も増えずに済む訳なので、もう少し何とかならないのか、期待する気持ちともどかしい気持ちでいます。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "HX",
+                    "emotion_transcription": "物価と賃金の上昇速度の差に不満を覚えています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        }
+    ]
+}

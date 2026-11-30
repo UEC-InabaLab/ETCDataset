@@ -1,0 +1,279 @@
+{
+    "dialogue_id": 587,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "どうしてこんなに違いがあるのかなと、仕方がないことなのに、悲しくなっています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "自分の大変さや苦労を共感してほしいと思いました",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "母の介護の大変さを抱える中で、友人の母の元気な様子を羨ましく思い、自分の境遇へのやり切れなさを感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "人が同じように年を重ねられないって、残酷だなと思っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手の置かれた状況に共感を示しつつ、年齢のせいだから大変なのはあなただけでないと慰めたいと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の大変な状況を理解し、肯定することで、少しでも相手の心を軽くしたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "こう考えると、人生で、自分の自由な時間なんて、限りがあるなと、悲しくなっています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "年齢によるという部分は同意です。でも急に大変になってしまった状況がツライという気持ちを分かってほしいと思いました",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "母の元気だった頃と現在を比較し、現状の苦しさを理解してほしいと思いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "介護に疲れてしまっているのか、気になっています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "大変さがわからなかったので、具体的に聞いてみたいと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の大変さに、現在の状況を心配し、より詳しく状況を知ることで、相手に寄り添おうとしました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "正直、どうして自分はこんな毎日なのかなと、悲しくなっています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "関心をもってもらえたので少しホッとしました。今の状況を思い出して答えました",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "デイケアを利用したいものの、現在の介護状況に不満や不安を感じています。",
+                    "emotions": [
+                        "恐怖",
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "大変そうで、なんて声をかけていいか分からないし、どう言っても、不正解な気がしています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "自宅ケアは大変に前面肯定示したいと思いました。大変という気持ちがわかった気がします",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の介護の負担の大きさに同情し、相手の努力を称えています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "手を貸してくれる人がいるだけ、まだ幸せなんだろうなと、自分で自分を奮い立たせています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手の共感を受け、客観的に状況を考えました。一人で介護しているわけではないことを伝えなければと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "弟の協力への感謝と、それによる精神的な救いを共有しようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "やっぱり、兄弟で意見が違ったり、介護をする人・しない人が分かれたり、一筋縄にはいかないんだなと、怖くなっています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "兄弟が手伝ってくれることを聞いてよかったと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "協力し合える関係を称賛し、良好な絆を素晴らしいと羨む気持ちを伝えようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "気遣いの言葉をくれるのは有難いけど、所詮、在宅介護をしたことがない人に、私のつらさなんて分からないよねと思っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "兄弟との関係を褒めてもらえてうれしく思いました。他に頼れる人はいないということもついでに伝えたいと思いました",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手に感謝しつつも、介護の現実に苛立つ本音や、自分たち兄弟がやるしかないという覚悟を伝えたかったです。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "本当になんて言葉をかけるが正解なのか、言葉につまってしまって、つらいです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HY",
+                    "emotion_transcription": "相手の介護に臨む覚悟に共感し、肯定したいと思いました",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の覚悟と苦労に寄り添い、後悔のない介護をしてほしいと願いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,277 @@
+{
+    "dialogue_id": 942,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "この失礼な話に、一緒に怒ってほしくて話しています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "嫌悪感を覚える出来事を相手に伝えたいです。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "上司からの自分の評価が気になって、相手に詳しく聞いてみました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "私も経験があるし、どんな人なのか、ネガティブ案件だけど、聞いてみたいです。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "話を聞いて自分が怒りを感じつつ、どのような状況か詳しく聞きたいです。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "パワハラに発展しているかもしれないと不安になり詳しいことを聞いてみました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "話を聞いてくれてありがたいけれど、思い出して、イライラしています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "当時の状況を説明し、驚きを感じています。この気持ちを理解してもらいたいです。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "自分の性格の悪さではなく、上司の勘違いがあることを主張したかったです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "本当にどこにでも、想像力のない役職者っているよねと、共感しています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の辛い気持ちに寄り添い、苦痛を分かち合いたいです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "上司といえど、言動に注意しない人間に怒りを覚えました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "話を聞いてくれて嬉しいけど、あの上司の件は、やっぱり腹が立つなと、イライラしています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "自分の気持ちを受け止めてもらい嬉しく感じます。理不尽な状況をさらに伝えたいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "相手が誤解しているのではと感じたので、説明を加えました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "アホな上司は、何を勘違いしたのか、興味本位だけど、聞いてみたくなっています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手が経験したことを詳しく知りたいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "相手は何を困っているのか分からないので、少し詳しく聞いてみたくなりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "上手く説明するのが難しいけど、やっぱり腹が立つなと、怒りが再燃しています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "当時の状況を思い出し不満に感じています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "相手のせいなのか、自分に否があるのか不安な気持ちでした。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "興味があるとはいえ、ちょっとつっこみすぎかなと、反省しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の経験と気持ちを受け止めました。その後の様子も尋ねます。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "上司と相手の間に何かがあったのではないかと不安になりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "一番の心の傷を話してしまって、ここまで話さなくてよかったかなと、後悔しています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "その後の結果を話しました。当時を思い出すと人と安心できる関係を築くことに不安を感じます。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "相手から何か嫌なことを言われたことよりも、人への信頼について考えさせられる思いでした。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "よかったって言い方はまずかったな、心の傷になってるだろうしと、自分の言葉の選び方を反省しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "BB",
+                    "emotion_transcription": "相手の考えがよく分かります。そんな中で嫌な上司が退職したことには安心しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "相手が上司に悩んでいることではなく、人の信頼という誰でも感じる悩みであることが分かって安心しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

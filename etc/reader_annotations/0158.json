@@ -1,0 +1,293 @@
+{
+    "dialogue_id": 158,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "恐怖を感じ体験を聞いてほしいです。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "かけたはずのブースの内鍵がいつの間にか解除されていて、外側に謎の人影が見えた時の恐怖体験を共有しようとしました。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "恐ろしい体験をした話を聞いてもらいたいと思っています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "想像してとても恐怖を感じ、詳しい状況を質問しました。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "その場の状況を詳しく深堀りすることで、相手の話題への関心の強さを示そうとしました。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手に共感しつつ、話の続きが気になって質問しています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手の質問に答えました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "第三者が勝手にブースの内鍵を解除して入ろうとしてきた怖さをアピールしました。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の質問に答えつつ、当時の恐怖心を思い出しています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手の話がとても気になります。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "侵入者の詳細を尋ねることで、さらに話題を広げようとしました。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "話の先が気になり、質問しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手の質問に答えました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "作業服を着た見知らぬ男性がブースの中にいきなり入ってきた怖さをアピールしました。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の質問に、恐怖心を思い出しながら状況を説明しています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手の状況を想像して余計に怖くなりました。その後が気になり質問しました。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の心情に寄り添いながら、質問を通してさらに話題を広げようとしました。",
+                    "emotions": [
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の恐怖感に共感し、話の続きが気になって質問しています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手からの質問に答えました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "ブースに入ってきた男性がすぐに退出してくれてホッとした心境を打ち明けました。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "意外な気持ちと安心感を思い出しながら、説明しています。",
+                    "emotions": [
+                        "喜び",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手の無事に安堵し、当時の相手の気持ちについて質問しました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "その場の状況をさらに深堀りすることで、相手への共感性を高めようとしました。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手に共感しつつ、当時の感情が気になり質問しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "当時の気持ちを思い出して、答えました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "侵入者が何もせずにその場から去ってくれて、心の底から安堵した気持ちをアピールしました。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "当時の安心感を思い出しながら、質問に答えています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "聞いている自分もとても恐怖を感じました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の感想に強く同意しながら、恐怖体験への共感性を示しました。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の安心感に共感しつつ、それまでの不安感を思い出しています。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖"
+                    ]
+                }
+            ]
+        }
+    ]
+}

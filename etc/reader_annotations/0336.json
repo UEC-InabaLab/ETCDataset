@@ -1,0 +1,286 @@
+{
+    "dialogue_id": 336,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "子供の成長を直接見られないのはとても寂しさを感じ、想像すると今から不安です。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "子供と離れて暮らす寂しさを聞いてもらいたいです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "子どもと離れ離れになることへの切なさを感じ、自分が抱える家庭の悩みを受け止めてほしいと思っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "相手の気持ちが理解できるので同情心がわきました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に同情し、詳しい話を聞こうと思いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の寂しさに共感しつつ、会話を深めるために具体的な状況に関心を示しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "三か月に一度しか顔を見られない事が不満で、会える事は嬉しいですがそれ以上に終わるのを考えて不安になってしまいます。",
+                    "emotions": [
+                        "喜び",
+                        "恐怖",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "転勤の詳細を伝えて、帰国時に喜べない寂しさを伝えました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "また離れ離れになる状況への切なさを感じ、本来帰国するのは嬉しいはずなのに、喜べない複雑な心境です。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "相手の事が心配なので、解決の糸口を探るためにとりあえず質問で会話をふくらませようとしました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に同情し、転勤先での環境について質問しました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の抱える切なさに共感しつつ、話題を変えることで相手の切ない気持ちを和らげようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "現地のネガティブ面を多く思い出してしまい、不満と嫌悪感におそわれています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "転勤先の環境について、住むのに不向きで、イライラすることもあると伝えました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "現地の過酷さと、それに伴うストレスを率直に伝えることで、現在の生活に対する不満を理解してもらおうとしました。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "暑さに対する若干の嫌悪はあれど、相手への心配の方が勝っており、さらに質問を続ける事にしました。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手の環境を想像して、不快を感じました。次の転勤先について質問しました。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の過酷な環境に嫌悪感を感じつつも相手の不満に寄り添いながら、今後の先行きに対して関心を持っています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "子供の事を考えると悲しくなり、想像しただけでも一年間は長く、怖くなります。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手の質問に返答し、また寂しくなることを伝えました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "新たな転勤先が決まったことによる先行きの不安と、また子供と離れなければならない寂しさを強く感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "相手の気持ちにとても同情し、自分も同じように心配な気持ちになりました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "次の転勤先について想像し、同情しました。お子さんのことが気になりました。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の家族について尋ねることで、相手の心境に寄り添おうとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "子供を悲しませる事、子供と一緒にいられない事の両方が悲しく、不幸な気持ちになります。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "今の年齢では子供は理解できず、余計に寂しくさせているので、悲しいです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "子どもとの別れ際の悲しさと、親として引き裂かれるような心境を相手に伝えることで、孤独を受け止めてもらいたいと思っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IC",
+                    "emotion_transcription": "相手の心配に共感し、何とか乗り切ってほしいため具体的な方法を勧めました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に同情し、何とか励まそうと思いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "今の時間を大切にするよう励ますことで、相手の不安を和らげ、応援したいと思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

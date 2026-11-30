@@ -1,0 +1,282 @@
+{
+    "dialogue_id": 919,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "路上で子供を叱っている母親の姿に強いショックを受けたことを分かってもらおうとしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "子供を叱りつけている母親を目撃し、赤の他人とはいえ、もっと優しく諭してあげればいいのにと感じています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は子供への厳しい𠮟り方を見て胸が痛み、もっと思いやりを持ち接して欲しいと感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の発言に同意しつつも、路上で叱らざるを得なかった母親の立場にも理解を示しました。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "母親が子供を激しく叱っていた様子を想像し嫌悪感を示しています。それほど母親に余裕がなかったのではなかと推測しています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は状況の厳しさを想像しつつ、母親の行動に疑問を抱いて、背景にある事情を探ろうとしています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の意見に賛同しつつも、母親は子供のためにもう少し叱り方を配慮すべきだったという持論を展開しました。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "母親の叱り方が強烈過ぎて子供にとっては意味のないことになるのではないかと感じています。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は母親の激しい叱り方に強い違和感を覚えて、子どもが怯えて理解できない様子を心配しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "その場の光景を想像しながら、母子のその後の関係性への憂慮を示しました。",
+                    "emotions": [
+                        "悲しみ",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "その様子を見る側の気持ちと母親と子供の気持ちに寄り添っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は母親と子供の様子を思い返して、状況の深刻さを案じながら不安な気持ちで話をしています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の発言に同意しながら、母子のその後の暮らしに思いを馳せました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "自分も相手と同じように親子のことが気になっています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は母親と子供の様子が頭から離れず、帰宅した後も不安と心配が続いていると感じています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の発言に同意しつつ、思い詰めた母親が凶行に及んでしまわないか憂慮しました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "悲しい事件が続くのでその親子のことも心配しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は事件の多さに不安を覚えて、母親の行動の背景を思いながら周囲の安全を案じています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の意見に賛同しつつ、例の母親が日頃から子供を虐待しているのではないかという懸念をアピールしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "子供が虐待されているニュースなどを聞いていたので、この親子のことも不安に感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は虐待のニュースを思い出して、同じような事態が起こらないか不安を抱きながら話をしています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "最悪の事態を避けるためにも、子育てに悩んでいる親がいたらもう少し周りもサポートすべきだという持論を展開しました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "できるだけ声掛けをして母親に冷静さを取り戻させたいと感じています。しかし、その難しさも感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は母親と子供の状況を思い、介入できればと考えつつも、困難さを感じて複雑な気持ちになっています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "精神的に追い詰められていると周りの声が聞こえなくなってしまうことに触れながら、子育て支援の難しさを強調しました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "相手の立場を考えるとその行動力は難しく感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は助けたい気持ちがありつつ、声をかける難しさを感じて慎重な気持ちでいます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の意見に賛同しつつも、苦労している親を支援しづらい世の中への悲哀をアピールしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FU",
+                    "emotion_transcription": "自分から手を差し伸べることを毛嫌いされることを落ち込んでいます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分は助けたい気持ちが否定されてしまう現状に寂しさを覚えて、世の中の風潮を悲しく感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        }
+    ]
+}

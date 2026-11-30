@@ -1,0 +1,289 @@
+{
+    "dialogue_id": 722,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "頭の中ではわかっていても、待たされるとすごくイライラします。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "状況を振り返っていらいらした気持ちが蘇ってきました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "みんなは、こういう状況でイライラするのかな、自分が短気なのかな、とちょっと知りたくなっています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "相手の気持ちに共感しています。自分も同じ気持ちになることがよくあります。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手の気持ちを理解し、同調しました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "結構、自分もそうだな、余裕がないなと、気分が落ちています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "短気なのは自分だけではないと安心しています。行動が遅い人が悪いとも感じています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "気持ちを分かってもらえてうれしく思っています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "でも、やっぱり、動作が緩慢な方に非があるなと思い、ちょっと憤っています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "早く動けなさそうな人ならなんとか我慢できます。しかし無駄なことをしていて遅い人にはキレそうになります。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手の話しを受けて、同じ気持ちであることを伝えています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "イライラも、理由によりけりだなあと思いつつ、やっぱりイライラするなあと思っています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "すごく共感しています。無駄に遅い人がいたら怒鳴りたい気持ちでいっぱいです。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手により深く自分の気持ちを理解してもらえたことで、話しを広げようと思いました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "やっぱり自分に非はないな、マナーが悪い人に非があるんだな、と自信を持てました。",
+                    "emotions": [
+                        "喜び",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "相手にすごく共感しています。遅いだけではなく、事故にもつながったり、すごく迷惑だと感じています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手に話しに深く同調しています。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "楽しい話題ではないけど、意見が合うなあと、ちょっと嬉しくなっています。",
+                    "emotions": [
+                        "喜び",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "その通りだと共感しています。最低でも普通の速度で走れと思っています。相手のいらいらする話も聞いてみたいと感じました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "自分と同じような経験を、相手にも尋ねたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "楽しい話題ではないけど、イライラするのも人間らしいかな、という気持ちもあります。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "電車が遅れるのは仕方がないですが、イライラはどうしてもしてしまいます。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "質問に回答できる経験を、冷静に振り返っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "こう考えると、日常で、結構イライラしてて、嫌になるなあと思っています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "相手のイライラする気持ちに共感しています。迷惑をかけないでほしいと感じています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "相手が感じたことを想像し、理解を示しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "世の中、生活していると、結構イライラが発生するなと、少し憤っています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "穏やかにイライラせずに暮らしたいです。でもそれが実現するのは難しいと感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FN",
+                    "emotion_transcription": "状況を振り返って、やるせなさを感じました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "EQ",
+                    "emotion_transcription": "もうイライラせずに、穏やかに暮らしたいなと、またイライラしています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                }
+            ]
+        }
+    ]
+}

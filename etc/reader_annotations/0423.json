@@ -1,0 +1,282 @@
+{
+    "dialogue_id": 423,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "便利なはずのスマホなのにうまく操作できず便利さが台無しになっていることを分かってほしいです。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "早く慣れたいのに、うまく取り扱うことができない譲許yが続いてしまい、ストレスが蓄積されている状態でした。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "スマホを購入したものの、自分通りに行かなくてイライラ感が強い。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "確かに機種やOSによっては操作方法も全く違うので、自分の経験も共有したいです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分自身も同じように操作が苦手なので、相手のストレスを理解できる安心感や共感が中心にある状態でした。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "自分も苦手であることを伝えている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "具体的にどのようなところで苦労しているのかを説明すれば、相手はより強く共感してくれるとともに、今後うまく使っていけるようにアドバイスが得られると思います。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "設定作業の難しさや、知らないワードに直面する煩わしさなど、作業に対して",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "分からない単語に四苦八苦して、嫌になっている。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "同じ点で困難さを抱えているところに共感を覚えました。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "相手の苦労に共感して、自分も同じように作業が滞ることに苛立ちを感じていることを伝えて、相手を肯定しようとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "スマホの単語の意味がよくわからないことに困っていることを共感している。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "同じ気持ちの人がどのようにそのハードルを克服しているのか参考にしたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "相手も自分と同様に苛立ちを感じていると分かったので、その解消法について興味関心を抱いて、相手に尋ねてみました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "気持ちを解消する方法について聞き出したいと思っている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "自分の経験を共有し、少しでも役に立ちたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分なりの解決策を相手に共有することで、同じ悩みを持つ相手に対して、前向きなアドバイスができればといった気持で会話しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "人から聞き出すことでイライラしている感情を解消していると説明している。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "相手には教えてくれる人がいてうらやましいです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "相手の解決策を聞いて、それが非常に合理的で効果的だと感じ、納得して関心しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "人に教えてもらうことで解決できそうだと期待している。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "自分の経験は相手にうまく伝わっていてよかったです。相手にも自分と同じ経験を通じ、困難を乗り越えてほしいです。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分とは異なる世代の適応力の高さに関心しつつ、相手の状況にも関心を持ち、会話を深めようとしました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "教えてくれる人が近くにいないか気になっている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "相手がせっかくアドバイスしてくれたので、その気持ちを無駄にはしたくないです。いくらかでも頼りになりそうな同じ属性の人を見つけることを共有して、少しでも相手の心意気に応えたいです。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "家族を頼るといった選択肢が難しいことを冷静に判断、次に取るべき具体的な内容を前向きに検討しています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "家族はスマホに弱そうなので、友達に相談する予定であることを伝えている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "DW",
+                    "emotion_transcription": "少しでも自分のアドバイスが役に立ったと思うとうれしいです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "相手の提案に対し、肯定的な評価を伝えて相手が相談しやすい環境にあることへの共感、安心感を表現しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "友達は相談しやすいことに共感している。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

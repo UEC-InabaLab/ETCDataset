@@ -1,0 +1,287 @@
+{
+    "dialogue_id": 162,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "加齢に伴い、毎年の健康診断の結果を見るのが恐ろしく感じるようになった気持ちを分かってもらおうとしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "年をとるほど病気になりやすいと思っているので、病気になるのとそれが見つかるのが怖いです。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "健康診断を受けるのが怖くなって、誰かと話がしたい。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "自分の体験と照らし合わせながら、相手の心情への共感性を示そうとしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "相手に共感しています。診断を受けるのはとても不安になります。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "相手の意見を理解し、健康診断はドキドキするものだと思っている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の現状を尋ねながら、各数値が悪化していることへの不安をアピールしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "年を取るごとに体の状態が悪くなっていっていることに不安を感じています。相手も体の状態を気にしているか気になっています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "徐々に数値が厳しいものに変わっており、健康診断を受けるのが怖くなっている。相手に気にしていないか聞いてみたい。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "病院が怖いせいで、病気の有無に関係なく緊張で心拍数が跳ね上がってしまうことを自虐的にアピールしました。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "自分も相手と同じ気持ちです。病院自体が嫌いだと感じています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "数値が気になっているのは同じことである。病院を苦手にしていることで、心拍数の上昇が起こりやすいのは気になっている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "自分も同じような経験があることに触れながら、相手との共感性を示そうとしました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "病院での恥ずかしかった経験を相手に共有したいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "同じ意見であり、心拍数の上昇が医者に変わった意見を与える要因になっており、恥ずかしくなっている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "心身共に健康的な生活を営むために、健康診断の数値に一喜一憂しないことの大切さを説きました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "検査の数値を気にすること自体がストレスになると思っています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "数値を気にしすぎることがマイナスに働くこともあるのではないかと思っている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "今年の健康診断への不安を吐露しつつ、結果の数値を気にしないようにすることの難しさを示しました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "健康診断を受けたくないけど、受けないといけないのがたまらなく嫌です。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "健康診断が近くなっていくと嫌な気持ちになっていく。でも受けないわけにはいかない。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "緊張しないように心がけていても、体が勝手に反応して心拍数を跳ね上げてしまう自分の情けない体質を嘆きました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "相手に共感しています。健康診断があると思うと、不安と緊張と嫌悪感で一杯になります。",
+                    "emotions": [
+                        "恐怖",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "受けるまでがとても辛いと感じるのは同じ意見である。緊張の影響で心拍数と血圧があまりよくない状態になっているのは気になっている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "心拍数の上昇は生理現象である点を強調し、相手との共感性を示しました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "緊張したりしても仕方がないことだと諦めています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "ドキドキするのは仕方ないことと考えているため、数値について一部は諦めている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "BC",
+                    "emotion_transcription": "相手の意見に賛同しながら、もっとリラックスした状態で健康診断を受けたいという願望を示しました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "気にしすぎるのはよくないと考えています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "気にしないようにして、リラックスできることが何よりも大切だと思っている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

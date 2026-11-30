@@ -1,0 +1,289 @@
+{
+    "dialogue_id": 698,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "事故の報道と実際の交通状況を受け、安全が守られていない事への憤りを感じている",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "無謀な運転をする人が多いから、事故が無くならないので、腹が立ちます。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "事故報道を見て、運転の酷さに対して苛立ちや不快感を感じています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "共感しつつ、飲酒運転事故に対する怒りを表現したいと思った",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "どうしてお酒を飲んで運転するのか、自分には理解ができない。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "同じように危険や悲しみを共感し、関心と共感の気持ちを持っています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "車の事故は色々な要因などがあることを共有したいと思った",
+                    "emotions": [
+                        "恐怖",
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "自分もいつ巻き添えになるか本当に心配です。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "危険な運転行為に対して、強い憤りや不快感を感じています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "事故防止のため、何かよい策が無いか考えられたらよいと思った",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "法律でもっと何とか出来ないのだろうか。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "高齢者の運転に関する問題に対して共感し、新技術の開発に期待や希望を抱いています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "早く対応策が出て安心したいという気もち",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "技術的な問題というより、法律的な問題なのかな。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "まだ対策が進んでいないことに対し焦りや強い願望を感じています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "市民を守る警察に対し、事故を防ぐ取り組みを求めたいという意見を伝えたいという思い",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "警察官は、罰金ばかり取らずに、事故を未然に防ぐ活動をしてほしい。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "取り締まりだけでは不十分、より積極的な予防策の推進を願います。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "現実問題に再び目を向けることで、現実的な事故防止方法を模索したいという思い",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "自分にも言いたいことだけど、安全が第一だと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "運転者の責任感の重要性を強調、より安全な運転を求める気持ちでいっぱいです。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "他人の事故をもとに自分を戒める気持ち",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "免許返納も考え始めないといけないな。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "自分の経験と共感を示し、運転時の注意喚起や慎重さを心掛けています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "互いに事故防止を願うことで、安心したい気持ち",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "交通事故で誰も悲しまない世の中がくればいいのに。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "安全運手の意識と相手へのおもいやりを持ち、協力し合いながら事故防止につとめたい気持ちです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FL",
+                    "emotion_transcription": "最終的には希望を持った内容で終わらせたいという気持ち",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HV",
+                    "emotion_transcription": "共感しました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AS",
+                    "emotion_transcription": "安全運転の重要性を再認識、共感や安心感を抱いています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

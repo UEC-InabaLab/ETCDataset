@@ -1,0 +1,283 @@
+{
+    "dialogue_id": 697,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FT",
+                    "emotion_transcription": "自分のしてしまったことを振り返り、誰かに聞いてもらいたくて呟きました。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "先日、経験したエピソードを相手に聞いて欲しいと思いました。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "本気で怒ったことを後悔しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FT",
+                    "emotion_transcription": "少々驚きつつも気になったので詳しく聞こうと思いました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手の話の内容が気になったので、詳しく聞きたいと思いました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "相手の発言を聞いてとても驚いたので、詳しい話を聞きたくなりました。",
+                    "emotions": [
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FT",
+                    "emotion_transcription": "自分の怒りの行動を理解してもらいたくて弁明しました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手が話を聞いてくれそうなので、詳細を話そうと思いました。\n相手はどう思うか気になりました。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "相手に詳しい状況を知ってもらいたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FT",
+                    "emotion_transcription": "相手の気持ちが理解できたので同調し、労いました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手の話を聞くと自分もそれは自分も怒ると思いました。\n相手の勇気にも関心してしまいました。",
+                    "emotions": [
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "怒った理由を聞いて、相手の行動に共感できる気持ちになりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FT",
+                    "emotion_transcription": "理解してもらったことにホッとし、より詳細を伝えて理解してもらおうとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手も同じ意見で良かったと思いました。\nその時の事を思い出し、少し怒りがこみ上げてきてしまいました。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "その時の状況を、さらに詳しく話をしたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FT",
+                    "emotion_transcription": "理解できたので同調し、その後が気になったので詳しく聞こうとしました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手の話を聞き、共感しましたが、その後どうなったか気になりました。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "相手の言い分が正しいと思いました。その子供たちのその後の行動も気になりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FT",
+                    "emotion_transcription": "理解してもらったことに安堵し、その後の行方の予想も理解してもらえると思って伝えました。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手にその時の様子を説明し、思い出すだけでも腹が立ってしまいました。\n逃げた子供はまたやりかねないと思いました。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "子供たちがあまり反省していないようなので、今でも悲しい気持ちです。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FT",
+                    "emotion_transcription": "理解できたので自分も同じことを思うことを伝えました。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手の話を聞き、少し残念な気持ちになりました。それと同時に相手の勇気に尊敬を抱きました。",
+                    "emotions": [
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "悲しい話なので、相手に同情したい気持ちになりました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FT",
+                    "emotion_transcription": "理解してもらって少しクールダウンしました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手に伝わって良かったと思いました。でもやりすぎに注意しないといけないと話そうと思いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "自分の考えを相手に言いたいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "FT",
+                    "emotion_transcription": "相手に同調し、正しいことをしたと分かってもらいたくて労いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "EI",
+                    "emotion_transcription": "相手の話は自分にも起こりうる内容だと思いました。相手の行動は間違っていないと思い、\n気持ちを前向きにして欲しいと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "ER",
+                    "emotion_transcription": "相手の行動に賛成したい気持ちを、もう一度言いたくなりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        }
+    ]
+}

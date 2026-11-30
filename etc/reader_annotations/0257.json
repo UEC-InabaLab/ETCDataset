@@ -1,0 +1,275 @@
+{
+    "dialogue_id": 257,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "昨日は趣味に時間をかけることができて、とても喜びにあふれている気持ちです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自分の充実した過ごし方を共有することで、会話のきっかけを作り出そうとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "昨日の経験を思い出し、楽しい気持ちになりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "どんな趣味を持っているのか、色々探ってみたいと思っている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の楽しそうな近況に興味を持ち、詳しく知りたいと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "相手がどんな趣味をしているか知りたかったです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "絵を描くのが趣味であり、描いている時は集中力のお陰で時間の経過がとても早いことに気づいている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "好きなことに没頭できる心地よさを思い返し、満足した気持ちになっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "自分の絵描き趣味の良いところを考えていました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "相手の意見を聞いて嬉しい気持ちになっている。集中する時間があることは凄いと思っている。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手への関心をさらに高め、共通の感覚を提示することで、親近感を深めようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "相手の趣味を良いと感じました。自分の経験を思い返し、似たような時間は楽しいと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "色を塗っていることで精神的に安定感が出ているような感じがあり、嫌だと思っていることが消えてくれる。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "趣味が自分にとっての精神的な支えや、ストレスを解消する手段になっていることを相手に分かってもらおうと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "絵を描いている状態を思い返し、良いところを相手に伝えようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "心が落ち着く感じがとても分かっており、趣味に使える時間が普段の生活の疲れを取ってくれるものと思っている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手に同意し、趣味がもたらす効果を肯定し、安心感を相手に与えようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "相手の言う良いところに同意の感情を抱きました。好きなことをしている時間の気持ちを考えていました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "短い時間でも、しっかり趣味に時間を取れて、楽しくなれることがとても明るく過ごすために大切だと感じている。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自分なりの暮らしの工夫によって得られる心のゆとりを自己開示として相手に伝えようと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "好きなことが生活に与えてくれる影響は何だろうと思いました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "言われたことはとても正しいことで、毎日の生活に違いを感じられるようになってくる。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の生活感に強く感銘を受けました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "相手の言うことに同意の感情を抱きました。楽しい時間が生活に与えてくれる影響を考えていました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "話ができたことを喜んでおり、話を聞いてくれることに感謝の気持ちを持っている。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "会話してくれた相手へ感謝しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "相手と楽しい気持ちを共有できて嬉しかったです。聞いてくれたことに謝意を感じました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HU",
+                    "emotion_transcription": "話を聞けたことがとても嬉しいと思っている。いい話を聞くと気持ちがよくなっていくことを感じている。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "会話の満足感を共有し、相手の今後を応援しようとしました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "HW",
+                    "emotion_transcription": "話を聞けてよかったと思いました。自分も楽しい時間を過ごせたと感じました。今後も趣味を楽しんでほしいと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

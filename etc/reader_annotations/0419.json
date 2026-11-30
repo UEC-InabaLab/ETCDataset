@@ -1,0 +1,278 @@
+{
+    "dialogue_id": 419,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "とても楽しみにしていたのにショックです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "行きたかったライブコンサートのチケットをゲットできず、残念な気持ちです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "自分の悲しい状況を訴え、共感を求めています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "楽しみだったと思うのに、同情します。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "相手を慰めたい気持ちと同時に、そんなに落ち込むくらいだから、普段から音楽ライブを観に行っているのか気になって聞いてみたくなりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の意見に共感を示しつつ、相手の習慣に関心をもって尋ねています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "生歌を楽しみにしていたのに、とても残念な気持ちです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "ライブにはよく行くと、相手の質問に答えたうえで、ファンクラブ会員でないことが関係しているのか、お気に入りのグループのライブチケットに当選できず、残念な思いを感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の質問に肯定し、より詳しい自分の状況を説明しつつ、後ろ向きな想像も訴えています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "ライブに行くと楽しい気持ちが分かるからこそ、外れると悔しい気持ちが分かります。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "自分の経験からも、競争率の高いライブのチケットなら落選する可能性が高いと知っているので、相手が人気バントのチケットを獲得できなかったのも、仕方がないと感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "自分も同じような体験をしていることを伝え、相手を慰めようとしています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "実際は、値上がりなど関係なく応募したかったです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "経済的な理由もあり、ライブがあっても遠い会場には行かれないので、近場で開催する今回のライブは是非とも行きたかっただけにガッカリする気持ちも大きいのですが、相手もそうした制約を感じているのか、気になって聞いてみました。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "より詳しい状況を伝えることで残念な気持ちを強調し、相手が同じ状況ならどうするのか興味を持ち質問しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "ライブを楽しみたいのにお金のことを考えると、もどかしい気持ちになります。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "自分も音楽チケットの高騰に驚いており、やはり会場が遠いと遠征費がかかるので、断念することが多く、諦めの気持ちを持っています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "自分も同じような行動を取ることを伝え、厳しい状況に対する共感を示しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "好きなことを楽しみたいのに、金銭的な負担が高くて辛いです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "物価高の影響もあり、本当に会場での音楽ライブ鑑賞にはお金がかかるし、あまりの負担の大きさに思わず宝くじでの一攫千金を妄想する等、金銭事情の厳しさを痛感しています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手に共感を示し、より詳しく自分の厳しい状況を伝えて、希望的観測を訴えています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "お金のことを気にせずに好きなことをしたいです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "一度に大きなお金を得られたら、好きなことを我慢せずに思いっ切り楽しみたいという相手と同じ気持ちでいます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の希望に共感し、楽しげな想像をして慰めています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "本当は節約を気にせずに楽しみたいです。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "推しのバンドがいる自分としては、これ以上お金のことで苦労したくないとして、相手にさらに深い共感を求めたい気持ちでいます。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の想像に強く共感しています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "HQ",
+                    "emotion_transcription": "趣味は生活の活力になるので、気兼ねなくお金を使いたいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "FP",
+                    "emotion_transcription": "思う存分ライブや趣味にお金をつぎ込めたら、ストレスを発散しながら明るく元気に過ごせるだろうと夢想することで、一時的に明るい気持ちになっています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "より詳しい想像をすることで、自分と相手の気持ちを慰めようとしています。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}

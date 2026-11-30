@@ -1,0 +1,292 @@
+{
+    "dialogue_id": 399,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "自転車を盗まれた時の驚きと悲しみと怒りと盗む人に感じる不快な気持ちを相手に共有して共感してほしい気持ちです。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り",
+                        "驚き",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "自転車の盗難という、理不尽な状況への怒りとショックを感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "思いもしない災難に遭ったことを訴えて、共感を求めています。",
+                    "emotions": [
+                        "怒り",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "相手に共感しています。自分も盗まれた時の事を思い出し、怒りと盗む人への嫌悪感でいっぱいです。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の被害に同情し、自分の過去の苦い経験を思い出しながら、その瞬間の怒りに共感しています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の状況に同情しつつ、自分も似た経験をしたことを語って、そのときの強い怒りを伝えることで共感を示しています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "買ったばかりだったので、さらに悲しみと怒りが増えた事を相手に共有して共感してほしい気持ちです。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手に共感し、購入直後というさらなる悲劇を明かし、理不尽さへの悔しさと悲しみを訴えています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の意見に同意しつつ、自分の更に詳しい状況を語って悔しさを訴えています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "相手にすごく同情しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "購入直後という情報を知り心を痛め、一日も早く事態が解決することを願っています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手に同情を示すとともに、今後の状況改善を期待することで慰めようとしています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "犯人が捕まるのは難しいと感じていますが、相手も意見も聞いてみたいです。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手の励ましを受け入れつつも、実際に犯人や自転車が発見されるのか不安と疑問を抱いています。",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "今後の状況に期待と不安を感じています。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "自分の過去の経験を相手に共有したいです。その時のことを思い出すといまでも悲しみと怒りが湧き上がってきます。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "発見の可能性を示して励ましつつも、改造されて変わり果てた自転車を見た当時の悲しみと不快感を思い出しています。",
+                    "emotions": [
+                        "悲しみ",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "自分の体験を伝えて慰めようとしますが、それでもあまり嬉しい結果ではなかったことを伝えています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "相手に話を聞いて怒りを覚えています。それでも良い面もあると伝えたい気持ちです。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "相手に同情し、それでも発見された事実に対して安心しています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の話に同情を示しつつ、最低限の状況改善を喜び慰めようとしています。",
+                    "emotions": [
+                        "喜び",
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "過去の経験をさらに詳しく話して、盗む人への怒りと嫌悪を相手に共感してほしいです。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "当時の状況を振り返り、理不尽な言い訳で罪を逃れようとする犯人への不快感と憤りを相手と共有しようと思っています。",
+                    "emotions": [
+                        "怒り",
+                        "嫌悪"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "当時の悔しい想いを語るとともに、相手にそれに関連する情報を共有しようとしています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "犯人への怒りを感じています。警察にはもっとちゃんと取り締まって欲しいと思っています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "犯人の言い訳に驚き、警察の踏み込んだ捜査を望む気持ちと、現状へのもどかしさを感じています。",
+                    "emotions": [
+                        "怒り",
+                        "驚き"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手の情報に驚きつつ、そのような状況への懸念を示しています。",
+                    "emotions": [
+                        "怒り",
+                        "驚き"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IK",
+                    "emotion_transcription": "警察にはもっと犯人を追求して欲しいと思っています。しかし犯人を追求するのが難しいことも理解はしていて、どこか失望感を感じています。",
+                    "emotions": [
+                        "悲しみ",
+                        "怒り"
+                    ]
+                },
+                {
+                    "annotator_id": "DB",
+                    "emotion_transcription": "警察の捜査の限界に一定の理解を示しつつも、犯人を言及しきれないもどかしさと諦めを感じています。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "AA",
+                    "emotion_transcription": "相手に同意を示しつつ、より詳しい事情を説明して、問題の解決は難しいだろうと説明しています。",
+                    "emotions": [
+                        "怒り"
+                    ]
+                }
+            ]
+        }
+    ]
+}

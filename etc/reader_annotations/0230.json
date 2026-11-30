@@ -1,0 +1,281 @@
+{
+    "dialogue_id": 230,
+    "dialogue": [
+        {
+            "turn": 1,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "悪いニュースが多い中、自分の心がすさんでいることを伝えたいと思いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DT",
+                    "emotion_transcription": "悪いことばかりで不安なことを知って欲しかった",
+                    "emotions": [
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "良い話が無くて心配です。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 1,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "特に事故や物価高ばかりが報じられるので、相手と共感できると思いました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DT",
+                    "emotion_transcription": "本当にそうだなと思い共感した。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "最近のニュースを思い出し、相手に共感しました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "ニュースに気持ちを煽られている感じで、不安だけが募ることを相手にも共感してもらいたいと思いました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "DT",
+                    "emotion_transcription": "なんでこんなに事故が多いのか一緒に考えて欲しかった。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手に共感し、さらに恐怖感が募っていることを伝えました。",
+                    "emotions": [
+                        "悲しみ",
+                        "恐怖"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 2,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "不安ばかりを話しても暗くなるので、楽しい話題に変えてみたいと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DT",
+                    "emotion_transcription": "不安な気持ちになりすぎないため、違うことを考えて欲しかった。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "明るい話題を聞きたくて、相手に質問しました。",
+                    "emotions": [
+                        "悲しみ"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "買い物が趣味であることを相手に伝えたくなりました。",
+                    "emotions": [
+                        "該当なし"
+                    ]
+                },
+                {
+                    "annotator_id": "DT",
+                    "emotion_transcription": "自分の気分転換方法を伝えたかった",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "自分が楽しんでいる行動を伝えました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 3,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "自分も買い物が好きであることをアピールし、ストレス発散して乗り切っていきたい気持ちになりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DT",
+                    "emotion_transcription": "自分もそうだから、買い物が気分転換になることに共感できた。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手の楽しみを聞いて、共感を示しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "物価高で買うものも制限される中、ウィンドウショッピングの楽しさを伝えたいと思いました。",
+                    "emotions": [
+                        "喜び",
+                        "悲しみ"
+                    ]
+                },
+                {
+                    "annotator_id": "DT",
+                    "emotion_transcription": "買い物の中でも特に楽しい気持ちになる時を伝えたかった。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手の発言を受けて、買い物中の楽しさを思い出しました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 4,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "相手と話していると、急に買い物したい気持ちになってきました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DT",
+                    "emotion_transcription": "話を聞いていたら買い物に行きたい明るい気持ちに行動に移そうと思った。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手の行動は楽しそうに感じ、自分も行おうと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "speaker",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "買い物で気を紛らすことが伝えられてうれしい気持ちになりました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DT",
+                    "emotion_transcription": "買い物を楽しめるよう応援している気持ち。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手を促しました。相手が楽しめると良いです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        },
+        {
+            "turn": 5,
+            "role": "listener",
+            "reader_annotations": [
+                {
+                    "annotator_id": "IG",
+                    "emotion_transcription": "暗い気持ちを払しょくしてお互いに明るく過ごせるようにと思いました。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "DT",
+                    "emotion_transcription": "不安なことばかり考えるのではなく、ちゃんと楽しむことも大事だと伝えたかった。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                },
+                {
+                    "annotator_id": "IA",
+                    "emotion_transcription": "相手にお礼を伝えました。お互い楽しめると良いです。",
+                    "emotions": [
+                        "喜び"
+                    ]
+                }
+            ]
+        }
+    ]
+}
